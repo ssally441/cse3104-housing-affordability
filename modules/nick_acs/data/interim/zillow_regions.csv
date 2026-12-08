@@ -1,0 +1,908 @@
+zillow_region_id,region_name_zhvi,state_name_zhvi,size_rank_zhvi,region_name_zori,state_name_zori,size_rank_zori,region_source,region_name,state_name,metadata_source,metadata_review_required
+394297,"Aberdeen, SD",SD,677,"Aberdeen, SD",SD,677,both,"Aberdeen, SD",SD,ZHVI,False
+394298,"Aberdeen, WA",WA,473,"Aberdeen, WA",WA,473,both,"Aberdeen, WA",WA,ZHVI,False
+394299,"Abilene, TX",TX,251,"Abilene, TX",TX,251,both,"Abilene, TX",TX,ZHVI,False
+394300,"Ada, OK",OK,720,"Ada, OK",OK,720,both,"Ada, OK",OK,ZHVI,False
+394302,"Adrian, MI",MI,393,"Adrian, MI",MI,393,both,"Adrian, MI",MI,ZHVI,False
+394304,"Akron, OH",OH,83,"Akron, OH",OH,83,both,"Akron, OH",OH,ZHVI,False
+394305,"Alamogordo, NM",NM,493,"Alamogordo, NM",NM,493,both,"Alamogordo, NM",NM,ZHVI,False
+394306,"Albany, GA",GA,295,"Albany, GA",GA,295,both,"Albany, GA",GA,ZHVI,False
+394307,"Albany, OR",OR,330,"Albany, OR",OR,330,both,"Albany, OR",OR,ZHVI,False
+394308,"Albany, NY",NY,64,"Albany, NY",NY,64,both,"Albany, NY",NY,ZHVI,False
+394309,"Albemarle, NC",NC,526,"Albemarle, NC",NC,526,both,"Albemarle, NC",NC,ZHVI,False
+394310,"Albert Lea, MN",MN,814,"Albert Lea, MN",MN,814,both,"Albert Lea, MN",MN,ZHVI,False
+394311,"Albertville, AL",AL,406,"Albertville, AL",AL,406,both,"Albertville, AL",AL,ZHVI,False
+394312,"Albuquerque, NM",NM,62,"Albuquerque, NM",NM,62,both,"Albuquerque, NM",NM,ZHVI,False
+394314,"Alexandria, LA",LA,286,"Alexandria, LA",LA,286,both,"Alexandria, LA",LA,ZHVI,False
+394315,"Alexandria, MN",MN,711,"Alexandria, MN",MN,711,both,"Alexandria, MN",MN,ZHVI,False
+394316,"Alice, TX",TX,609,,,,left_only,"Alice, TX",TX,ZHVI,False
+394318,"Allentown, PA",PA,70,"Allentown, PA",PA,70,both,"Allentown, PA",PA,ZHVI,False
+394319,"Alma, MI",MI,684,,,,left_only,"Alma, MI",MI,ZHVI,False
+394320,"Alpena, MI",MI,824,,,,left_only,"Alpena, MI",MI,ZHVI,False
+394321,"Altoona, PA",PA,340,"Altoona, PA",PA,340,both,"Altoona, PA",PA,ZHVI,False
+394322,"Altus, OK",OK,864,"Altus, OK",OK,864,both,"Altus, OK",OK,ZHVI,False
+394323,"Amarillo, TX",TX,186,"Amarillo, TX",TX,186,both,"Amarillo, TX",TX,ZHVI,False
+394324,"Americus, GA",GA,779,"Americus, GA",GA,779,both,"Americus, GA",GA,ZHVI,False
+394325,"Ames, IA",IA,336,"Ames, IA",IA,336,both,"Ames, IA",IA,ZHVI,False
+394326,"Amsterdam, NY",NY,607,"Amsterdam, NY",NY,607,both,"Amsterdam, NY",NY,ZHVI,False
+394327,"Anchorage, AK",AK,139,"Anchorage, AK",AK,139,both,"Anchorage, AK",AK,ZHVI,False
+394330,"Andrews, TX",TX,920,,,,left_only,"Andrews, TX",TX,ZHVI,False
+394331,"Angola, IN",IN,774,"Angola, IN",IN,774,both,"Angola, IN",IN,ZHVI,False
+394332,"Ann Arbor, MI",MI,148,"Ann Arbor, MI",MI,148,both,"Ann Arbor, MI",MI,ZHVI,False
+394333,"Anniston, AL",AL,357,"Anniston, AL",AL,357,both,"Anniston, AL",AL,ZHVI,False
+394334,"Appleton, WI",WI,197,"Appleton, WI",WI,197,both,"Appleton, WI",WI,ZHVI,False
+394335,"Arcadia, FL",FL,782,"Arcadia, FL",FL,782,both,"Arcadia, FL",FL,ZHVI,False
+394336,"Ardmore, OK",OK,546,"Ardmore, OK",OK,546,both,"Ardmore, OK",OK,ZHVI,False
+394337,"Arkadelphia, AR",AR,896,,,,left_only,"Arkadelphia, AR",AR,ZHVI,False
+394338,"Asheville, NC",NC,121,"Asheville, NC",NC,121,both,"Asheville, NC",NC,ZHVI,False
+394339,"Ashland, OH",OH,586,"Ashland, OH",OH,586,both,"Ashland, OH",OH,ZHVI,False
+394340,"Ashtabula, OH",OH,404,"Ashtabula, OH",OH,404,both,"Ashtabula, OH",OH,ZHVI,False
+394341,"Astoria, OR",OR,691,"Astoria, OR",OR,691,both,"Astoria, OR",OR,ZHVI,False
+394342,"Atchison, KS",KS,929,,,,left_only,"Atchison, KS",KS,ZHVI,False
+394343,"Athens, OH",OH,521,"Athens, OH",OH,521,both,"Athens, OH",OH,ZHVI,False
+394344,"Athens, TN",TN,584,"Athens, TN",TN,584,both,"Athens, TN",TN,ZHVI,False
+394345,"Athens, TX",TX,446,"Athens, TX",TX,446,both,"Athens, TX",TX,ZHVI,False
+394346,"Athens, GA",GA,217,"Athens, GA",GA,217,both,"Athens, GA",GA,ZHVI,False
+394347,"Atlanta, GA",GA,9,"Atlanta, GA",GA,9,both,"Atlanta, GA",GA,ZHVI,False
+394348,"Atlantic City, NJ",NJ,180,"Atlantic City, NJ",NJ,180,both,"Atlantic City, NJ",NJ,ZHVI,False
+394349,"Auburn, IN",IN,672,"Auburn, IN",IN,672,both,"Auburn, IN",IN,ZHVI,False
+394350,"Auburn, NY",NY,464,"Auburn, NY",NY,464,both,"Auburn, NY",NY,ZHVI,False
+394351,"Auburn, AL",AL,253,"Auburn, AL",AL,253,both,"Auburn, AL",AL,ZHVI,False
+394352,"Augusta, GA",GA,96,"Augusta, GA",GA,96,both,"Augusta, GA",GA,ZHVI,False
+394353,"Augusta, ME",ME,339,"Augusta, ME",ME,339,both,"Augusta, ME",ME,ZHVI,False
+394354,"Austin, MN",MN,698,"Austin, MN",MN,698,both,"Austin, MN",MN,ZHVI,False
+394355,"Austin, TX",TX,29,"Austin, TX",TX,29,both,"Austin, TX",TX,ZHVI,False
+394356,"Bainbridge, GA",GA,823,"Bainbridge, GA",GA,823,both,"Bainbridge, GA",GA,ZHVI,False
+394357,"Bakersfield, CA",CA,63,"Bakersfield, CA",CA,63,both,"Bakersfield, CA",CA,ZHVI,False
+394358,"Baltimore, MD",MD,20,"Baltimore, MD",MD,20,both,"Baltimore, MD",MD,ZHVI,False
+394359,"Bangor, ME",ME,288,"Bangor, ME",ME,288,both,"Bangor, ME",ME,ZHVI,False
+394360,"Baraboo, WI",WI,505,"Baraboo, WI",WI,505,both,"Baraboo, WI",WI,ZHVI,False
+394361,"Barnstable Town, MA",MA,202,"Barnstable Town, MA",MA,202,both,"Barnstable Town, MA",MA,ZHVI,False
+394362,"Barre, VT",VT,540,"Barre, VT",VT,540,both,"Barre, VT",VT,ZHVI,False
+394363,"Bartlesville, OK",OK,590,"Bartlesville, OK",OK,590,both,"Bartlesville, OK",OK,ZHVI,False
+394365,"Batavia, NY",NY,545,,,,left_only,"Batavia, NY",NY,ZHVI,False
+394366,"Batesville, AR",AR,571,,,,left_only,"Batesville, AR",AR,ZHVI,False
+394367,"Baton Rouge, LA",LA,66,"Baton Rouge, LA",LA,66,both,"Baton Rouge, LA",LA,ZHVI,False
+394368,"Battle Creek, MI",MI,318,"Battle Creek, MI",MI,318,both,"Battle Creek, MI",MI,ZHVI,False
+394369,"Bay City, MI",MI,380,"Bay City, MI",MI,380,both,"Bay City, MI",MI,ZHVI,False
+394370,"Bay City, TX",TX,751,"Bay City, TX",TX,751,both,"Bay City, TX",TX,ZHVI,False
+394371,"Beatrice, NE",NE,891,"Beatrice, NE",NE,891,both,"Beatrice, NE",NE,ZHVI,False
+394372,"Beaumont, TX",TX,140,"Beaumont, TX",TX,140,both,"Beaumont, TX",TX,ZHVI,False
+394373,"Beaver Dam, WI",WI,420,"Beaver Dam, WI",WI,420,both,"Beaver Dam, WI",WI,ZHVI,False
+394374,"Beckley, WV",WV,358,"Beckley, WV",WV,358,both,"Beckley, WV",WV,ZHVI,False
+394375,"Bedford, IN",IN,654,"Bedford, IN",IN,654,both,"Bedford, IN",IN,ZHVI,False
+394376,"Beeville, TX",TX,808,"Beeville, TX",TX,808,both,"Beeville, TX",TX,ZHVI,False
+394377,"Bellefontaine, OH",OH,638,"Bellefontaine, OH",OH,638,both,"Bellefontaine, OH",OH,ZHVI,False
+394378,"Bellingham, WA",WA,205,"Bellingham, WA",WA,205,both,"Bellingham, WA",WA,ZHVI,False
+394379,"Bemidji, MN",MN,637,"Bemidji, MN",MN,637,both,"Bemidji, MN",MN,ZHVI,False
+394380,"Bend, OR",OR,232,"Bend, OR",OR,232,both,"Bend, OR",OR,ZHVI,False
+394381,"Bennettsville, SC",SC,846,,,,left_only,"Bennettsville, SC",SC,ZHVI,False
+394382,"Bennington, VT",VT,736,"Bennington, VT",VT,736,both,"Bennington, VT",VT,ZHVI,False
+394383,"Berlin, NH",NH,805,"Berlin, NH",NH,805,both,"Berlin, NH",NH,ZHVI,False
+394384,"Big Rapids, MI",MI,697,,,,left_only,"Big Rapids, MI",MI,ZHVI,False
+394385,"Big Spring, TX",TX,770,"Big Spring, TX",TX,770,both,"Big Spring, TX",TX,ZHVI,False
+394386,"Billings, MT",MT,239,"Billings, MT",MT,239,both,"Billings, MT",MT,ZHVI,False
+394387,"Binghamton, NY",NY,195,"Binghamton, NY",NY,195,both,"Binghamton, NY",NY,ZHVI,False
+394388,"Birmingham, AL",AL,51,"Birmingham, AL",AL,51,both,"Birmingham, AL",AL,ZHVI,False
+394390,"Bismarck, ND",ND,324,"Bismarck, ND",ND,324,both,"Bismarck, ND",ND,ZHVI,False
+394391,"Blackfoot, ID",ID,623,"Blackfoot, ID",ID,623,both,"Blackfoot, ID",ID,ZHVI,False
+394392,"Blacksburg, VA",VA,265,"Blacksburg, VA",VA,265,both,"Blacksburg, VA",VA,ZHVI,False
+394393,"Bloomington, IN",IN,270,"Bloomington, IN",IN,270,both,"Bloomington, IN",IN,ZHVI,False
+394395,"Bloomsburg, PA",PA,439,"Bloomsburg, PA",PA,439,both,"Bloomsburg, PA",PA,ZHVI,False
+394396,"Bluefield, WV",VA,371,"Bluefield, WV",VA,371,both,"Bluefield, WV",VA,ZHVI,False
+394397,"Blytheville, AR",AR,689,,,,left_only,"Blytheville, AR",AR,ZHVI,False
+394398,"Bogalusa, LA",LA,643,,,,left_only,"Bogalusa, LA",LA,ZHVI,False
+394399,"Boise City, ID",ID,79,"Boise City, ID",ID,79,both,"Boise City, ID",ID,ZHVI,False
+394402,"Boone, NC",NC,577,"Boone, NC",NC,577,both,"Boone, NC",NC,ZHVI,False
+394403,"Borger, TX",TX,899,"Borger, TX",TX,899,both,"Borger, TX",TX,ZHVI,False
+394404,"Boston, MA",MA,10,"Boston, MA",MA,10,both,"Boston, MA",MA,ZHVI,False
+394405,"Boulder, CO",CO,156,"Boulder, CO",CO,156,both,"Boulder, CO",CO,ZHVI,False
+394406,"Bowling Green, KY",KY,248,"Bowling Green, KY",KY,248,both,"Bowling Green, KY",KY,ZHVI,False
+394407,"Bozeman, MT",MT,356,"Bozeman, MT",MT,356,both,"Bozeman, MT",MT,ZHVI,False
+394409,"Bradford, PA",PA,692,,,,left_only,"Bradford, PA",PA,ZHVI,False
+394410,"Brainerd, MN",MN,408,"Brainerd, MN",MN,408,both,"Brainerd, MN",MN,ZHVI,False
+394411,"Branson, MO",MO,561,"Branson, MO",MO,561,both,"Branson, MO",MO,ZHVI,False
+394412,"Bremerton, WA",WA,181,"Bremerton, WA",WA,181,both,"Bremerton, WA",WA,ZHVI,False
+394413,"Brenham, TX",TX,759,"Brenham, TX",TX,759,both,"Brenham, TX",TX,ZHVI,False
+394414,"Brevard, NC",NC,792,,,,left_only,"Brevard, NC",NC,ZHVI,False
+394415,"Bridgeport, CT",CT,60,"Bridgeport, CT",CT,60,both,"Bridgeport, CT",CT,ZHVI,False
+394417,"Brookhaven, MS",MS,766,,,,left_only,"Brookhaven, MS",MS,ZHVI,False
+394418,"Brookings, OR",OR,880,,,,left_only,"Brookings, OR",OR,ZHVI,False
+394419,"Brookings, SD",SD,778,"Brookings, SD",SD,778,both,"Brookings, SD",SD,ZHVI,False
+394421,"Brownsville, TX",TX,130,"Brownsville, TX",TX,130,both,"Brownsville, TX",TX,ZHVI,False
+394422,"Brownwood, TX",TX,721,,,,left_only,"Brownwood, TX",TX,ZHVI,False
+394423,"Brunswick, GA",GA,360,"Brunswick, GA",GA,360,both,"Brunswick, GA",GA,ZHVI,False
+394424,"Bucyrus, OH",OH,683,"Bucyrus, OH",OH,683,both,"Bucyrus, OH",OH,ZHVI,False
+394425,"Buffalo, NY",NY,50,"Buffalo, NY",NY,50,both,"Buffalo, NY",NY,ZHVI,False
+394426,"Burley, ID",ID,640,"Burley, ID",ID,640,both,"Burley, ID",ID,ZHVI,False
+394427,"Burlington, IA",IA,649,"Burlington, IA",IA,649,both,"Burlington, IA",IA,ZHVI,False
+394428,"Burlington, NC",NC,260,"Burlington, NC",NC,260,both,"Burlington, NC",NC,ZHVI,False
+394429,"Burlington, VT",VT,206,"Burlington, VT",VT,206,both,"Burlington, VT",VT,ZHVI,False
+394430,"Butte, MT",MT,764,"Butte, MT",MT,764,both,"Butte, MT",MT,ZHVI,False
+394431,"Cadillac, MI",MI,617,,,,left_only,"Cadillac, MI",MI,ZHVI,False
+394432,"Calhoun, GA",GA,553,"Calhoun, GA",GA,553,both,"Calhoun, GA",GA,ZHVI,False
+394433,"Cambridge, MD",MD,799,"Cambridge, MD",MD,799,both,"Cambridge, MD",MD,ZHVI,False
+394434,"Cambridge, OH",OH,714,"Cambridge, OH",OH,714,both,"Cambridge, OH",OH,ZHVI,False
+394435,"Camden, AR",AR,839,,,,left_only,"Camden, AR",AR,ZHVI,False
+394436,"Campbellsville, KY",KY,739,,,,left_only,"Campbellsville, KY",KY,ZHVI,False
+394437,"Ca±on City, CO",CO,612,"Ca±on City, CO",CO,612,both,"Ca±on City, CO",CO,ZHVI,False
+394439,"Canton, OH",OH,137,"Canton, OH",OH,137,both,"Canton, OH",OH,ZHVI,False
+394440,"Cape Coral, FL",FL,78,"Cape Coral, FL",FL,78,both,"Cape Coral, FL",FL,ZHVI,False
+394441,"Cape Girardeau, MO",MO,405,"Cape Girardeau, MO",MO,405,both,"Cape Girardeau, MO",MO,ZHVI,False
+394442,"Carbondale, IL",IL,321,"Carbondale, IL",IL,321,both,"Carbondale, IL",IL,ZHVI,False
+394443,"Carlsbad, NM",NM,530,"Carlsbad, NM",NM,530,both,"Carlsbad, NM",NM,ZHVI,False
+394444,"Carson City, NV",NV,551,"Carson City, NV",NV,551,both,"Carson City, NV",NV,ZHVI,False
+394445,"Casper, WY",WY,454,"Casper, WY",WY,454,both,"Casper, WY",WY,ZHVI,False
+394446,"Cedar City, UT",UT,562,"Cedar City, UT",UT,562,both,"Cedar City, UT",UT,ZHVI,False
+394447,"Cedar Rapids, IA",IA,179,"Cedar Rapids, IA",IA,179,both,"Cedar Rapids, IA",IA,ZHVI,False
+394448,"Cedartown, GA",GA,675,"Cedartown, GA",GA,675,both,"Cedartown, GA",GA,ZHVI,False
+394449,"Celina, OH",OH,681,,,,left_only,"Celina, OH",OH,ZHVI,False
+394451,"Centralia, IL",IL,728,,,,left_only,"Centralia, IL",IL,ZHVI,False
+394452,"Centralia, WA",WA,447,"Centralia, WA",WA,447,both,"Centralia, WA",WA,ZHVI,False
+394453,"Chambersburg, PA",PA,277,"Chambersburg, PA",PA,277,both,"Chambersburg, PA",PA,ZHVI,False
+394454,"Champaign, IL",IL,209,"Champaign, IL",IL,209,both,"Champaign, IL",IL,ZHVI,False
+394455,"Charleston, WV",WV,192,"Charleston, WV",WV,192,both,"Charleston, WV",WV,ZHVI,False
+394456,"Charleston, IL",IL,549,"Charleston, IL",IL,549,both,"Charleston, IL",IL,ZHVI,False
+394457,"Charleston, SC",SC,75,"Charleston, SC",SC,75,both,"Charleston, SC",SC,ZHVI,False
+394458,"Charlotte, NC",NC,23,"Charlotte, NC",NC,23,both,"Charlotte, NC",NC,ZHVI,False
+394459,"Charlottesville, VA",VA,212,"Charlottesville, VA",VA,212,both,"Charlottesville, VA",VA,ZHVI,False
+394460,"Chattanooga, TN",TN,102,"Chattanooga, TN",TN,102,both,"Chattanooga, TN",TN,ZHVI,False
+394462,"Cheyenne, WY",WY,391,"Cheyenne, WY",WY,391,both,"Cheyenne, WY",WY,ZHVI,False
+394463,"Chicago, IL",IL,3,"Chicago, IL",IL,3,both,"Chicago, IL",IL,ZHVI,False
+394464,"Chico, CA",CA,215,"Chico, CA",CA,215,both,"Chico, CA",CA,ZHVI,False
+394465,"Chillicothe, OH",OH,460,"Chillicothe, OH",OH,460,both,"Chillicothe, OH",OH,ZHVI,False
+394466,"Cincinnati, OH",OH,28,"Cincinnati, OH",OH,28,both,"Cincinnati, OH",OH,ZHVI,False
+394469,"Clarksburg, WV",WV,418,"Clarksburg, WV",WV,418,both,"Clarksburg, WV",WV,ZHVI,False
+394470,"Clarksdale, MS",MS,889,,,,left_only,"Clarksdale, MS",MS,ZHVI,False
+394471,"Clarksville, TN",TN,163,"Clarksville, TN",TN,163,both,"Clarksville, TN",TN,ZHVI,False
+394472,"Clearlake, CA",CA,492,"Clearlake, CA",CA,492,both,"Clearlake, CA",CA,ZHVI,False
+394473,"Cleveland, MS",MS,806,,,,left_only,"Cleveland, MS",MS,ZHVI,False
+394474,"Cleveland, TN",TN,334,"Cleveland, TN",TN,334,both,"Cleveland, TN",TN,ZHVI,False
+394475,"Cleveland, OH",OH,35,"Cleveland, OH",OH,35,both,"Cleveland, OH",OH,ZHVI,False
+394476,"Clewiston, FL",FL,704,,,,left_only,"Clewiston, FL",FL,ZHVI,False
+394477,"Clinton, IA",IA,631,"Clinton, IA",IA,631,both,"Clinton, IA",IA,ZHVI,False
+394478,"Clovis, NM",NM,615,"Clovis, NM",NM,615,both,"Clovis, NM",NM,ZHVI,False
+394480,"Coeur d'Alene, ID",ID,262,"Coeur d'Alene, ID",ID,262,both,"Coeur d'Alene, ID",ID,ZHVI,False
+394481,"Coffeyville, KS",KS,803,"Coffeyville, KS",KS,803,both,"Coffeyville, KS",KS,ZHVI,False
+394482,"Coldwater, MI",MI,660,"Coldwater, MI",MI,660,both,"Coldwater, MI",MI,ZHVI,False
+394483,"College Station, TX",TX,189,"College Station, TX",TX,189,both,"College Station, TX",TX,ZHVI,False
+394484,"Colorado Springs, CO",CO,80,"Colorado Springs, CO",CO,80,both,"Colorado Springs, CO",CO,ZHVI,False
+394485,"Columbia, MO",MO,219,"Columbia, MO",MO,219,both,"Columbia, MO",MO,ZHVI,False
+394486,"Columbia, SC",SC,72,"Columbia, SC",SC,72,both,"Columbia, SC",SC,ZHVI,False
+394488,"Columbus, GA",GA,158,"Columbus, GA",GA,158,both,"Columbus, GA",GA,ZHVI,False
+394489,"Columbus, IN",IN,445,"Columbus, IN",IN,445,both,"Columbus, IN",IN,ZHVI,False
+394490,"Columbus, MS",MS,543,"Columbus, MS",MS,543,both,"Columbus, MS",MS,ZHVI,False
+394491,"Columbus, NE",NE,780,"Columbus, NE",NE,780,both,"Columbus, NE",NE,ZHVI,False
+394492,"Columbus, OH",OH,32,"Columbus, OH",OH,32,both,"Columbus, OH",OH,ZHVI,False
+394493,"Concord, NH",NH,285,"Concord, NH",NH,285,both,"Concord, NH",NH,ZHVI,False
+394494,"Connersville, IN",IN,877,,,,left_only,"Connersville, IN",IN,ZHVI,False
+394495,"Cookeville, TN",TN,363,"Cookeville, TN",TN,363,both,"Cookeville, TN",TN,ZHVI,False
+394496,"Coos Bay, OR",OR,514,"Coos Bay, OR",OR,514,both,"Coos Bay, OR",OR,ZHVI,False
+394498,"Cordele, GA",GA,905,,,,left_only,"Cordele, GA",GA,ZHVI,False
+394499,"Corinth, MS",MS,765,,,,left_only,"Corinth, MS",MS,ZHVI,False
+394500,"Cornelia, GA",GA,644,"Cornelia, GA",GA,644,both,"Cornelia, GA",GA,ZHVI,False
+394501,"Corning, NY",NY,413,"Corning, NY",NY,413,both,"Corning, NY",NY,ZHVI,False
+394502,"Corpus Christi, TX",TX,129,"Corpus Christi, TX",TX,129,both,"Corpus Christi, TX",TX,ZHVI,False
+394503,"Corsicana, TX",TX,592,"Corsicana, TX",TX,592,both,"Corsicana, TX",TX,ZHVI,False
+394504,"Cortland, NY",NY,629,"Cortland, NY",NY,629,both,"Cortland, NY",NY,ZHVI,False
+394505,"Corvallis, OR",OR,411,"Corvallis, OR",OR,411,both,"Corvallis, OR",OR,ZHVI,False
+394506,"Coshocton, OH",OH,747,,,,left_only,"Coshocton, OH",OH,ZHVI,False
+394507,"Crawfordsville, IN",IN,722,"Crawfordsville, IN",IN,722,both,"Crawfordsville, IN",IN,ZHVI,False
+394508,"Crescent City, CA",CA,840,"Crescent City, CA",CA,840,both,"Crescent City, CA",CA,ZHVI,False
+394509,"Crossville, TN",TN,534,"Crossville, TN",TN,534,both,"Crossville, TN",TN,ZHVI,False
+394511,"Cullman, AL",AL,424,"Cullman, AL",AL,424,both,"Cullman, AL",AL,ZHVI,False
+394513,"Cumberland, MD",MD,409,"Cumberland, MD",MD,409,both,"Cumberland, MD",MD,ZHVI,False
+394514,"Dallas, TX",TX,4,"Dallas, TX",TX,4,both,"Dallas, TX",TX,ZHVI,False
+394515,"Dalton, GA",GA,305,"Dalton, GA",GA,305,both,"Dalton, GA",GA,ZHVI,False
+394516,"Danville, IL",IL,472,"Danville, IL",IL,472,both,"Danville, IL",IL,ZHVI,False
+394517,"Danville, KY",KY,574,"Danville, KY",KY,574,both,"Danville, KY",KY,ZHVI,False
+394518,"Danville, VA",VA,385,"Danville, VA",VA,385,both,"Danville, VA",VA,ZHVI,False
+394519,"Daphne, AL",AL,203,"Daphne, AL",AL,203,both,"Daphne, AL",AL,ZHVI,False
+394520,"Davenport, IA",IL,144,"Davenport, IA",IL,144,both,"Davenport, IA",IL,ZHVI,False
+394522,"DeRidder, LA",LA,749,"DeRidder, LA",LA,749,both,"DeRidder, LA",LA,ZHVI,False
+394523,"Decatur, AL",AL,276,"Decatur, AL",AL,276,both,"Decatur, AL",AL,ZHVI,False
+394524,"Decatur, IL",IL,378,"Decatur, IL",IL,378,both,"Decatur, IL",IL,ZHVI,False
+394525,"Decatur, IN",IN,757,,,,left_only,"Decatur, IN",IN,ZHVI,False
+394526,"Defiance, OH",OH,716,,,,left_only,"Defiance, OH",OH,ZHVI,False
+394527,"Del Rio, TX",TX,622,"Del Rio, TX",TX,622,both,"Del Rio, TX",TX,ZHVI,False
+394528,"Deltona, FL",FL,90,"Deltona, FL",FL,90,both,"Deltona, FL",FL,ZHVI,False
+394529,"Deming, NM",NM,861,,,,left_only,"Deming, NM",NM,ZHVI,False
+394530,"Denver, CO",CO,19,"Denver, CO",CO,19,both,"Denver, CO",CO,ZHVI,False
+394531,"Des Moines, IA",IA,84,"Des Moines, IA",IA,84,both,"Des Moines, IA",IA,ZHVI,False
+394532,"Detroit, MI",MI,14,"Detroit, MI",MI,14,both,"Detroit, MI",MI,ZHVI,False
+394533,"Dickinson, ND",ND,785,"Dickinson, ND",ND,785,both,"Dickinson, ND",ND,ZHVI,False
+394535,"Dixon, IL",IL,775,"Dixon, IL",IL,775,both,"Dixon, IL",IL,ZHVI,False
+394536,"Dodge City, KS",KS,772,,,,left_only,"Dodge City, KS",KS,ZHVI,False
+394537,"Dothan, AL",AL,293,"Dothan, AL",AL,293,both,"Dothan, AL",AL,ZHVI,False
+394538,"Douglas, GA",GA,596,,,,left_only,"Douglas, GA",GA,ZHVI,False
+394539,"Dover, DE",DE,244,"Dover, DE",DE,244,both,"Dover, DE",DE,ZHVI,False
+394540,"Dublin, GA",GA,511,"Dublin, GA",GA,511,both,"Dublin, GA",GA,ZHVI,False
+394541,"DuBois, PA",PA,450,"DuBois, PA",PA,450,both,"DuBois, PA",PA,ZHVI,False
+394542,"Dubuque, IA",IA,396,"Dubuque, IA",IA,396,both,"Dubuque, IA",IA,ZHVI,False
+394543,"Duluth, MN",MN,171,"Duluth, MN",MN,171,both,"Duluth, MN",MN,ZHVI,False
+394544,"Dumas, TX",TX,897,,,,left_only,"Dumas, TX",TX,ZHVI,False
+394545,"Duncan, OK",OK,673,"Duncan, OK",OK,673,both,"Duncan, OK",OK,ZHVI,False
+394547,"Durango, CO",CO,567,"Durango, CO",CO,567,both,"Durango, CO",CO,ZHVI,False
+394548,"Durant, OK",OK,641,"Durant, OK",OK,641,both,"Durant, OK",OK,ZHVI,False
+394549,"Durham, NC",NC,95,"Durham, NC",NC,95,both,"Durham, NC",NC,ZHVI,False
+394550,"Dyersburg, TN",TN,740,"Dyersburg, TN",TN,740,both,"Dyersburg, TN",TN,ZHVI,False
+394551,"Eagle Pass, TX",TX,552,"Eagle Pass, TX",TX,552,both,"Eagle Pass, TX",TX,ZHVI,False
+394553,"East Stroudsburg, PA",PA,263,"East Stroudsburg, PA",PA,263,both,"East Stroudsburg, PA",PA,ZHVI,False
+394554,"Easton, MD",MD,729,"Easton, MD",MD,729,both,"Easton, MD",MD,ZHVI,False
+394555,"Eau Claire, WI",WI,258,"Eau Claire, WI",WI,258,both,"Eau Claire, WI",WI,ZHVI,False
+394556,"Edwards, CO",CO,566,"Edwards, CO",CO,566,both,"Edwards, CO",CO,ZHVI,False
+394557,"Effingham, IL",IL,771,,,,left_only,"Effingham, IL",IL,ZHVI,False
+394558,"El Campo, TX",TX,685,"El Campo, TX",TX,685,both,"El Campo, TX",TX,ZHVI,False
+394559,"El Centro, CA",CA,245,"El Centro, CA",CA,245,both,"El Centro, CA",CA,ZHVI,False
+394560,"El Dorado, AR",AR,706,,,,left_only,"El Dorado, AR",AR,ZHVI,False
+394561,"El Paso, TX",TX,69,"El Paso, TX",TX,69,both,"El Paso, TX",TX,ZHVI,False
+394562,"Elizabeth City, NC",NC,582,"Elizabeth City, NC",NC,582,both,"Elizabeth City, NC",NC,ZHVI,False
+394563,"Elizabethtown, KY",KY,281,"Elizabethtown, KY",KY,281,both,"Elizabethtown, KY",KY,ZHVI,False
+394564,"Elk City, OK",OK,884,,,,left_only,"Elk City, OK",OK,ZHVI,False
+394565,"Elkhart, IN",IN,223,"Elkhart, IN",IN,223,both,"Elkhart, IN",IN,ZHVI,False
+394566,"Elko, NV",NV,573,"Elko, NV",NV,573,both,"Elko, NV",NV,ZHVI,False
+394567,"Ellensburg, WA",WA,663,"Ellensburg, WA",WA,663,both,"Ellensburg, WA",WA,ZHVI,False
+394568,"Elmira, NY",NY,432,"Elmira, NY",NY,432,both,"Elmira, NY",NY,ZHVI,False
+394569,"Emporia, KS",KS,767,"Emporia, KS",KS,767,both,"Emporia, KS",KS,ZHVI,False
+394570,"Enid, OK",OK,523,"Enid, OK",OK,523,both,"Enid, OK",OK,ZHVI,False
+394571,"Enterprise, AL",AL,585,"Enterprise, AL",AL,585,both,"Enterprise, AL",AL,ZHVI,False
+394572,"Erie, PA",PA,184,"Erie, PA",PA,184,both,"Erie, PA",PA,ZHVI,False
+394573,"Escanaba, MI",MI,742,,,,left_only,"Escanaba, MI",MI,ZHVI,False
+394574,"Espa±ola, NM",NM,693,,,,left_only,"Espa±ola, NM",NM,ZHVI,False
+394576,"Eugene, OR",OR,146,"Eugene, OR",OR,146,both,"Eugene, OR",OR,ZHVI,False
+394577,"Eureka, CA",CA,315,"Eureka, CA",CA,315,both,"Eureka, CA",CA,ZHVI,False
+394578,"Evanston, WY",WY,906,,,,left_only,"Evanston, WY",WY,ZHVI,False
+394579,"Evansville, IN",IN,165,"Evansville, IN",IN,165,both,"Evansville, IN",IN,ZHVI,False
+394580,"Fairbanks, AK",AK,407,"Fairbanks, AK",AK,407,both,"Fairbanks, AK",AK,ZHVI,False
+394582,"Fairmont, WV",WV,556,"Fairmont, WV",WV,556,both,"Fairmont, WV",WV,ZHVI,False
+394584,"Fallon, NV",NV,863,"Fallon, NV",NV,863,both,"Fallon, NV",NV,ZHVI,False
+394585,"Fargo, ND",ND,194,"Fargo, ND",ND,194,both,"Fargo, ND",ND,ZHVI,False
+394586,"Faribault, MN",MN,498,"Faribault, MN",MN,498,both,"Faribault, MN",MN,ZHVI,False
+394587,"Farmington, MO",MO,495,"Farmington, MO",MO,495,both,"Farmington, MO",MO,ZHVI,False
+394588,"Farmington, NM",NM,342,"Farmington, NM",NM,342,both,"Farmington, NM",NM,ZHVI,False
+394589,"Fayetteville, NC",NC,109,"Fayetteville, NC",NC,109,both,"Fayetteville, NC",NC,ZHVI,False
+394590,"Fayetteville, AR",AR,108,"Fayetteville, AR",AR,108,both,"Fayetteville, AR",AR,ZHVI,False
+394591,"Fergus Falls, MN",MN,539,"Fergus Falls, MN",MN,539,both,"Fergus Falls, MN",MN,ZHVI,False
+394592,"Fernley, NV",NV,550,"Fernley, NV",NV,550,both,"Fernley, NV",NV,ZHVI,False
+394593,"Findlay, OH",OH,470,"Findlay, OH",OH,470,both,"Findlay, OH",OH,ZHVI,False
+394594,"Fitzgerald, GA",GA,923,,,,left_only,"Fitzgerald, GA",GA,ZHVI,False
+394595,"Flagstaff, AZ",AZ,302,"Flagstaff, AZ",AZ,302,both,"Flagstaff, AZ",AZ,ZHVI,False
+394596,"Flint, MI",MI,135,"Flint, MI",MI,135,both,"Flint, MI",MI,ZHVI,False
+394597,"Florence, SC",SC,228,"Florence, SC",SC,228,both,"Florence, SC",SC,ZHVI,False
+394598,"Florence, AL",AL,292,"Florence, AL",AL,292,both,"Florence, AL",AL,ZHVI,False
+394599,"Fond du Lac, WI",WI,381,"Fond du Lac, WI",WI,381,both,"Fond du Lac, WI",WI,ZHVI,False
+394600,"Forest City, NC",NC,515,"Forest City, NC",NC,515,both,"Forest City, NC",NC,ZHVI,False
+394601,"Forrest City, AR",AR,876,,,,left_only,"Forrest City, AR",AR,ZHVI,False
+394602,"Fort Collins, CO",CO,152,"Fort Collins, CO",CO,152,both,"Fort Collins, CO",CO,ZHVI,False
+394603,,,,"Fort Dodge, IA",IA,737,right_only,"Fort Dodge, IA",IA,ZORI,False
+394604,"Fort Leonard Wood, MO",MO,580,"Fort Leonard Wood, MO",MO,580,both,"Fort Leonard Wood, MO",MO,ZHVI,False
+394605,"Fort Madison, IA",IA,548,,,,left_only,"Fort Madison, IA",IA,ZHVI,False
+394606,"Fort Morgan, CO",CO,827,"Fort Morgan, CO",CO,827,both,"Fort Morgan, CO",CO,ZHVI,False
+394608,"Fort Polk South, LA",LA,611,"Fort Polk South, LA",LA,611,both,"Fort Polk South, LA",LA,ZHVI,False
+394609,"Fort Smith, AR",AR,196,"Fort Smith, AR",AR,196,both,"Fort Smith, AR",AR,ZHVI,False
+394612,"Fort Wayne, IN",IN,132,"Fort Wayne, IN",IN,132,both,"Fort Wayne, IN",IN,ZHVI,False
+394613,"Frankfort, IN",IN,790,"Frankfort, IN",IN,790,both,"Frankfort, IN",IN,ZHVI,False
+394614,"Frankfort, KY",KY,471,"Frankfort, KY",KY,471,both,"Frankfort, KY",KY,ZHVI,False
+394615,"Fredericksburg, TX",TX,847,"Fredericksburg, TX",TX,847,both,"Fredericksburg, TX",TX,ZHVI,False
+394616,"Freeport, IL",IL,657,"Freeport, IL",IL,657,both,"Freeport, IL",IL,ZHVI,False
+394617,"Fremont, NE",NE,735,"Fremont, NE",NE,735,both,"Fremont, NE",NE,ZHVI,False
+394618,"Fremont, OH",OH,541,,,,left_only,"Fremont, OH",OH,ZHVI,False
+394619,"Fresno, CA",CA,57,"Fresno, CA",CA,57,both,"Fresno, CA",CA,ZHVI,False
+394620,"Gadsden, AL",AL,383,"Gadsden, AL",AL,383,both,"Gadsden, AL",AL,ZHVI,False
+394621,"Gaffney, SC",SC,558,"Gaffney, SC",SC,558,both,"Gaffney, SC",SC,ZHVI,False
+394622,"Gainesville, FL",FL,155,"Gainesville, FL",FL,155,both,"Gainesville, FL",FL,ZHVI,False
+394623,"Gainesville, GA",GA,226,"Gainesville, GA",GA,226,both,"Gainesville, GA",GA,ZHVI,False
+394624,"Gainesville, TX",TX,687,"Gainesville, TX",TX,687,both,"Gainesville, TX",TX,ZHVI,False
+394625,"Galesburg, IL",IL,600,,,,left_only,"Galesburg, IL",IL,ZHVI,False
+394626,"Gallup, NM",NM,480,,,,left_only,"Gallup, NM",NM,ZHVI,False
+394627,"Garden City, KS",KS,679,,,,left_only,"Garden City, KS",KS,ZHVI,False
+394628,"Gardnerville Ranchos, NV",NV,610,"Gardnerville Ranchos, NV",NV,610,both,"Gardnerville Ranchos, NV",NV,ZHVI,False
+394629,"Georgetown, SC",SC,520,"Georgetown, SC",SC,520,both,"Georgetown, SC",SC,ZHVI,False
+394630,"Gettysburg, PA",PA,382,"Gettysburg, PA",PA,382,both,"Gettysburg, PA",PA,ZHVI,False
+394631,"Gillette, WY",WY,531,"Gillette, WY",WY,531,both,"Gillette, WY",WY,ZHVI,False
+394632,"Glasgow, KY",KY,575,"Glasgow, KY",KY,575,both,"Glasgow, KY",KY,ZHVI,False
+394633,"Glens Falls, NY",NY,331,"Glens Falls, NY",NY,331,both,"Glens Falls, NY",NY,ZHVI,False
+394634,"Gloversville, NY",NY,579,"Gloversville, NY",NY,579,both,"Gloversville, NY",NY,ZHVI,False
+394635,"Goldsboro, NC",NC,350,"Goldsboro, NC",NC,350,both,"Goldsboro, NC",NC,ZHVI,False
+394637,"Grand Forks, ND",MN,377,"Grand Forks, ND",MN,377,both,"Grand Forks, ND",MN,ZHVI,False
+394638,"Grand Island, NE",NE,462,"Grand Island, NE",NE,462,both,"Grand Island, NE",NE,ZHVI,False
+394639,"Grand Junction, CO",CO,280,"Grand Junction, CO",CO,280,both,"Grand Junction, CO",CO,ZHVI,False
+394640,"Grand Rapids, MI",MI,53,"Grand Rapids, MI",MI,53,both,"Grand Rapids, MI",MI,ZHVI,False
+394641,"Grants Pass, OR",OR,422,"Grants Pass, OR",OR,422,both,"Grants Pass, OR",OR,ZHVI,False
+394642,"Grants, NM",NM,845,,,,left_only,"Grants, NM",NM,ZHVI,False
+394643,"Great Bend, KS",KS,857,"Great Bend, KS",KS,857,both,"Great Bend, KS",KS,ZHVI,False
+394644,"Great Falls, MT",MT,433,"Great Falls, MT",MT,433,both,"Great Falls, MT",MT,ZHVI,False
+394645,"Greeley, CO",CO,161,"Greeley, CO",CO,161,both,"Greeley, CO",CO,ZHVI,False
+394646,"Green Bay, WI",WI,157,"Green Bay, WI",WI,157,both,"Green Bay, WI",WI,ZHVI,False
+394647,"Greeneville, TN",TN,486,"Greeneville, TN",TN,486,both,"Greeneville, TN",TN,ZHVI,False
+394648,"Greensboro, NC",NC,76,"Greensboro, NC",NC,76,both,"Greensboro, NC",NC,ZHVI,False
+394649,"Greensburg, IN",IN,850,,,,left_only,"Greensburg, IN",IN,ZHVI,False
+394650,"Greenville, MS",MS,648,,,,left_only,"Greenville, MS",MS,ZHVI,False
+394651,"Greenville, NC",NC,259,"Greenville, NC",NC,259,both,"Greenville, NC",NC,ZHVI,False
+394652,"Greenville, OH",OH,593,,,,left_only,"Greenville, OH",OH,ZHVI,False
+394653,"Greenville, SC",SC,61,"Greenville, SC",SC,61,both,"Greenville, SC",SC,ZHVI,False
+394654,"Greenwood, MS",MS,713,,,,left_only,"Greenwood, MS",MS,ZHVI,False
+394655,"Greenwood, SC",SC,488,"Greenwood, SC",SC,488,both,"Greenwood, SC",SC,ZHVI,False
+394656,"Grenada, MS",MS,894,,,,left_only,"Grenada, MS",MS,ZHVI,False
+394658,"Gulfport, MS",MS,133,"Gulfport, MS",MS,133,both,"Gulfport, MS",MS,ZHVI,False
+394659,"Guymon, OK",OK,898,,,,left_only,"Guymon, OK",OK,ZHVI,False
+394660,"Hagerstown, MD",MD,170,"Hagerstown, MD",MD,170,both,"Hagerstown, MD",MD,ZHVI,False
+394661,"Hammond, LA",LA,325,"Hammond, LA",LA,325,both,"Hammond, LA",LA,ZHVI,False
+394662,"Hanford, CA",CA,290,"Hanford, CA",CA,290,both,"Hanford, CA",CA,ZHVI,False
+394663,"Hannibal, MO",MO,709,,,,left_only,"Hannibal, MO",MO,ZHVI,False
+394666,"Harrisburg, PA",PA,99,"Harrisburg, PA",PA,99,both,"Harrisburg, PA",PA,ZHVI,False
+394667,"Harrison, AR",AR,658,,,,left_only,"Harrison, AR",AR,ZHVI,False
+394668,"Harrisonburg, VA",VA,317,"Harrisonburg, VA",VA,317,both,"Harrisonburg, VA",VA,ZHVI,False
+394669,"Hartford, CT",CT,49,"Hartford, CT",CT,49,both,"Hartford, CT",CT,ZHVI,False
+394670,"Hastings, NE",NE,807,"Hastings, NE",NE,807,both,"Hastings, NE",NE,ZHVI,False
+394671,"Hattiesburg, MS",MS,255,"Hattiesburg, MS",MS,255,both,"Hattiesburg, MS",MS,ZHVI,False
+394673,"Hays, KS",KS,826,,,,left_only,"Hays, KS",KS,ZHVI,False
+394674,"Heber, UT",UT,467,"Heber, UT",UT,467,both,"Heber, UT",UT,ZHVI,False
+394675,"Helena, MT",MT,441,"Helena, MT",MT,441,both,"Helena, MT",MT,ZHVI,False
+394676,"Helena, AR",AR,927,,,,left_only,"Helena, AR",AR,ZHVI,False
+394677,"Henderson, NC",NC,676,"Henderson, NC",NC,676,both,"Henderson, NC",NC,ZHVI,False
+394678,"Hereford, TX",TX,918,,,,left_only,"Hereford, TX",TX,ZHVI,False
+394679,"Hickory, NC",NC,150,"Hickory, NC",NC,150,both,"Hickory, NC",NC,ZHVI,False
+394680,"Hilo, HI",HI,229,"Hilo, HI",HI,229,both,"Hilo, HI",HI,ZHVI,False
+394681,"Hilton Head Island, SC",SC,216,"Hilton Head Island, SC",SC,216,both,"Hilton Head Island, SC",SC,ZHVI,False
+394682,"Hinesville, GA",GA,449,"Hinesville, GA",GA,449,both,"Hinesville, GA",GA,ZHVI,False
+394683,"Hobbs, NM",NM,481,"Hobbs, NM",NM,481,both,"Hobbs, NM",NM,ZHVI,False
+394685,"Homosassa Springs, FL",FL,289,"Homosassa Springs, FL",FL,289,both,"Homosassa Springs, FL",FL,ZHVI,False
+394687,"Hood River, OR",OR,875,"Hood River, OR",OR,875,both,"Hood River, OR",OR,ZHVI,False
+394689,"Hot Springs, AR",AR,392,"Hot Springs, AR",AR,392,both,"Hot Springs, AR",AR,ZHVI,False
+394690,"Houghton, MI",MI,702,"Houghton, MI",MI,702,both,"Houghton, MI",MI,ZHVI,False
+394691,"Houma, LA",LA,221,"Houma, LA",LA,221,both,"Houma, LA",LA,ZHVI,False
+394692,"Houston, TX",TX,5,"Houston, TX",TX,5,both,"Houston, TX",TX,ZHVI,False
+394693,"Hudson, NY",NY,528,"Hudson, NY",NY,528,both,"Hudson, NY",NY,ZHVI,False
+394695,"Huntingdon, PA",PA,662,"Huntingdon, PA",PA,662,both,"Huntingdon, PA",PA,ZHVI,False
+394696,"Huntington, IN",IN,748,"Huntington, IN",IN,748,both,"Huntington, IN",IN,ZHVI,False
+394697,"Huntington, WV",OH,151,"Huntington, WV",OH,151,both,"Huntington, WV",OH,ZHVI,False
+394698,"Huntsville, AL",AL,114,"Huntsville, AL",AL,114,both,"Huntsville, AL",AL,ZHVI,False
+394699,"Huntsville, TX",TX,465,"Huntsville, TX",TX,465,both,"Huntsville, TX",TX,ZHVI,False
+394700,"Huron, SD",SD,901,,,,left_only,"Huron, SD",SD,ZHVI,False
+394701,"Hutchinson, KS",KS,527,"Hutchinson, KS",KS,527,both,"Hutchinson, KS",KS,ZHVI,False
+394702,"Hutchinson, MN",MN,746,"Hutchinson, MN",MN,746,both,"Hutchinson, MN",MN,ZHVI,False
+394703,"Idaho Falls, ID",ID,279,"Idaho Falls, ID",ID,279,both,"Idaho Falls, ID",ID,ZHVI,False
+394704,"Indiana, PA",PA,436,"Indiana, PA",PA,436,both,"Indiana, PA",PA,ZHVI,False
+394705,"Indianapolis, IN",IN,34,"Indianapolis, IN",IN,34,both,"Indianapolis, IN",IN,ZHVI,False
+394706,"Indianola, MS",MS,851,,,,left_only,"Indianola, MS",MS,ZHVI,False
+394707,"Iowa City, IA",IA,252,"Iowa City, IA",IA,252,both,"Iowa City, IA",IA,ZHVI,False
+394708,"Iron Mountain, MI",MI,818,,,,left_only,"Iron Mountain, MI",MI,ZHVI,False
+394709,"Ithaca, NY",NY,376,"Ithaca, NY",NY,376,both,"Ithaca, NY",NY,ZHVI,False
+394710,"Jackson, MI",MI,272,"Jackson, MI",MI,272,both,"Jackson, MI",MI,ZHVI,False
+394711,"Jackson, MS",MS,98,"Jackson, MS",MS,98,both,"Jackson, MS",MS,ZHVI,False
+394712,"Jackson, TN",TN,246,"Jackson, TN",TN,246,both,"Jackson, TN",TN,ZHVI,False
+394713,"Jackson, WY",WY,768,"Jackson, WY",WY,768,both,"Jackson, WY",WY,ZHVI,False
+394714,"Jacksonville, FL",FL,40,"Jacksonville, FL",FL,40,both,"Jacksonville, FL",FL,ZHVI,False
+394715,"Jacksonville, IL",IL,719,,,,left_only,"Jacksonville, IL",IL,ZHVI,False
+394716,"Jacksonville, NC",NC,227,"Jacksonville, NC",NC,227,both,"Jacksonville, NC",NC,ZHVI,False
+394717,"Jacksonville, TX",TX,599,,,,left_only,"Jacksonville, TX",TX,ZHVI,False
+394718,"Jamestown, ND",ND,892,"Jamestown, ND",ND,892,both,"Jamestown, ND",ND,ZHVI,False
+394719,"Jamestown, NY",NY,328,"Jamestown, NY",NY,328,both,"Jamestown, NY",NY,ZHVI,False
+394720,"Janesville, WI",WI,268,"Janesville, WI",WI,268,both,"Janesville, WI",WI,ZHVI,False
+394721,"Jasper, IN",IN,565,,,,left_only,"Jasper, IN",IN,ZHVI,False
+394723,"Jefferson City, MO",MO,291,"Jefferson City, MO",MO,291,both,"Jefferson City, MO",MO,ZHVI,False
+394725,"Jesup, GA",GA,819,"Jesup, GA",GA,819,both,"Jesup, GA",GA,ZHVI,False
+394726,"Johnson City, TN",TN,224,"Johnson City, TN",TN,224,both,"Johnson City, TN",TN,ZHVI,False
+394727,"Johnstown, PA",PA,322,"Johnstown, PA",PA,322,both,"Johnstown, PA",PA,ZHVI,False
+394728,"Jonesboro, AR",AR,323,"Jonesboro, AR",AR,323,both,"Jonesboro, AR",AR,ZHVI,False
+394729,"Joplin, MO",MO,243,"Joplin, MO",MO,243,both,"Joplin, MO",MO,ZHVI,False
+394730,"Juneau, AK",AK,802,"Juneau, AK",AK,802,both,"Juneau, AK",AK,ZHVI,False
+394731,"Kahului, HI",HI,267,"Kahului, HI",HI,267,both,"Kahului, HI",HI,ZHVI,False
+394732,"Kalamazoo, MI",MI,190,"Kalamazoo, MI",MI,190,both,"Kalamazoo, MI",MI,ZHVI,False
+394733,"Kalispell, MT",MT,384,"Kalispell, MT",MT,384,both,"Kalispell, MT",MT,ZHVI,False
+394734,"Kankakee, IL",IL,370,"Kankakee, IL",IL,370,both,"Kankakee, IL",IL,ZHVI,False
+394735,"Kansas City, MO",MO,31,"Kansas City, MO",MO,31,both,"Kansas City, MO",MO,ZHVI,False
+394736,"Kapaa, HI",HI,478,"Kapaa, HI",HI,478,both,"Kapaa, HI",HI,ZHVI,False
+394737,"Kearney, NE",NE,555,"Kearney, NE",NE,555,both,"Kearney, NE",NE,ZHVI,False
+394738,"Keene, NH",NH,466,"Keene, NH",NH,466,both,"Keene, NH",NH,ZHVI,False
+394739,"Kendallville, IN",IN,627,,,,left_only,"Kendallville, IN",IN,ZHVI,False
+394740,"Kennett, MO",MO,830,,,,left_only,"Kennett, MO",MO,ZHVI,False
+394741,"Kennewick, WA",WA,168,"Kennewick, WA",WA,168,both,"Kennewick, WA",WA,ZHVI,False
+394742,"Kerrville, TX",TX,589,"Kerrville, TX",TX,589,both,"Kerrville, TX",TX,ZHVI,False
+394743,"Ketchikan, AK",AK,936,,,,left_only,"Ketchikan, AK",AK,ZHVI,False
+394744,"Key West, FL",FL,442,"Key West, FL",FL,442,both,"Key West, FL",FL,ZHVI,False
+394745,"Kill Devil Hills, NC",NC,744,"Kill Devil Hills, NC",NC,744,both,"Kill Devil Hills, NC",NC,ZHVI,False
+394746,"Killeen, TX",TX,120,"Killeen, TX",TX,120,both,"Killeen, TX",TX,ZHVI,False
+394747,"Kingsport, TN",TN,167,"Kingsport, TN",TN,167,both,"Kingsport, TN",TN,ZHVI,False
+394748,"Kingston, NY",NY,241,"Kingston, NY",NY,241,both,"Kingston, NY",NY,ZHVI,False
+394749,"Kingsville, TX",TX,809,"Kingsville, TX",TX,809,both,"Kingsville, TX",TX,ZHVI,False
+394750,"Kinston, NC",NC,568,"Kinston, NC",NC,568,both,"Kinston, NC",NC,ZHVI,False
+394751,"Kirksville, MO",MO,821,"Kirksville, MO",MO,821,both,"Kirksville, MO",MO,ZHVI,False
+394752,"Klamath Falls, OR",OR,490,"Klamath Falls, OR",OR,490,both,"Klamath Falls, OR",OR,ZHVI,False
+394753,"Knoxville, TN",TN,65,"Knoxville, TN",TN,65,both,"Knoxville, TN",TN,ZHVI,False
+394755,"Kokomo, IN",IN,438,"Kokomo, IN",IN,438,both,"Kokomo, IN",IN,ZHVI,False
+394756,"La Crosse, WI",WI,311,"La Crosse, WI",WI,311,both,"La Crosse, WI",WI,ZHVI,False
+394758,"La Grande, OR",OR,852,"La Grande, OR",OR,852,both,"La Grande, OR",OR,ZHVI,False
+394759,"Laconia, NH",NH,519,"Laconia, NH",NH,519,both,"Laconia, NH",NH,ZHVI,False
+394761,"Lafayette, LA",LA,116,"Lafayette, LA",LA,116,both,"Lafayette, LA",LA,ZHVI,False
+394762,"LaGrange, GA",GA,379,"LaGrange, GA",GA,379,both,"LaGrange, GA",GA,ZHVI,False
+394763,"Lake Charles, LA",LA,213,"Lake Charles, LA",LA,213,both,"Lake Charles, LA",LA,ZHVI,False
+394764,"Lake City, FL",FL,489,"Lake City, FL",FL,489,both,"Lake City, FL",FL,ZHVI,False
+394765,"Lake Havasu City, AZ",AZ,218,"Lake Havasu City, AZ",AZ,218,both,"Lake Havasu City, AZ",AZ,ZHVI,False
+394766,"Lakeland, FL",FL,82,"Lakeland, FL",FL,82,both,"Lakeland, FL",FL,ZHVI,False
+394767,"Lamesa, TX",TX,939,,,,left_only,"Lamesa, TX",TX,ZHVI,False
+394768,"Lancaster, PA",PA,104,"Lancaster, PA",PA,104,both,"Lancaster, PA",PA,ZHVI,False
+394770,"Lansing, MI",MI,107,"Lansing, MI",MI,107,both,"Lansing, MI",MI,ZHVI,False
+394771,"Laramie, WY",WY,733,"Laramie, WY",WY,733,both,"Laramie, WY",WY,ZHVI,False
+394772,"Laredo, TX",TX,187,"Laredo, TX",TX,187,both,"Laredo, TX",TX,ZHVI,False
+394773,"Las Cruces, NM",NM,214,"Las Cruces, NM",NM,214,both,"Las Cruces, NM",NM,ZHVI,False
+394774,"Las Vegas, NM",NM,804,,,,left_only,"Las Vegas, NM",NM,ZHVI,False
+394775,"Las Vegas, NV",NV,30,"Las Vegas, NV",NV,30,both,"Las Vegas, NV",NV,ZHVI,False
+394776,"Laurel, MS",MS,434,"Laurel, MS",MS,434,both,"Laurel, MS",MS,ZHVI,False
+394777,"Laurinburg, NC",NC,776,,,,left_only,"Laurinburg, NC",NC,ZHVI,False
+394778,"Lawrence, KS",KS,349,"Lawrence, KS",KS,349,both,"Lawrence, KS",KS,ZHVI,False
+394779,"Lawrenceburg, TN",TN,665,"Lawrenceburg, TN",TN,665,both,"Lawrenceburg, TN",TN,ZHVI,False
+394780,"Lawton, OK",OK,332,"Lawton, OK",OK,332,both,"Lawton, OK",OK,ZHVI,False
+394781,"Lebanon, MO",MO,755,"Lebanon, MO",MO,755,both,"Lebanon, MO",MO,ZHVI,False
+394783,"Lebanon, PA",PA,306,"Lebanon, PA",PA,306,both,"Lebanon, PA",PA,ZHVI,False
+394784,"Levelland, TX",TX,893,,,,left_only,"Levelland, TX",TX,ZHVI,False
+394785,"Lewisburg, PA",PA,671,"Lewisburg, PA",PA,671,both,"Lewisburg, PA",PA,ZHVI,False
+394786,"Lewisburg, TN",TN,783,"Lewisburg, TN",TN,783,both,"Lewisburg, TN",TN,ZHVI,False
+394787,"Lewiston, ID",ID,518,"Lewiston, ID",ID,518,both,"Lewiston, ID",ID,ZHVI,False
+394788,"Lewiston, ME",ME,367,"Lewiston, ME",ME,367,both,"Lewiston, ME",ME,ZHVI,False
+394789,"Lewistown, PA",PA,636,"Lewistown, PA",PA,636,both,"Lewistown, PA",PA,ZHVI,False
+394791,"Lexington, NE",NE,856,,,,left_only,"Lexington, NE",NE,ZHVI,False
+394792,"Lexington, KY",KY,110,"Lexington, KY",KY,110,both,"Lexington, KY",KY,ZHVI,False
+394793,"Liberal, KS",KS,885,,,,left_only,"Liberal, KS",KS,ZHVI,False
+394794,"Lima, OH",OH,387,"Lima, OH",OH,387,both,"Lima, OH",OH,ZHVI,False
+394795,"Lincoln, IL",IL,834,,,,left_only,"Lincoln, IL",IL,ZHVI,False
+394796,"Lincoln, NE",NE,154,"Lincoln, NE",NE,154,both,"Lincoln, NE",NE,ZHVI,False
+394798,"Little Rock, AR",AR,81,"Little Rock, AR",AR,81,both,"Little Rock, AR",AR,ZHVI,False
+394799,"Lock Haven, PA",PA,727,"Lock Haven, PA",PA,727,both,"Lock Haven, PA",PA,ZHVI,False
+394800,"Logan, UT",UT,301,"Logan, UT",UT,301,both,"Logan, UT",UT,ZHVI,False
+394801,"Logansport, IN",IN,723,"Logansport, IN",IN,723,both,"Logansport, IN",IN,ZHVI,False
+394802,"London, KY",KY,294,"London, KY",KY,294,both,"London, KY",KY,ZHVI,False
+394803,"Longview, TX",TX,173,"Longview, TX",TX,173,both,"Longview, TX",TX,ZHVI,False
+394804,"Longview, WA",WA,368,"Longview, WA",WA,368,both,"Longview, WA",WA,ZHVI,False
+394805,"Los Alamos, NM",NM,916,"Los Alamos, NM",NM,916,both,"Los Alamos, NM",NM,ZHVI,False
+394807,"Louisville, KY",KY,46,"Louisville, KY",KY,46,both,"Louisville, KY",KY,ZHVI,False
+394808,"Lubbock, TX",TX,162,"Lubbock, TX",TX,162,both,"Lubbock, TX",TX,ZHVI,False
+394809,"Lufkin, TX",TX,425,"Lufkin, TX",TX,425,both,"Lufkin, TX",TX,ZHVI,False
+394810,"Lumberton, NC",NC,348,"Lumberton, NC",NC,348,both,"Lumberton, NC",NC,ZHVI,False
+394811,"Lynchburg, VA",VA,191,"Lynchburg, VA",VA,191,both,"Lynchburg, VA",VA,ZHVI,False
+394812,"Macomb, IL",IL,838,,,,left_only,"Macomb, IL",IL,ZHVI,False
+394813,"Macon, GA",GA,200,"Macon, GA",GA,200,both,"Macon, GA",GA,ZHVI,False
+394814,"Madera, CA",CA,275,"Madera, CA",CA,275,both,"Madera, CA",CA,ZHVI,False
+394815,"Madison, IN",IN,791,"Madison, IN",IN,791,both,"Madison, IN",IN,ZHVI,False
+394816,"Madison, WI",WI,88,"Madison, WI",WI,88,both,"Madison, WI",WI,ZHVI,False
+394817,"Madisonville, KY",KY,650,,,,left_only,"Madisonville, KY",KY,ZHVI,False
+394818,"Magnolia, AR",AR,883,,,,left_only,"Magnolia, AR",AR,ZHVI,False
+394819,"Malone, NY",NY,621,,,,left_only,"Malone, NY",NY,ZHVI,False
+394820,"Manchester, NH",NH,131,"Manchester, NH",NH,131,both,"Manchester, NH",NH,ZHVI,False
+394821,"Manhattan, KS",KS,320,"Manhattan, KS",KS,320,both,"Manhattan, KS",KS,ZHVI,False
+394822,"Manitowoc, WI",WI,448,"Manitowoc, WI",WI,448,both,"Manitowoc, WI",WI,ZHVI,False
+394823,"Mankato, MN",MN,386,"Mankato, MN",MN,386,both,"Mankato, MN",MN,ZHVI,False
+394824,"Mansfield, OH",OH,337,"Mansfield, OH",OH,337,both,"Mansfield, OH",OH,ZHVI,False
+394825,"Marinette, WI",WI,507,,,,left_only,"Marinette, WI",WI,ZHVI,False
+394826,"Marion, IN",IN,497,"Marion, IN",IN,497,both,"Marion, IN",IN,ZHVI,False
+394827,"Marion, OH",OH,504,"Marion, OH",OH,504,both,"Marion, OH",OH,ZHVI,False
+394829,"Marquette, MI",MI,500,"Marquette, MI",MI,500,both,"Marquette, MI",MI,ZHVI,False
+394830,"Marshall, MN",MN,860,,,,left_only,"Marshall, MN",MN,ZHVI,False
+394831,"Marshall, MO",MO,879,,,,left_only,"Marshall, MO",MO,ZHVI,False
+394833,"Marshalltown, IA",IA,696,"Marshalltown, IA",IA,696,both,"Marshalltown, IA",IA,ZHVI,False
+394835,"Martin, TN",TN,794,,,,left_only,"Martin, TN",TN,ZHVI,False
+394836,"Martinsville, VA",VA,516,"Martinsville, VA",VA,516,both,"Martinsville, VA",VA,ZHVI,False
+394837,"Maryville, MO",MO,895,,,,left_only,"Maryville, MO",MO,ZHVI,False
+394838,"Mason City, IA",IA,598,"Mason City, IA",IA,598,both,"Mason City, IA",IA,ZHVI,False
+394840,"Mayfield, KY",KY,743,,,,left_only,"Mayfield, KY",KY,ZHVI,False
+394841,"Maysville, KY",KY,925,,,,left_only,"Maysville, KY",KY,ZHVI,False
+394842,"McAlester, OK",OK,666,"McAlester, OK",OK,666,both,"McAlester, OK",OK,ZHVI,False
+394843,"McAllen, TX",TX,67,"McAllen, TX",TX,67,both,"McAllen, TX",TX,ZHVI,False
+394844,"McComb, MS",MS,694,,,,left_only,"McComb, MS",MS,ZHVI,False
+394845,"McMinnville, TN",TN,690,"McMinnville, TN",TN,690,both,"McMinnville, TN",TN,ZHVI,False
+394846,"McPherson, KS",KS,820,,,,left_only,"McPherson, KS",KS,ZHVI,False
+394847,"Meadville, PA",PA,431,"Meadville, PA",PA,431,both,"Meadville, PA",PA,ZHVI,False
+394848,"Medford, OR",OR,210,"Medford, OR",OR,210,both,"Medford, OR",OR,ZHVI,False
+394849,"Memphis, TN",TN,44,"Memphis, TN",TN,44,both,"Memphis, TN",TN,ZHVI,False
+394850,"Menomonie, WI",WI,651,"Menomonie, WI",WI,651,both,"Menomonie, WI",WI,ZHVI,False
+394851,"Merced, CA",CA,177,"Merced, CA",CA,177,both,"Merced, CA",CA,ZHVI,False
+394852,"Meridian, MS",MS,397,"Meridian, MS",MS,397,both,"Meridian, MS",MS,ZHVI,False
+394854,"Mexico, MO",MO,862,,,,left_only,"Mexico, MO",MO,ZHVI,False
+394855,"Miami, OK",OK,817,,,,left_only,"Miami, OK",OK,ZHVI,False
+394856,"Miami, FL",FL,8,"Miami, FL",FL,8,both,"Miami, FL",FL,ZHVI,False
+394857,"Michigan City, IN",IN,365,"Michigan City, IN",IN,365,both,"Michigan City, IN",IN,ZHVI,False
+394858,"Middlesborough, KY",KY,870,,,,left_only,"Middlesborough, KY",KY,ZHVI,False
+394859,"Midland, MI",MI,437,"Midland, MI",MI,437,both,"Midland, MI",MI,ZHVI,False
+394860,"Midland, TX",TX,254,"Midland, TX",TX,254,both,"Midland, TX",TX,ZHVI,False
+394861,"Milledgeville, GA",GA,588,"Milledgeville, GA",GA,588,both,"Milledgeville, GA",GA,ZHVI,False
+394862,"Milwaukee, WI",WI,41,"Milwaukee, WI",WI,41,both,"Milwaukee, WI",WI,ZHVI,False
+394864,"Mineral Wells, TX",TX,833,"Mineral Wells, TX",TX,833,both,"Mineral Wells, TX",TX,ZHVI,False
+394865,"Minneapolis, MN",MN,16,"Minneapolis, MN",MN,16,both,"Minneapolis, MN",MN,ZHVI,False
+394866,"Minot, ND",ND,458,"Minot, ND",ND,458,both,"Minot, ND",ND,ZHVI,False
+394867,"Missoula, MT",MT,354,"Missoula, MT",MT,354,both,"Missoula, MT",MT,ZHVI,False
+394868,"Mitchell, SD",SD,878,,,,left_only,"Mitchell, SD",SD,ZHVI,False
+394869,"Moberly, MO",MO,869,,,,left_only,"Moberly, MO",MO,ZHVI,False
+394870,"Mobile, AL",AL,127,"Mobile, AL",AL,127,both,"Mobile, AL",AL,ZHVI,False
+394871,"Modesto, CA",CA,103,"Modesto, CA",CA,103,both,"Modesto, CA",CA,ZHVI,False
+394872,"Monroe, LA",LA,222,"Monroe, LA",LA,222,both,"Monroe, LA",LA,ZHVI,False
+394873,"Monroe, MI",MI,283,"Monroe, MI",MI,283,both,"Monroe, MI",MI,ZHVI,False
+394875,"Montgomery, AL",AL,143,"Montgomery, AL",AL,143,both,"Montgomery, AL",AL,ZHVI,False
+394876,"Montrose, CO",CO,628,"Montrose, CO",CO,628,both,"Montrose, CO",CO,ZHVI,False
+394877,"Morehead City, NC",NC,491,"Morehead City, NC",NC,491,both,"Morehead City, NC",NC,ZHVI,False
+394878,"Morgan City, LA",LA,605,,,,left_only,"Morgan City, LA",LA,ZHVI,False
+394879,"Morgantown, WV",WV,310,"Morgantown, WV",WV,310,both,"Morgantown, WV",WV,ZHVI,False
+394880,"Morristown, TN",TN,307,"Morristown, TN",TN,307,both,"Morristown, TN",TN,ZHVI,False
+394881,"Moscow, ID",ID,703,"Moscow, ID",ID,703,both,"Moscow, ID",ID,ZHVI,False
+394882,"Moses Lake, WA",WA,403,"Moses Lake, WA",WA,403,both,"Moses Lake, WA",WA,ZHVI,False
+394883,"Moultrie, GA",GA,642,"Moultrie, GA",GA,642,both,"Moultrie, GA",GA,ZHVI,False
+394884,"Mount Airy, NC",NC,484,"Mount Airy, NC",NC,484,both,"Mount Airy, NC",NC,ZHVI,False
+394885,"Mount Pleasant, MI",MI,502,"Mount Pleasant, MI",MI,502,both,"Mount Pleasant, MI",MI,ZHVI,False
+394886,"Mount Pleasant, TX",TX,667,"Mount Pleasant, TX",TX,667,both,"Mount Pleasant, TX",TX,ZHVI,False
+394887,"Mount Sterling, KY",KY,630,,,,left_only,"Mount Sterling, KY",KY,ZHVI,False
+394888,"Mount Vernon, IL",IL,731,"Mount Vernon, IL",IL,731,both,"Mount Vernon, IL",IL,ZHVI,False
+394889,"Mount Vernon, OH",OH,524,"Mount Vernon, OH",OH,524,both,"Mount Vernon, OH",OH,ZHVI,False
+394890,"Mount Vernon, WA",WA,327,"Mount Vernon, WA",WA,327,both,"Mount Vernon, WA",WA,ZHVI,False
+394891,"Mountain Home, AR",AR,686,"Mountain Home, AR",AR,686,both,"Mountain Home, AR",AR,ZHVI,False
+394892,"Mountain Home, ID",ID,832,"Mountain Home, ID",ID,832,both,"Mountain Home, ID",ID,ZHVI,False
+394893,"Muncie, IN",IN,364,"Muncie, IN",IN,364,both,"Muncie, IN",IN,ZHVI,False
+394894,"Murray, KY",KY,734,"Murray, KY",KY,734,both,"Murray, KY",KY,ZHVI,False
+394895,"Muscatine, IA",IA,670,,,,left_only,"Muscatine, IA",IA,ZHVI,False
+394896,"Muskegon, MI",MI,250,"Muskegon, MI",MI,250,both,"Muskegon, MI",MI,ZHVI,False
+394897,"Muskogee, OK",OK,496,"Muskogee, OK",OK,496,both,"Muskogee, OK",OK,ZHVI,False
+394898,"Myrtle Beach, SC",SC,117,"Myrtle Beach, SC",SC,117,both,"Myrtle Beach, SC",SC,ZHVI,False
+394899,"Nacogdoches, TX",TX,512,,,,left_only,"Nacogdoches, TX",TX,ZHVI,False
+394900,"Napa, CA",CA,312,"Napa, CA",CA,312,both,"Napa, CA",CA,ZHVI,False
+394901,"Naples, FL",FL,147,"Naples, FL",FL,147,both,"Naples, FL",FL,ZHVI,False
+394902,"Nashville, TN",TN,37,"Nashville, TN",TN,37,both,"Nashville, TN",TN,ZHVI,False
+394903,"Natchez, MS",LA,613,,,,left_only,"Natchez, MS",LA,ZHVI,False
+394904,"Natchitoches, LA",LA,725,,,,left_only,"Natchitoches, LA",LA,ZHVI,False
+394905,"New Bern, NC",NC,341,"New Bern, NC",NC,341,both,"New Bern, NC",NC,ZHVI,False
+394906,"New Castle, IN",IN,614,"New Castle, IN",IN,614,both,"New Castle, IN",IN,ZHVI,False
+394907,"New Castle, PA",PA,427,"New Castle, PA",PA,427,both,"New Castle, PA",PA,ZHVI,False
+394908,"New Haven, CT",CT,68,"New Haven, CT",CT,68,both,"New Haven, CT",CT,ZHVI,False
+394910,"New Orleans, LA",LA,47,"New Orleans, LA",LA,47,both,"New Orleans, LA",LA,ZHVI,False
+394911,"New Philadelphia, OH",OH,414,"New Philadelphia, OH",OH,414,both,"New Philadelphia, OH",OH,ZHVI,False
+394912,"New Ulm, MN",MN,855,,,,left_only,"New Ulm, MN",MN,ZHVI,False
+394913,"New York, NY",NY,1,"New York, NY",NY,1,both,"New York, NY",NY,ZHVI,False
+394914,"Newberry, SC",SC,726,,,,left_only,"Newberry, SC",SC,ZHVI,False
+394915,"Newport, TN",TN,756,,,,left_only,"Newport, TN",TN,ZHVI,False
+394917,"Niles, MI",MI,282,"Niles, MI",MI,282,both,"Niles, MI",MI,ZHVI,False
+394918,"Nogales, AZ",AZ,625,"Nogales, AZ",AZ,625,both,"Nogales, AZ",AZ,ZHVI,False
+394919,"Norfolk, NE",NE,616,"Norfolk, NE",NE,616,both,"Norfolk, NE",NE,ZHVI,False
+394920,"North Platte, NE",NE,752,"North Platte, NE",NE,752,both,"North Platte, NE",NE,ZHVI,False
+394921,"North Vernon, IN",IN,841,,,,left_only,"North Vernon, IN",IN,ZHVI,False
+394922,"North Wilkesboro, NC",NC,501,"North Wilkesboro, NC",NC,501,both,"North Wilkesboro, NC",NC,ZHVI,False
+394923,"Norwalk, OH",OH,544,"Norwalk, OH",OH,544,both,"Norwalk, OH",OH,ZHVI,False
+394924,"Norwich, CT",CT,185,"Norwich, CT",CT,185,both,"Norwich, CT",CT,ZHVI,False
+394925,"Oak Harbor, WA",WA,428,"Oak Harbor, WA",WA,428,both,"Oak Harbor, WA",WA,ZHVI,False
+394927,"Ocala, FL",FL,149,"Ocala, FL",FL,149,both,"Ocala, FL",FL,ZHVI,False
+394928,"Ocean City, NJ",NJ,410,"Ocean City, NJ",NJ,410,both,"Ocean City, NJ",NJ,ZHVI,False
+394930,"Odessa, TX",TX,271,"Odessa, TX",TX,271,both,"Odessa, TX",TX,ZHVI,False
+394931,"Ogden, UT",UT,87,"Ogden, UT",UT,87,both,"Ogden, UT",UT,ZHVI,False
+394932,"Ogdensburg, NY",NY,369,"Ogdensburg, NY",NY,369,both,"Ogdensburg, NY",NY,ZHVI,False
+394933,"Oil City, PA",PA,597,,,,left_only,"Oil City, PA",PA,ZHVI,False
+394934,"Okeechobee, FL",FL,701,,,,left_only,"Okeechobee, FL",FL,ZHVI,False
+394935,"Oklahoma City, OK",OK,42,"Oklahoma City, OK",OK,42,both,"Oklahoma City, OK",OK,ZHVI,False
+394936,"Olean, NY",NY,459,"Olean, NY",NY,459,both,"Olean, NY",NY,ZHVI,False
+394937,"Olympia, WA",WA,172,"Olympia, WA",WA,172,both,"Olympia, WA",WA,ZHVI,False
+394938,"Omaha, NE",NE,59,"Omaha, NE",NE,59,both,"Omaha, NE",NE,ZHVI,False
+394939,"Oneonta, NY",NY,542,"Oneonta, NY",NY,542,both,"Oneonta, NY",NY,ZHVI,False
+394940,"Ontario, OR",OR,557,"Ontario, OR",OR,557,both,"Ontario, OR",OR,ZHVI,False
+394941,"Opelousas, LA",LA,440,"Opelousas, LA",LA,440,both,"Opelousas, LA",LA,ZHVI,False
+394942,"Orangeburg, SC",SC,429,"Orangeburg, SC",SC,429,both,"Orangeburg, SC",SC,ZHVI,False
+394943,"Orlando, FL",FL,22,"Orlando, FL",FL,22,both,"Orlando, FL",FL,ZHVI,False
+394944,"Oshkosh, WI",WI,257,"Oshkosh, WI",WI,257,both,"Oshkosh, WI",WI,ZHVI,False
+394945,"Oskaloosa, IA",IA,887,,,,left_only,"Oskaloosa, IA",IA,ZHVI,False
+394947,"Ottumwa, IA",IA,762,,,,left_only,"Ottumwa, IA",IA,ZHVI,False
+394948,"Owatonna, MN",MN,730,"Owatonna, MN",MN,730,both,"Owatonna, MN",MN,ZHVI,False
+394949,"Owensboro, KY",KY,346,"Owensboro, KY",KY,346,both,"Owensboro, KY",KY,ZHVI,False
+394951,"Oxford, MS",MS,564,"Oxford, MS",MS,564,both,"Oxford, MS",MS,ZHVI,False
+394952,"Oxnard, CA",CA,71,"Oxnard, CA",CA,71,both,"Oxnard, CA",CA,ZHVI,False
+394953,"Paducah, KY",KY,399,"Paducah, KY",KY,399,both,"Paducah, KY",KY,ZHVI,False
+394954,"Pahrump, NV",NV,601,"Pahrump, NV",NV,601,both,"Pahrump, NV",NV,ZHVI,False
+394955,"Palatka, FL",FL,479,"Palatka, FL",FL,479,both,"Palatka, FL",FL,ZHVI,False
+394956,"Palestine, TX",TX,547,"Palestine, TX",TX,547,both,"Palestine, TX",TX,ZHVI,False
+394957,"Palm Bay, FL",FL,97,"Palm Bay, FL",FL,97,both,"Palm Bay, FL",FL,ZHVI,False
+394959,"Pampa, TX",TX,888,,,,left_only,"Pampa, TX",TX,ZHVI,False
+394960,"Panama City, FL",FL,242,"Panama City, FL",FL,242,both,"Panama City, FL",FL,ZHVI,False
+394961,"Paragould, AR",AR,647,"Paragould, AR",AR,647,both,"Paragould, AR",AR,ZHVI,False
+394962,"Paris, TN",TN,800,"Paris, TN",TN,800,both,"Paris, TN",TN,ZHVI,False
+394963,"Paris, TX",TX,602,"Paris, TX",TX,602,both,"Paris, TX",TX,ZHVI,False
+394964,"Parkersburg, WV",WV,419,"Parkersburg, WV",WV,419,both,"Parkersburg, WV",WV,ZHVI,False
+394965,"Parsons, KS",KS,911,,,,left_only,"Parsons, KS",KS,ZHVI,False
+394967,"Payson, AZ",AZ,583,"Payson, AZ",AZ,583,both,"Payson, AZ",AZ,ZHVI,False
+394968,"Pecos, TX",TX,934,,,,left_only,"Pecos, TX",TX,ZHVI,False
+394971,"Pensacola, FL",FL,111,"Pensacola, FL",FL,111,both,"Pensacola, FL",FL,ZHVI,False
+394972,"Peoria, IL",IL,136,"Peoria, IL",IL,136,both,"Peoria, IL",IL,ZHVI,False
+394973,"Peru, IN",IN,753,,,,left_only,"Peru, IN",IN,ZHVI,False
+394974,"Philadelphia, PA",PA,7,"Philadelphia, PA",PA,7,both,"Philadelphia, PA",PA,ZHVI,False
+394976,"Phoenix, AZ",AZ,11,"Phoenix, AZ",AZ,11,both,"Phoenix, AZ",AZ,ZHVI,False
+394977,"Picayune, MS",MS,559,"Picayune, MS",MS,559,both,"Picayune, MS",MS,ZHVI,False
+394979,"Pierre, SD",SD,900,"Pierre, SD",SD,900,both,"Pierre, SD",SD,ZHVI,False
+394980,"Pine Bluff, AR",AR,421,"Pine Bluff, AR",AR,421,both,"Pine Bluff, AR",AR,ZHVI,False
+394981,"Pittsburg, KS",KS,708,"Pittsburg, KS",KS,708,both,"Pittsburg, KS",KS,ZHVI,False
+394982,"Pittsburgh, PA",PA,27,"Pittsburgh, PA",PA,27,both,"Pittsburgh, PA",PA,ZHVI,False
+394983,"Pittsfield, MA",MA,326,"Pittsfield, MA",MA,326,both,"Pittsfield, MA",MA,ZHVI,False
+394984,"Plainview, TX",TX,795,,,,left_only,"Plainview, TX",TX,ZHVI,False
+394985,"Platteville, WI",WI,591,"Platteville, WI",WI,591,both,"Platteville, WI",WI,ZHVI,False
+394986,"Plattsburgh, NY",NY,452,"Plattsburgh, NY",NY,452,both,"Plattsburgh, NY",NY,ZHVI,False
+394987,"Plymouth, IN",IN,635,"Plymouth, IN",IN,635,both,"Plymouth, IN",IN,ZHVI,False
+394988,"Pocatello, ID",ID,412,"Pocatello, ID",ID,412,both,"Pocatello, ID",ID,ZHVI,False
+394989,"Point Pleasant, WV",OH,572,,,,left_only,"Point Pleasant, WV",OH,ZHVI,False
+394990,"Ponca City, OK",OK,664,,,,left_only,"Ponca City, OK",OK,ZHVI,False
+394992,"Pontiac, IL",IL,754,,,,left_only,"Pontiac, IL",IL,ZHVI,False
+394993,"Poplar Bluff, MO",MO,581,,,,left_only,"Poplar Bluff, MO",MO,ZHVI,False
+394994,"Port Angeles, WA",WA,463,"Port Angeles, WA",WA,463,both,"Port Angeles, WA",WA,ZHVI,False
+394995,"Port St. Lucie, FL",FL,115,"Port St. Lucie, FL",FL,115,both,"Port St. Lucie, FL",FL,ZHVI,False
+394996,"Portales, NM",NM,915,"Portales, NM",NM,915,both,"Portales, NM",NM,ZHVI,False
+394997,"Portland, ME",ME,105,"Portland, ME",ME,105,both,"Portland, ME",ME,ZHVI,False
+394998,"Portland, OR",OR,25,"Portland, OR",OR,25,both,"Portland, OR",OR,ZHVI,False
+394999,"Portsmouth, OH",OH,474,,,,left_only,"Portsmouth, OH",OH,ZHVI,False
+395000,"Pottsville, PA",PA,304,"Pottsville, PA",PA,304,both,"Pottsville, PA",PA,ZHVI,False
+395003,"Price, UT",UT,912,"Price, UT",UT,912,both,"Price, UT",UT,ZHVI,False
+395004,"Prineville, OR",OR,872,"Prineville, OR",OR,872,both,"Prineville, OR",OR,ZHVI,False
+395005,"Providence, RI",RI,39,"Providence, RI",RI,39,both,"Providence, RI",RI,ZHVI,False
+395006,"Provo, UT",UT,92,"Provo, UT",UT,92,both,"Provo, UT",UT,ZHVI,False
+395007,"Pueblo, CO",CO,264,"Pueblo, CO",CO,264,both,"Pueblo, CO",CO,ZHVI,False
+395008,"Pullman, WA",WA,620,"Pullman, WA",WA,620,both,"Pullman, WA",WA,ZHVI,False
+395009,"Punta Gorda, FL",FL,237,"Punta Gorda, FL",FL,237,both,"Punta Gorda, FL",FL,ZHVI,False
+395010,"Quincy, IL",IL,468,"Quincy, IL",IL,468,both,"Quincy, IL",IL,ZHVI,False
+395011,"Racine, WI",WI,231,"Racine, WI",WI,231,both,"Racine, WI",WI,ZHVI,False
+395012,"Raleigh, NC",NC,43,"Raleigh, NC",NC,43,both,"Raleigh, NC",NC,ZHVI,False
+395013,"Rapid City, SD",SD,313,"Rapid City, SD",SD,313,both,"Rapid City, SD",SD,ZHVI,False
+395014,"Raymondville, TX",TX,907,,,,left_only,"Raymondville, TX",TX,ZHVI,False
+395015,"Reading, PA",PA,128,"Reading, PA",PA,128,both,"Reading, PA",PA,ZHVI,False
+395016,"Red Bluff, CA",CA,506,"Red Bluff, CA",CA,506,both,"Red Bluff, CA",CA,ZHVI,False
+395017,"Red Wing, MN",MN,624,"Red Wing, MN",MN,624,both,"Red Wing, MN",MN,ZHVI,False
+395018,"Redding, CA",CA,240,"Redding, CA",CA,240,both,"Redding, CA",CA,ZHVI,False
+395019,"Reno, NV",NV,113,"Reno, NV",NV,113,both,"Reno, NV",NV,ZHVI,False
+395020,"Rexburg, ID",ID,517,"Rexburg, ID",ID,517,both,"Rexburg, ID",ID,ZHVI,False
+395021,"Richmond, IN",IN,499,"Richmond, IN",IN,499,both,"Richmond, IN",IN,ZHVI,False
+395022,"Richmond, VA",VA,45,"Richmond, VA",VA,45,both,"Richmond, VA",VA,ZHVI,False
+395023,"Richmond, KY",KY,373,"Richmond, KY",KY,373,both,"Richmond, KY",KY,ZHVI,False
+395024,"Rio Grande City, TX",TX,503,,,,left_only,"Rio Grande City, TX",TX,ZHVI,False
+395025,"Riverside, CA",CA,13,"Riverside, CA",CA,13,both,"Riverside, CA",CA,ZHVI,False
+395026,"Riverton, WY",WY,705,"Riverton, WY",WY,705,both,"Riverton, WY",WY,ZHVI,False
+395027,"Roanoke Rapids, NC",NC,494,"Roanoke Rapids, NC",NC,494,both,"Roanoke Rapids, NC",NC,ZHVI,False
+395028,"Roanoke, VA",VA,164,"Roanoke, VA",VA,164,both,"Roanoke, VA",VA,ZHVI,False
+395029,"Rochelle, IL",IL,594,,,,left_only,"Rochelle, IL",IL,ZHVI,False
+395030,"Rochester, MN",MN,207,"Rochester, MN",MN,207,both,"Rochester, MN",MN,ZHVI,False
+395031,"Rochester, NY",NY,52,"Rochester, NY",NY,52,both,"Rochester, NY",NY,ZHVI,False
+395032,"Rock Springs, WY",WY,678,"Rock Springs, WY",WY,678,both,"Rock Springs, WY",WY,ZHVI,False
+395033,"Rockford, IL",IL,153,"Rockford, IL",IL,153,both,"Rockford, IL",IL,ZHVI,False
+395034,"Rockingham, NC",NC,669,,,,left_only,"Rockingham, NC",NC,ZHVI,False
+395036,"Rocky Mount, NC",NC,303,"Rocky Mount, NC",NC,303,both,"Rocky Mount, NC",NC,ZHVI,False
+395037,"Rolla, MO",MO,659,"Rolla, MO",MO,659,both,"Rolla, MO",MO,ZHVI,False
+395038,"Rome, GA",GA,401,"Rome, GA",GA,401,both,"Rome, GA",GA,ZHVI,False
+395039,"Roseburg, OR",OR,366,"Roseburg, OR",OR,366,both,"Roseburg, OR",OR,ZHVI,False
+395040,"Roswell, NM",NM,509,"Roswell, NM",NM,509,both,"Roswell, NM",NM,ZHVI,False
+395042,"Russellville, AR",AR,435,"Russellville, AR",AR,435,both,"Russellville, AR",AR,ZHVI,False
+395043,"Ruston, LA",LA,618,"Ruston, LA",LA,618,both,"Ruston, LA",LA,ZHVI,False
+395044,"Rutland, VT",VT,533,"Rutland, VT",VT,533,both,"Rutland, VT",VT,ZHVI,False
+395045,"Sacramento, CA",CA,26,"Sacramento, CA",CA,26,both,"Sacramento, CA",CA,ZHVI,False
+395046,"Safford, AZ",AZ,718,"Safford, AZ",AZ,718,both,"Safford, AZ",AZ,ZHVI,False
+395047,"Saginaw, MI",MI,233,"Saginaw, MI",MI,233,both,"Saginaw, MI",MI,ZHVI,False
+395048,"Salem, OR",OR,126,"Salem, OR",OR,126,both,"Salem, OR",OR,ZHVI,False
+395049,"Salina, KS",KS,537,"Salina, KS",KS,537,both,"Salina, KS",KS,ZHVI,False
+395050,"Salinas, CA",CA,125,"Salinas, CA",CA,125,both,"Salinas, CA",CA,ZHVI,False
+395051,"Salisbury, MD",DE,134,"Salisbury, MD",DE,134,both,"Salisbury, MD",DE,ZHVI,False
+395053,"Salt Lake City, UT",UT,48,"Salt Lake City, UT",UT,48,both,"Salt Lake City, UT",UT,ZHVI,False
+395054,"San Angelo, TX",TX,344,"San Angelo, TX",TX,344,both,"San Angelo, TX",TX,ZHVI,False
+395055,"San Antonio, TX",TX,24,"San Antonio, TX",TX,24,both,"San Antonio, TX",TX,ZHVI,False
+395056,"San Diego, CA",CA,17,"San Diego, CA",CA,17,both,"San Diego, CA",CA,ZHVI,False
+395057,"San Francisco, CA",CA,12,"San Francisco, CA",CA,12,both,"San Francisco, CA",CA,ZHVI,False
+395059,"San Jose, CA",CA,36,"San Jose, CA",CA,36,both,"San Jose, CA",CA,ZHVI,False
+395061,"San Luis Obispo, CA",CA,175,"San Luis Obispo, CA",CA,175,both,"San Luis Obispo, CA",CA,ZHVI,False
+395062,"Sandusky, OH",OH,469,"Sandusky, OH",OH,469,both,"Sandusky, OH",OH,ZHVI,False
+395063,"Sanford, NC",NC,522,"Sanford, NC",NC,522,both,"Sanford, NC",NC,ZHVI,False
+395065,"Santa Cruz, CA",CA,183,"Santa Cruz, CA",CA,183,both,"Santa Cruz, CA",CA,ZHVI,False
+395066,"Santa Fe, NM",NM,284,"Santa Fe, NM",NM,284,both,"Santa Fe, NM",NM,ZHVI,False
+395068,"Santa Rosa, CA",CA,112,"Santa Rosa, CA",CA,112,both,"Santa Rosa, CA",CA,ZHVI,False
+395069,"Sault Ste. Marie, MI",MI,738,,,,left_only,"Sault Ste. Marie, MI",MI,ZHVI,False
+395070,"Savannah, GA",GA,138,"Savannah, GA",GA,138,both,"Savannah, GA",GA,ZHVI,False
+395071,"Sayre, PA",PA,536,"Sayre, PA",PA,536,both,"Sayre, PA",PA,ZHVI,False
+395072,"Scottsbluff, NE",NE,724,"Scottsbluff, NE",NE,724,both,"Scottsbluff, NE",NE,ZHVI,False
+395073,"Scottsboro, AL",AL,587,,,,left_only,"Scottsboro, AL",AL,ZHVI,False
+395075,"Scranton, PA",PA,101,"Scranton, PA",PA,101,both,"Scranton, PA",PA,ZHVI,False
+395077,"Searcy, AR",AR,461,"Searcy, AR",AR,461,both,"Searcy, AR",AR,ZHVI,False
+395078,"Seattle, WA",WA,15,"Seattle, WA",WA,15,both,"Seattle, WA",WA,ZHVI,False
+395079,"Sebastian, FL",FL,274,"Sebastian, FL",FL,274,both,"Sebastian, FL",FL,ZHVI,False
+395080,"Sebring, FL",FL,390,"Sebring, FL",FL,390,both,"Sebring, FL",FL,ZHVI,False
+395081,"Sedalia, MO",MO,674,"Sedalia, MO",MO,674,both,"Sedalia, MO",MO,ZHVI,False
+395082,"Selinsgrove, PA",PA,699,,,,left_only,"Selinsgrove, PA",PA,ZHVI,False
+395083,"Selma, AL",AL,707,,,,left_only,"Selma, AL",AL,ZHVI,False
+395084,"Seneca Falls, NY",NY,784,"Seneca Falls, NY",NY,784,both,"Seneca Falls, NY",NY,ZHVI,False
+395085,"Seneca, SC",SC,457,"Seneca, SC",SC,457,both,"Seneca, SC",SC,ZHVI,False
+395086,"Sevierville, TN",TN,402,"Sevierville, TN",TN,402,both,"Sevierville, TN",TN,ZHVI,False
+395087,"Seymour, IN",IN,639,"Seymour, IN",IN,639,both,"Seymour, IN",IN,ZHVI,False
+395088,"Shawnee, OK",OK,482,"Shawnee, OK",OK,482,both,"Shawnee, OK",OK,ZHVI,False
+395089,"Sheboygan, WI",WI,352,"Sheboygan, WI",WI,352,both,"Sheboygan, WI",WI,ZHVI,False
+395090,"Shelby, NC",NC,394,"Shelby, NC",NC,394,both,"Shelby, NC",NC,ZHVI,False
+395091,"Shelbyville, TN",TN,606,"Shelbyville, TN",TN,606,both,"Shelbyville, TN",TN,ZHVI,False
+395092,"Shelton, WA",WA,510,"Shelton, WA",WA,510,both,"Shelton, WA",WA,ZHVI,False
+395093,"Sheridan, WY",WY,815,"Sheridan, WY",WY,815,both,"Sheridan, WY",WY,ZHVI,False
+395094,"Sherman, TX",TX,319,"Sherman, TX",TX,319,both,"Sherman, TX",TX,ZHVI,False
+395095,"Show Low, AZ",AZ,372,"Show Low, AZ",AZ,372,both,"Show Low, AZ",AZ,ZHVI,False
+395096,"Shreveport, LA",LA,141,"Shreveport, LA",LA,141,both,"Shreveport, LA",LA,ZHVI,False
+395097,"Sidney, OH",OH,619,"Sidney, OH",OH,619,both,"Sidney, OH",OH,ZHVI,False
+395098,"Sierra Vista, AZ",AZ,335,"Sierra Vista, AZ",AZ,335,both,"Sierra Vista, AZ",AZ,ZHVI,False
+395099,"Sikeston, MO",MO,717,"Sikeston, MO",MO,717,both,"Sikeston, MO",MO,ZHVI,False
+395100,"Silver City, NM",NM,835,,,,left_only,"Silver City, NM",NM,ZHVI,False
+395102,"Sioux City, IA",IA,297,"Sioux City, IA",IA,297,both,"Sioux City, IA",IA,ZHVI,False
+395103,"Sioux Falls, SD",SD,182,"Sioux Falls, SD",SD,182,both,"Sioux Falls, SD",SD,ZHVI,False
+395104,"Snyder, TX",TX,926,,,,left_only,"Snyder, TX",TX,ZHVI,False
+395105,"Somerset, KY",KY,513,"Somerset, KY",KY,513,both,"Somerset, KY",KY,ZHVI,False
+395106,"Somerset, PA",PA,475,,,,left_only,"Somerset, PA",PA,ZHVI,False
+395107,"South Bend, IN",IN,159,"South Bend, IN",IN,159,both,"South Bend, IN",IN,ZHVI,False
+395109,"Spartanburg, SC",SC,160,"Spartanburg, SC",SC,160,both,"Spartanburg, SC",SC,ZHVI,False
+395110,"Spearfish, SD",SD,858,"Spearfish, SD",SD,858,both,"Spearfish, SD",SD,ZHVI,False
+395111,"Spencer, IA",IA,928,,,,left_only,"Spencer, IA",IA,ZHVI,False
+395112,"Spirit Lake, IA",IA,922,"Spirit Lake, IA",IA,922,both,"Spirit Lake, IA",IA,ZHVI,False
+395113,"Spokane, WA",WA,100,"Spokane, WA",WA,100,both,"Spokane, WA",WA,ZHVI,False
+395114,"Springfield, IL",IL,220,"Springfield, IL",IL,220,both,"Springfield, IL",IL,ZHVI,False
+395115,"Springfield, MA",MA,85,"Springfield, MA",MA,85,both,"Springfield, MA",MA,ZHVI,False
+395116,"Springfield, MO",MO,118,"Springfield, MO",MO,118,both,"Springfield, MO",MO,ZHVI,False
+395117,"Springfield, OH",OH,316,"Springfield, OH",OH,316,both,"Springfield, OH",OH,ZHVI,False
+395118,"St. Cloud, MN",MN,230,"St. Cloud, MN",MN,230,both,"St. Cloud, MN",MN,ZHVI,False
+395119,"St. George, UT",UT,249,"St. George, UT",UT,249,both,"St. George, UT",UT,ZHVI,False
+395120,"St. Joseph, MO",MO,343,"St. Joseph, MO",MO,343,both,"St. Joseph, MO",MO,ZHVI,False
+395121,"St. Louis, MO",MO,21,"St. Louis, MO",MO,21,both,"St. Louis, MO",MO,ZHVI,False
+395122,"St. Marys, GA",GA,576,"St. Marys, GA",GA,576,both,"St. Marys, GA",GA,ZHVI,False
+395124,"Starkville, MS",MS,529,"Starkville, MS",MS,529,both,"Starkville, MS",MS,ZHVI,False
+395125,"State College, PA",PA,273,"State College, PA",PA,273,both,"State College, PA",PA,ZHVI,False
+395126,"Statesboro, GA",GA,453,"Statesboro, GA",GA,453,both,"Statesboro, GA",GA,ZHVI,False
+395128,"Staunton, VA",VA,338,"Staunton, VA",VA,338,both,"Staunton, VA",VA,ZHVI,False
+395129,"Stephenville, TX",TX,680,"Stephenville, TX",TX,680,both,"Stephenville, TX",TX,ZHVI,False
+395130,"Sterling, CO",CO,890,"Sterling, CO",CO,890,both,"Sterling, CO",CO,ZHVI,False
+395131,"Sterling, IL",IL,560,"Sterling, IL",IL,560,both,"Sterling, IL",IL,ZHVI,False
+395132,"Stevens Point, WI",WI,485,"Stevens Point, WI",WI,485,both,"Stevens Point, WI",WI,ZHVI,False
+395133,"Stillwater, OK",OK,444,"Stillwater, OK",OK,444,both,"Stillwater, OK",OK,ZHVI,False
+395134,"Stockton, CA",CA,77,"Stockton, CA",CA,77,both,"Stockton, CA",CA,ZHVI,False
+395135,"Storm Lake, IA",IA,903,,,,left_only,"Storm Lake, IA",IA,ZHVI,False
+395136,"Sturgis, MI",MI,532,"Sturgis, MI",MI,532,both,"Sturgis, MI",MI,ZHVI,False
+395137,"Sulphur Springs, TX",TX,745,"Sulphur Springs, TX",TX,745,both,"Sulphur Springs, TX",TX,ZHVI,False
+395138,"Summerville, GA",GA,868,,,,left_only,"Summerville, GA",GA,ZHVI,False
+395139,"Sumter, SC",SC,314,"Sumter, SC",SC,314,both,"Sumter, SC",SC,ZHVI,False
+395140,"Sunbury, PA",PA,415,"Sunbury, PA",PA,415,both,"Sunbury, PA",PA,ZHVI,False
+395141,"Susanville, CA",CA,793,"Susanville, CA",CA,793,both,"Susanville, CA",CA,ZHVI,False
+395142,"Sweetwater, TX",TX,933,,,,left_only,"Sweetwater, TX",TX,ZHVI,False
+395143,"Syracuse, NY",NY,91,"Syracuse, NY",NY,91,both,"Syracuse, NY",NY,ZHVI,False
+395144,"Tahlequah, OK",OK,626,"Tahlequah, OK",OK,626,both,"Tahlequah, OK",OK,ZHVI,False
+395145,"Talladega, AL",AL,443,"Talladega, AL",AL,443,both,"Talladega, AL",AL,ZHVI,False
+395146,"Tallahassee, FL",FL,145,"Tallahassee, FL",FL,145,both,"Tallahassee, FL",FL,ZHVI,False
+395148,"Tampa, FL",FL,18,"Tampa, FL",FL,18,both,"Tampa, FL",FL,ZHVI,False
+395149,"Taos, NM",NM,777,"Taos, NM",NM,777,both,"Taos, NM",NM,ZHVI,False
+395150,"Taylorville, IL",IL,781,,,,left_only,"Taylorville, IL",IL,ZHVI,False
+395151,"Terre Haute, IN",IN,235,"Terre Haute, IN",IN,235,both,"Terre Haute, IN",IN,ZHVI,False
+395152,"Texarkana, TX",TX,299,"Texarkana, TX",TX,299,both,"Texarkana, TX",TX,ZHVI,False
+395153,"The Villages, FL",FL,329,"The Villages, FL",FL,329,both,"The Villages, FL",FL,ZHVI,False
+395154,"Thomaston, GA",GA,843,,,,left_only,"Thomaston, GA",GA,ZHVI,False
+395155,"Thomasville, GA",GA,646,"Thomasville, GA",GA,646,both,"Thomasville, GA",GA,ZHVI,False
+395157,"Tiffin, OH",OH,570,,,,left_only,"Tiffin, OH",OH,ZHVI,False
+395158,"Tifton, GA",GA,688,,,,left_only,"Tifton, GA",GA,ZHVI,False
+395159,"Toccoa, GA",GA,848,,,,left_only,"Toccoa, GA",GA,ZHVI,False
+395160,"Toledo, OH",OH,93,"Toledo, OH",OH,93,both,"Toledo, OH",OH,ZHVI,False
+395161,"Topeka, KS",KS,199,"Topeka, KS",KS,199,both,"Topeka, KS",KS,ZHVI,False
+395162,"Torrington, CT",CT,236,"Torrington, CT",CT,236,both,"Torrington, CT",CT,ZHVI,False
+395163,"Traverse City, MI",MI,287,"Traverse City, MI",MI,287,both,"Traverse City, MI",MI,ZHVI,False
+395164,"Trenton, NJ",NJ,142,"Trenton, NJ",NJ,142,both,"Trenton, NJ",NJ,ZHVI,False
+395165,"Troy, AL",AL,788,,,,left_only,"Troy, AL",AL,ZHVI,False
+395166,"Truckee, CA",CA,389,"Truckee, CA",CA,389,both,"Truckee, CA",CA,ZHVI,False
+395167,"Tucson, AZ",AZ,54,"Tucson, AZ",AZ,54,both,"Tucson, AZ",AZ,ZHVI,False
+395168,"Tullahoma, TN",TN,374,"Tullahoma, TN",TN,374,both,"Tullahoma, TN",TN,ZHVI,False
+395169,"Tulsa, OK",OK,56,"Tulsa, OK",OK,56,both,"Tulsa, OK",OK,ZHVI,False
+395170,"Tupelo, MS",MS,269,"Tupelo, MS",MS,269,both,"Tupelo, MS",MS,ZHVI,False
+395171,"Tuscaloosa, AL",AL,188,"Tuscaloosa, AL",AL,188,both,"Tuscaloosa, AL",AL,ZHVI,False
+395173,"Twin Falls, ID",ID,361,"Twin Falls, ID",ID,361,both,"Twin Falls, ID",ID,ZHVI,False
+395174,"Tyler, TX",TX,201,"Tyler, TX",TX,201,both,"Tyler, TX",TX,ZHVI,False
+395175,"Ukiah, CA",CA,416,"Ukiah, CA",CA,416,both,"Ukiah, CA",CA,ZHVI,False
+395176,"Union City, TN",TN,816,,,,left_only,"Union City, TN",TN,ZHVI,False
+395178,"Urbana, OH",OH,712,"Urbana, OH",OH,712,both,"Urbana, OH",OH,ZHVI,False
+395179,"Utica, NY",NY,169,"Utica, NY",NY,169,both,"Utica, NY",NY,ZHVI,False
+395181,"Uvalde, TX",TX,865,,,,left_only,"Uvalde, TX",TX,ZHVI,False
+395182,"Valdosta, GA",GA,300,"Valdosta, GA",GA,300,both,"Valdosta, GA",GA,ZHVI,False
+395183,"Vallejo, CA",CA,123,"Vallejo, CA",CA,123,both,"Vallejo, CA",CA,ZHVI,False
+395185,"Van Wert, OH",OH,828,,,,left_only,"Van Wert, OH",OH,ZHVI,False
+395186,"Vermillion, SD",SD,932,,,,left_only,"Vermillion, SD",SD,ZHVI,False
+395187,"Vernal, UT",UT,760,"Vernal, UT",UT,760,both,"Vernal, UT",UT,ZHVI,False
+395188,"Vernon, TX",TX,938,,,,left_only,"Vernon, TX",TX,ZHVI,False
+395189,"Vicksburg, MS",MS,653,,,,left_only,"Vicksburg, MS",MS,ZHVI,False
+395190,"Victoria, TX",TX,400,"Victoria, TX",TX,400,both,"Victoria, TX",TX,ZHVI,False
+395191,"Vidalia, GA",GA,758,,,,left_only,"Vidalia, GA",GA,ZHVI,False
+395192,"Vincennes, IN",IN,750,,,,left_only,"Vincennes, IN",IN,ZHVI,False
+395193,"Vineland, NJ",NJ,278,"Vineland, NJ",NJ,278,both,"Vineland, NJ",NJ,ZHVI,False
+395194,"Virginia Beach, VA",VA,38,"Virginia Beach, VA",VA,38,both,"Virginia Beach, VA",VA,ZHVI,False
+395195,"Visalia, CA",CA,119,"Visalia, CA",CA,119,both,"Visalia, CA",CA,ZHVI,False
+395196,"Wabash, IN",IN,810,,,,left_only,"Wabash, IN",IN,ZHVI,False
+395197,"Waco, TX",TX,178,"Waco, TX",TX,178,both,"Waco, TX",TX,ZHVI,False
+395198,"Wahpeton, ND",ND,882,"Wahpeton, ND",ND,882,both,"Wahpeton, ND",ND,ZHVI,False
+395199,"Walla Walla, WA",WA,525,"Walla Walla, WA",WA,525,both,"Walla Walla, WA",WA,ZHVI,False
+395201,"Wapakoneta, OH",OH,634,"Wapakoneta, OH",OH,634,both,"Wapakoneta, OH",OH,ZHVI,False
+395202,"Warner Robins, GA",GA,234,"Warner Robins, GA",GA,234,both,"Warner Robins, GA",GA,ZHVI,False
+395203,"Warren, PA",PA,710,,,,left_only,"Warren, PA",PA,ZHVI,False
+395204,"Warrensburg, MO",MO,578,"Warrensburg, MO",MO,578,both,"Warrensburg, MO",MO,ZHVI,False
+395205,"Warsaw, IN",IN,451,"Warsaw, IN",IN,451,both,"Warsaw, IN",IN,ZHVI,False
+395206,"Washington Court House, OH",OH,825,"Washington Court House, OH",OH,825,both,"Washington Court House, OH",OH,ZHVI,False
+395207,"Washington, IN",IN,787,,,,left_only,"Washington, IN",IN,ZHVI,False
+395208,"Washington, NC",NC,656,"Washington, NC",NC,656,both,"Washington, NC",NC,ZHVI,False
+395209,"Washington, DC",VA,6,"Washington, DC",VA,6,both,"Washington, DC",VA,ZHVI,False
+395210,"Waterloo, IA",IA,261,"Waterloo, IA",IA,261,both,"Waterloo, IA",IA,ZHVI,False
+395211,"Watertown, SD",SD,773,"Watertown, SD",SD,773,both,"Watertown, SD",SD,ZHVI,False
+395212,"Watertown, WI",WI,430,"Watertown, WI",WI,430,both,"Watertown, WI",WI,ZHVI,False
+395213,"Watertown, NY",NY,351,"Watertown, NY",NY,351,both,"Watertown, NY",NY,ZHVI,False
+395214,"Wauchula, FL",FL,859,,,,left_only,"Wauchula, FL",FL,ZHVI,False
+395215,"Wausau, WI",WI,266,"Wausau, WI",WI,266,both,"Wausau, WI",WI,ZHVI,False
+395216,"Waycross, GA",GA,563,"Waycross, GA",GA,563,both,"Waycross, GA",GA,ZHVI,False
+395217,"Weirton, WV",OH,353,"Weirton, WV",OH,353,both,"Weirton, WV",OH,ZHVI,False
+395218,"Wenatchee, WA",WA,345,"Wenatchee, WA",WA,345,both,"Wenatchee, WA",WA,ZHVI,False
+395219,"West Plains, MO",MO,700,,,,left_only,"West Plains, MO",MO,ZHVI,False
+395221,"Wheeling, WV",OH,309,"Wheeling, WV",OH,309,both,"Wheeling, WV",OH,ZHVI,False
+395222,"Whitewater, WI",WI,375,"Whitewater, WI",WI,375,both,"Whitewater, WI",WI,ZHVI,False
+395223,"Wichita Falls, TX",TX,298,"Wichita Falls, TX",TX,298,both,"Wichita Falls, TX",TX,ZHVI,False
+395224,"Wichita, KS",KS,94,"Wichita, KS",KS,94,both,"Wichita, KS",KS,ZHVI,False
+395225,"Williamsport, PA",PA,359,"Williamsport, PA",PA,359,both,"Williamsport, PA",PA,ZHVI,False
+395227,"Williston, ND",ND,715,"Williston, ND",ND,715,both,"Williston, ND",ND,ZHVI,False
+395228,"Willmar, MN",MN,668,"Willmar, MN",MN,668,both,"Willmar, MN",MN,ZHVI,False
+395229,"Wilmington, NC",NC,174,"Wilmington, NC",NC,174,both,"Wilmington, NC",NC,ZHVI,False
+395230,"Wilmington, OH",OH,682,"Wilmington, OH",OH,682,both,"Wilmington, OH",OH,ZHVI,False
+395231,"Wilson, NC",NC,455,"Wilson, NC",NC,455,both,"Wilson, NC",NC,ZHVI,False
+395232,"Winchester, VA",VA,308,"Winchester, VA",VA,308,both,"Winchester, VA",VA,ZHVI,False
+395234,"Winona, MN",MN,603,"Winona, MN",MN,603,both,"Winona, MN",MN,ZHVI,False
+395235,"Winston, NC",NC,89,"Winston, NC",NC,89,both,"Winston, NC",NC,ZHVI,False
+395236,"Woodward, OK",OK,871,,,,left_only,"Woodward, OK",OK,ZHVI,False
+395237,,,,"Wooster, OH",OH,355,right_only,"Wooster, OH",OH,ZORI,False
+395238,"Worcester, MA",MA,58,"Worcester, MA",MA,58,both,"Worcester, MA",MA,ZHVI,False
+395239,"Worthington, MN",MN,885,,,,left_only,"Worthington, MN",MN,ZHVI,False
+395240,"Yakima, WA",WA,193,"Yakima, WA",WA,193,both,"Yakima, WA",WA,ZHVI,False
+395241,"Yankton, SD",SD,881,"Yankton, SD",SD,881,both,"Yankton, SD",SD,ZHVI,False
+395244,"York, PA",PA,122,"York, PA",PA,122,both,"York, PA",PA,ZHVI,False
+395245,"Youngstown, OH",OH,106,"Youngstown, OH",OH,106,both,"Youngstown, OH",OH,ZHVI,False
+395246,"Yuba City, CA",CA,247,"Yuba City, CA",CA,247,both,"Yuba City, CA",CA,ZHVI,False
+395247,"Yuma, AZ",AZ,225,"Yuma, AZ",AZ,225,both,"Yuma, AZ",AZ,ZHVI,False
+395248,"Zanesville, OH",OH,426,"Zanesville, OH",OH,426,both,"Zanesville, OH",OH,ZHVI,False
+753865,"Bardstown, KY",KY,633,"Bardstown, KY",KY,633,both,"Bardstown, KY",KY,ZHVI,False
+753866,"Big Stone Gap, VA",VA,695,,,,left_only,"Big Stone Gap, VA",VA,ZHVI,False
+753869,"Bloomington, IL",IL,255,"Bloomington, IL",IL,255,both,"Bloomington, IL",IL,ZHVI,False
+753871,"Breckenridge, CO",CO,811,"Breckenridge, CO",CO,811,both,"Breckenridge, CO",CO,ZHVI,False
+753872,"California, MD",MD,361,"California, MD",MD,361,both,"California, MD",MD,ZHVI,False
+753874,"Craig, CO",CO,937,,,,left_only,"Craig, CO",CO,ZHVI,False
+753875,"Crestview, FL",FL,176,"Crestview, FL",FL,176,both,"Crestview, FL",FL,ZHVI,False
+753877,"Cullowhee, NC",NC,554,"Cullowhee, NC",NC,554,both,"Cullowhee, NC",NC,ZHVI,False
+753878,"Dayton, TN",TN,797,"Dayton, TN",TN,797,both,"Dayton, TN",TN,ZHVI,False
+753879,"Elkins, WV",WV,836,,,,left_only,"Elkins, WV",WV,ZHVI,False
+753880,"Fairfield, IA",IA,930,,,,left_only,"Fairfield, IA",IA,ZHVI,False
+753881,"Glenwood Springs, CO",CO,456,"Glenwood Springs, CO",CO,456,both,"Glenwood Springs, CO",CO,ZHVI,False
+753884,"Hailey, ID",ID,866,"Hailey, ID",ID,866,both,"Hailey, ID",ID,ZHVI,False
+753887,"Hermiston, OR",OR,417,"Hermiston, OR",OR,417,both,"Hermiston, OR",OR,ZHVI,False
+753889,"Hillsdale, MI",MI,645,"Hillsdale, MI",MI,645,both,"Hillsdale, MI",MI,ZHVI,False
+753890,"Holland, MI",MI,347,"Holland, MI",MI,347,both,"Holland, MI",MI,ZHVI,False
+753892,"Jackson, OH",OH,798,,,,left_only,"Jackson, OH",OH,ZHVI,False
+753893,"Jefferson, GA",GA,477,"Jefferson, GA",GA,477,both,"Jefferson, GA",GA,ZHVI,False
+753895,"Lafayette, IN",IN,208,"Lafayette, IN",IN,208,both,"Lafayette, IN",IN,ZHVI,False
+753899,"Los Angeles, CA",CA,2,"Los Angeles, CA",CA,2,both,"Los Angeles, CA",CA,ZHVI,False
+753901,"Ludington, MI",MI,822,"Ludington, MI",MI,822,both,"Ludington, MI",MI,ZHVI,False
+753902,"Malvern, AR",AR,789,"Malvern, AR",AR,789,both,"Malvern, AR",AR,ZHVI,False
+753903,"Marietta, OH",OH,538,"Marietta, OH",OH,538,both,"Marietta, OH",OH,ZHVI,False
+753904,"Marion, NC",NC,661,"Marion, NC",NC,661,both,"Marion, NC",NC,ZHVI,False
+753905,"Newport, OR",OR,604,"Newport, OR",OR,604,both,"Newport, OR",OR,ZHVI,False
+753906,"North Port, FL",FL,73,"North Port, FL",FL,73,both,"North Port, FL",FL,ZHVI,False
+753908,"Othello, WA",WA,909,,,,left_only,"Othello, WA",WA,ZHVI,False
+753909,"Ottawa, KS",KS,854,,,,left_only,"Ottawa, KS",KS,ZHVI,False
+753911,"Ozark, AL",AL,608,"Ozark, AL",AL,608,both,"Ozark, AL",AL,ZHVI,False
+753912,"Pinehurst, NC",NC,398,"Pinehurst, NC",NC,398,both,"Pinehurst, NC",NC,ZHVI,False
+753914,"Port Lavaca, TX",TX,908,"Port Lavaca, TX",TX,908,both,"Port Lavaca, TX",TX,ZHVI,False
+753915,"Salem, OH",OH,388,,,,left_only,"Salem, OH",OH,ZHVI,False
+753916,"Sandpoint, ID",ID,632,"Sandpoint, ID",ID,632,both,"Sandpoint, ID",ID,ZHVI,False
+753917,"Santa Maria, CA",CA,124,"Santa Maria, CA",CA,124,both,"Santa Maria, CA",CA,ZHVI,False
+753918,"Shawano, WI",WI,652,,,,left_only,"Shawano, WI",WI,ZHVI,False
+753920,"Sonora, CA",CA,569,"Sonora, CA",CA,569,both,"Sonora, CA",CA,ZHVI,False
+753921,"Steamboat Springs, CO",CO,867,"Steamboat Springs, CO",CO,867,both,"Steamboat Springs, CO",CO,ZHVI,False
+753923,"The Dalles, OR",OR,849,"The Dalles, OR",OR,849,both,"The Dalles, OR",OR,ZHVI,False
+753924,"Urban Honolulu, HI",HI,55,"Urban Honolulu, HI",HI,55,both,"Urban Honolulu, HI",HI,ZHVI,False
+753925,"Vineyard Haven, MA",MA,910,,,,left_only,"Vineyard Haven, MA",MA,ZHVI,False
+753926,"Weatherford, OK",OK,831,,,,left_only,"Weatherford, OK",OK,ZHVI,False
+753927,"Winnemucca, NV",NV,924,,,,left_only,"Winnemucca, NV",NV,ZHVI,False
+753928,"Wisconsin Rapids, WI",WI,476,"Wisconsin Rapids, WI",WI,476,both,"Wisconsin Rapids, WI",WI,ZHVI,False
+753929,"Zapata, TX",TX,935,,,,left_only,"Zapata, TX",TX,ZHVI,False
+786252,,,,"Bonham, TX",TX,761,right_only,"Bonham, TX",TX,ZORI,False
+786253,,,,"Brownsville, TN",TN,921,right_only,"Brownsville, TN",TN,ZORI,False
+786262,,,,"Pella, IA",IA,786,right_only,"Pella, IA",IA,ZORI,False
+845158,,,,"Dayton, OH",OH,74,right_only,"Dayton, OH",OH,ZORI,False
+845159,,,,"Poughkeepsie, NY",NY,86,right_only,"Poughkeepsie, NY",NY,ZORI,False
+845160,,,,"Prescott Valley, AZ",AZ,198,right_only,"Prescott Valley, AZ",AZ,ZORI,False
+845162,,,,"Granbury, TX",TX,535,right_only,"Granbury, TX",TX,ZORI,False
+845163,,,,"Jasper, AL",AL,508,right_only,"Jasper, AL",AL,ZORI,False
+845164,,,,"Lebanon, NH",NH,211,right_only,"Lebanon, NH",NH,ZORI,False
+845167,,,,"Ottawa, IL",IL,296,right_only,"Ottawa, IL",IL,ZORI,False
+845169,,,,"Rockport, TX",TX,874,right_only,"Rockport, TX",TX,ZORI,False

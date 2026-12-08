@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "checks_passed": 22,
+  "checks": [
+    "SQLite integrity check",
+    "SQLite foreign key check",
+    "Unique source housing keys",
+    "All housing keys preserved through left joins",
+    "Every housing value, missing value, and monthly count preserved",
+    "Income source and stored keys agree and are unique",
+    "All income estimates and margins of error preserved",
+    "Every CBSA and income join checked against source validity windows",
+    "No fabricated 2020 income",
+    "2020 income stays missing and income-analysis eligibility disabled",
+    "Study years restricted to 2019 through 2024",
+    "All six annual mortgage rates present",
+    "Mortgage means, weekly counts, missingness, and percent-to-decimal units independently checked",
+    "Every integrated row uses its national annual rate",
+    "Screened CBSA-year housing keys unique",
+    "Unsafe matches and incomplete rows excluded from eligibility",
+    "Fixed sample covers every income-analysis year",
+    "Analysis sample CBSA-year keys unique",
+    "Five-year coverage checked for every selected region",
+    "Provisional geographic status retained",
+    "Integrated and analysis CSVs match SQLite in every field",
+    "Raw hashes match database provenance"
+  ],
+  "counts": {
+    "all_housing_rows": 5442,
+    "regions": 907,
+    "income_rows": 1962,
+    "annual_rate_rows": 6,
+    "candidate_regions": 100,
+    "candidate_analysis_rows": 500
+  },
+  "geography_status": "provisional; 2019-to-2020 comparability and Zillow boundary vintage remain unverified",
+  "indicator_status": "Integrated inputs validated here; see metrics_validation_results.json for indicator validation."
+}

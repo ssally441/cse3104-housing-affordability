@@ -1,0 +1,101 @@
+zillow_region_id,region_name,size_rank_zhvi,metadata_review_required,complete_housing_years_5,eligible_housing_5_years,eligible_housing_6_years,eligible_housing_5_years_strict12,missing_analysis_years,housing_eligibility_reason,in_zhvi_top100,acs_review_status
+394913,"New York, NY",1.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753899,"Los Angeles, CA",2.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394463,"Chicago, IL",3.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394514,"Dallas, TX",4.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394692,"Houston, TX",5.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395209,"Washington, DC",6.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394974,"Philadelphia, PA",7.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394856,"Miami, FL",8.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394347,"Atlanta, GA",9.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394404,"Boston, MA",10.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394976,"Phoenix, AZ",11.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395057,"San Francisco, CA",12.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395025,"Riverside, CA",13.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394532,"Detroit, MI",14.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395078,"Seattle, WA",15.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394865,"Minneapolis, MN",16.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395056,"San Diego, CA",17.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395148,"Tampa, FL",18.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394530,"Denver, CO",19.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394358,"Baltimore, MD",20.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395121,"St. Louis, MO",21.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394943,"Orlando, FL",22.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394458,"Charlotte, NC",23.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395055,"San Antonio, TX",24.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394998,"Portland, OR",25.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395045,"Sacramento, CA",26.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394982,"Pittsburgh, PA",27.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394466,"Cincinnati, OH",28.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394355,"Austin, TX",29.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394775,"Las Vegas, NV",30.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394735,"Kansas City, MO",31.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394492,"Columbus, OH",32.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394705,"Indianapolis, IN",34.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394475,"Cleveland, OH",35.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395059,"San Jose, CA",36.0,False,5,True,True,False,,passes housing coverage; ACS review pending,True,not_assessed
+394902,"Nashville, TN",37.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395194,"Virginia Beach, VA",38.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395005,"Providence, RI",39.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394714,"Jacksonville, FL",40.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394862,"Milwaukee, WI",41.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394935,"Oklahoma City, OK",42.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395012,"Raleigh, NC",43.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394849,"Memphis, TN",44.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395022,"Richmond, VA",45.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394807,"Louisville, KY",46.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394910,"New Orleans, LA",47.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395053,"Salt Lake City, UT",48.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394669,"Hartford, CT",49.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394425,"Buffalo, NY",50.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394388,"Birmingham, AL",51.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395031,"Rochester, NY",52.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394640,"Grand Rapids, MI",53.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395167,"Tucson, AZ",54.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753924,"Urban Honolulu, HI",55.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395169,"Tulsa, OK",56.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394619,"Fresno, CA",57.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395238,"Worcester, MA",58.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394938,"Omaha, NE",59.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394415,"Bridgeport, CT",60.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394653,"Greenville, SC",61.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394312,"Albuquerque, NM",62.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394357,"Bakersfield, CA",63.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394308,"Albany, NY",64.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394753,"Knoxville, TN",65.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394367,"Baton Rouge, LA",66.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394843,"McAllen, TX",67.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394908,"New Haven, CT",68.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394561,"El Paso, TX",69.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394318,"Allentown, PA",70.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394952,"Oxnard, CA",71.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394486,"Columbia, SC",72.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753906,"North Port, FL",73.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394457,"Charleston, SC",75.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394648,"Greensboro, NC",76.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395134,"Stockton, CA",77.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394440,"Cape Coral, FL",78.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394399,"Boise City, ID",79.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394484,"Colorado Springs, CO",80.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394798,"Little Rock, AR",81.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394766,"Lakeland, FL",82.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394304,"Akron, OH",83.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394531,"Des Moines, IA",84.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395115,"Springfield, MA",85.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394931,"Ogden, UT",87.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394816,"Madison, WI",88.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395235,"Winston, NC",89.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394528,"Deltona, FL",90.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395143,"Syracuse, NY",91.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395006,"Provo, UT",92.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395160,"Toledo, OH",93.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395224,"Wichita, KS",94.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394549,"Durham, NC",95.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394352,"Augusta, GA",96.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394957,"Palm Bay, FL",97.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394711,"Jackson, MS",98.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394666,"Harrisburg, PA",99.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395113,"Spokane, WA",100.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395075,"Scranton, PA",101.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394460,"Chattanooga, TN",102.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394871,"Modesto, CA",103.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed

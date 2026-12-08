@@ -1,0 +1,17 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local configuration and machine files
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Runtime logs; saved validation reports remain versioned
+reports/run_logs/

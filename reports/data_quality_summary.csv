@@ -1,0 +1,7 @@
+year,housing_rows,mapped_rows,complete_housing_rows,income_present_rows,complete_input_rows,screened_complete_rows,selected_sample_rows,selected_complete_rows
+2019,907,403,296,375,281,218,100,100
+2020,907,403,297,0,0,0,100,0
+2021,907,403,318,375,295,230,100,100
+2022,907,403,378,375,331,259,100,100
+2023,907,403,448,403,367,285,100,100
+2024,907,403,514,403,382,295,100,100

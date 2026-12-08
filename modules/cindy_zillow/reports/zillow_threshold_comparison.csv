@@ -1,0 +1,9 @@
+period,scope,minimum_months,complete_region_years,regions_complete_all_years
+income_analysis_5_years,all_regions,10,1954,296
+income_analysis_5_years,all_regions,12,1856,278
+income_analysis_5_years,zhvi_top100,10,500,100
+income_analysis_5_years,zhvi_top100,12,499,99
+housing_6_years,all_regions,10,2251,296
+housing_6_years,all_regions,12,2149,277
+housing_6_years,zhvi_top100,10,600,100
+housing_6_years,zhvi_top100,12,598,98

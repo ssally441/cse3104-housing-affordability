@@ -1,0 +1,501 @@
+zillow_region_id,zillow_name,size_rank_zhvi,cbsa_code,year,acs_name,median_household_income,income_moe,acs_geo_id,income_status
+753899,"Los Angeles, CA",2.0,31080,2019,"Los Angeles-Long Beach-Anaheim, CA Metro Area",77774,850,310M500US31080,valid
+753899,"Los Angeles, CA",2.0,31080,2021,"Los Angeles-Long Beach-Anaheim, CA Metro Area",82503,785,310M600US31080,valid
+753899,"Los Angeles, CA",2.0,31080,2022,"Los Angeles-Long Beach-Anaheim, CA Metro Area",87743,878,310M600US31080,valid
+753899,"Los Angeles, CA",2.0,31080,2023,"Los Angeles-Long Beach-Anaheim, CA Metro Area",91960,779,310M700US31080,valid
+753899,"Los Angeles, CA",2.0,31080,2024,"Los Angeles-Long Beach-Anaheim, CA Metro Area",96405,980,310M700US31080,valid
+394514,"Dallas, TX",4.0,19100,2019,"Dallas-Fort Worth-Arlington, TX Metro Area",72265,610,310M500US19100,valid
+394514,"Dallas, TX",4.0,19100,2021,"Dallas-Fort Worth-Arlington, TX Metro Area",75975,920,310M600US19100,valid
+394514,"Dallas, TX",4.0,19100,2022,"Dallas-Fort Worth-Arlington, TX Metro Area",82823,1022,310M600US19100,valid
+394514,"Dallas, TX",4.0,19100,2023,"Dallas-Fort Worth-Arlington, TX Metro Area",86860,1138,310M700US19100,valid
+394514,"Dallas, TX",4.0,19100,2024,"Dallas-Fort Worth-Arlington, TX Metro Area",92733,1281,310M700US19100,valid
+394974,"Philadelphia, PA",7.0,37980,2019,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",74533,889,310M500US37980,valid
+394974,"Philadelphia, PA",7.0,37980,2021,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",80007,1028,310M600US37980,valid
+394974,"Philadelphia, PA",7.0,37980,2022,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",84123,976,310M600US37980,valid
+394974,"Philadelphia, PA",7.0,37980,2023,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",86867,1004,310M700US37980,valid
+394974,"Philadelphia, PA",7.0,37980,2024,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",90850,1092,310M700US37980,valid
+394856,"Miami, FL",8.0,33100,2019,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",60141,680,310M500US33100,valid
+394856,"Miami, FL",8.0,33100,2021,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",63814,803,310M600US33100,valid
+394856,"Miami, FL",8.0,33100,2022,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",70769,1077,310M600US33100,valid
+394856,"Miami, FL",8.0,33100,2023,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",76271,970,310M700US33100,valid
+394856,"Miami, FL",8.0,33100,2024,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",80625,777,310M700US33100,valid
+394404,"Boston, MA",10.0,14460,2019,"Boston-Cambridge-Newton, MA-NH Metro Area",94430,1212,310M500US14460,valid
+394404,"Boston, MA",10.0,14460,2021,"Boston-Cambridge-Newton, MA-NH Metro Area",100750,1474,310M600US14460,valid
+394404,"Boston, MA",10.0,14460,2022,"Boston-Cambridge-Newton, MA-NH Metro Area",104299,1371,310M600US14460,valid
+394404,"Boston, MA",10.0,14460,2023,"Boston-Cambridge-Newton, MA-NH Metro Area",110697,1909,310M700US14460,valid
+394404,"Boston, MA",10.0,14460,2024,"Boston-Cambridge-Newton, MA-NH Metro Area",117825,2297,310M700US14460,valid
+394976,"Phoenix, AZ",11.0,38060,2019,"Phoenix-Mesa-Chandler, AZ Metro Area",67896,986,310M500US38060,valid
+394976,"Phoenix, AZ",11.0,38060,2021,"Phoenix-Mesa-Chandler, AZ Metro Area",75731,741,310M600US38060,valid
+394976,"Phoenix, AZ",11.0,38060,2022,"Phoenix-Mesa-Chandler, AZ Metro Area",82884,1345,310M600US38060,valid
+394976,"Phoenix, AZ",11.0,38060,2023,"Phoenix-Mesa-Chandler, AZ Metro Area",85700,1382,310M700US38060,valid
+394976,"Phoenix, AZ",11.0,38060,2024,"Phoenix-Mesa-Chandler, AZ Metro Area",90133,1235,310M700US38060,valid
+395057,"San Francisco, CA",12.0,41860,2019,"San Francisco-Oakland-Berkeley, CA Metro Area",114696,1965,310M500US41860,valid
+395057,"San Francisco, CA",12.0,41860,2021,"San Francisco-Oakland-Berkeley, CA Metro Area",116005,2033,310M600US41860,valid
+395057,"San Francisco, CA",12.0,41860,2022,"San Francisco-Oakland-Berkeley, CA Metro Area",128151,2318,310M600US41860,valid
+395057,"San Francisco, CA",12.0,41860,2023,"San Francisco-Oakland-Fremont, CA Metro Area",127792,2754,310M700US41860,valid
+395057,"San Francisco, CA",12.0,41860,2024,"San Francisco-Oakland-Fremont, CA Metro Area",135590,2210,310M700US41860,valid
+395025,"Riverside, CA",13.0,40140,2019,"Riverside-San Bernardino-Ontario, CA Metro Area",70954,1028,310M500US40140,valid
+395025,"Riverside, CA",13.0,40140,2021,"Riverside-San Bernardino-Ontario, CA Metro Area",77018,1484,310M600US40140,valid
+395025,"Riverside, CA",13.0,40140,2022,"Riverside-San Bernardino-Ontario, CA Metro Area",82803,1482,310M600US40140,valid
+395025,"Riverside, CA",13.0,40140,2023,"Riverside-San Bernardino-Ontario, CA Metro Area",87843,1368,310M700US40140,valid
+395025,"Riverside, CA",13.0,40140,2024,"Riverside-San Bernardino-Ontario, CA Metro Area",91013,1028,310M700US40140,valid
+394532,"Detroit, MI",14.0,19820,2019,"Detroit-Warren-Dearborn, MI Metro Area",63474,891,310M500US19820,valid
+394532,"Detroit, MI",14.0,19820,2021,"Detroit-Warren-Dearborn, MI Metro Area",67153,871,310M600US19820,valid
+394532,"Detroit, MI",14.0,19820,2022,"Detroit-Warren-Dearborn, MI Metro Area",71265,1048,310M600US19820,valid
+394532,"Detroit, MI",14.0,19820,2023,"Detroit-Warren-Dearborn, MI Metro Area",72574,867,310M700US19820,valid
+394532,"Detroit, MI",14.0,19820,2024,"Detroit-Warren-Dearborn, MI Metro Area",76403,998,310M700US19820,valid
+395078,"Seattle, WA",15.0,42660,2019,"Seattle-Tacoma-Bellevue, WA Metro Area",94027,1540,310M500US42660,valid
+395078,"Seattle, WA",15.0,42660,2021,"Seattle-Tacoma-Bellevue, WA Metro Area",101721,1148,310M600US42660,valid
+395078,"Seattle, WA",15.0,42660,2022,"Seattle-Tacoma-Bellevue, WA Metro Area",106909,1271,310M600US42660,valid
+395078,"Seattle, WA",15.0,42660,2023,"Seattle-Tacoma-Bellevue, WA Metro Area",110744,1836,310M700US42660,valid
+395078,"Seattle, WA",15.0,42660,2024,"Seattle-Tacoma-Bellevue, WA Metro Area",112388,2026,310M700US42660,valid
+394865,"Minneapolis, MN",16.0,33460,2019,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",83698,1193,310M500US33460,valid
+394865,"Minneapolis, MN",16.0,33460,2021,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",87433,1286,310M600US33460,valid
+394865,"Minneapolis, MN",16.0,33460,2022,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",91341,1097,310M600US33460,valid
+394865,"Minneapolis, MN",16.0,33460,2023,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",95102,1280,310M700US33460,valid
+394865,"Minneapolis, MN",16.0,33460,2024,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",97928,1589,310M700US33460,valid
+395056,"San Diego, CA",17.0,41740,2019,"San Diego-Chula Vista-Carlsbad, CA Metro Area",83985,1908,310M500US41740,valid
+395056,"San Diego, CA",17.0,41740,2021,"San Diego-Chula Vista-Carlsbad, CA Metro Area",91003,1377,310M600US41740,valid
+395056,"San Diego, CA",17.0,41740,2022,"San Diego-Chula Vista-Carlsbad, CA Metro Area",98928,2263,310M600US41740,valid
+395056,"San Diego, CA",17.0,41740,2023,"San Diego-Chula Vista-Carlsbad, CA Metro Area",103674,1360,310M700US41740,valid
+395056,"San Diego, CA",17.0,41740,2024,"San Diego-Chula Vista-Carlsbad, CA Metro Area",109132,1813,310M700US41740,valid
+395148,"Tampa, FL",18.0,45300,2019,"Tampa-St. Petersburg-Clearwater, FL Metro Area",57906,1146,310M500US45300,valid
+395148,"Tampa, FL",18.0,45300,2021,"Tampa-St. Petersburg-Clearwater, FL Metro Area",62951,877,310M600US45300,valid
+395148,"Tampa, FL",18.0,45300,2022,"Tampa-St. Petersburg-Clearwater, FL Metro Area",69290,1273,310M600US45300,valid
+395148,"Tampa, FL",18.0,45300,2023,"Tampa-St. Petersburg-Clearwater, FL Metro Area",72743,1336,310M700US45300,valid
+395148,"Tampa, FL",18.0,45300,2024,"Tampa-St. Petersburg-Clearwater, FL Metro Area",78275,1790,310M700US45300,valid
+394530,"Denver, CO",19.0,19740,2019,"Denver-Aurora-Lakewood, CO Metro Area",85641,1147,310M500US19740,valid
+394530,"Denver, CO",19.0,19740,2021,"Denver-Aurora-Lakewood, CO Metro Area",90716,1559,310M600US19740,valid
+394530,"Denver, CO",19.0,19740,2022,"Denver-Aurora-Lakewood, CO Metro Area",98975,1528,310M600US19740,valid
+394530,"Denver, CO",19.0,19740,2023,"Denver-Aurora-Centennial, CO Metro Area",103055,1506,310M700US19740,valid
+394530,"Denver, CO",19.0,19740,2024,"Denver-Aurora-Centennial, CO Metro Area",108046,2110,310M700US19740,valid
+394358,"Baltimore, MD",20.0,12580,2019,"Baltimore-Columbia-Towson, MD Metro Area",83160,1702,310M500US12580,valid
+394358,"Baltimore, MD",20.0,12580,2021,"Baltimore-Columbia-Towson, MD Metro Area",86302,1862,310M600US12580,valid
+394358,"Baltimore, MD",20.0,12580,2022,"Baltimore-Columbia-Towson, MD Metro Area",90505,1447,310M600US12580,valid
+394358,"Baltimore, MD",20.0,12580,2023,"Baltimore-Columbia-Towson, MD Metro Area",94289,1744,310M700US12580,valid
+394358,"Baltimore, MD",20.0,12580,2024,"Baltimore-Columbia-Towson, MD Metro Area",98666,2168,310M700US12580,valid
+395121,"St. Louis, MO",21.0,41180,2019,"St. Louis, MO-IL Metro Area",66417,905,310M500US41180,valid
+395121,"St. Louis, MO",21.0,41180,2021,"St. Louis, MO-IL Metro Area",70189,1020,310M600US41180,valid
+395121,"St. Louis, MO",21.0,41180,2022,"St. Louis, MO-IL Metro Area",74531,1073,310M600US41180,valid
+395121,"St. Louis, MO",21.0,41180,2023,"St. Louis, MO-IL Metro Area",78224,1469,310M700US41180,valid
+395121,"St. Louis, MO",21.0,41180,2024,"St. Louis, MO-IL Metro Area",81679,1475,310M700US41180,valid
+394943,"Orlando, FL",22.0,36740,2019,"Orlando-Kissimmee-Sanford, FL Metro Area",61876,1173,310M500US36740,valid
+394943,"Orlando, FL",22.0,36740,2021,"Orlando-Kissimmee-Sanford, FL Metro Area",64936,1329,310M600US36740,valid
+394943,"Orlando, FL",22.0,36740,2022,"Orlando-Kissimmee-Sanford, FL Metro Area",71857,1375,310M600US36740,valid
+394943,"Orlando, FL",22.0,36740,2023,"Orlando-Kissimmee-Sanford, FL Metro Area",77378,1827,310M700US36740,valid
+394943,"Orlando, FL",22.0,36740,2024,"Orlando-Kissimmee-Sanford, FL Metro Area",81044,1436,310M700US36740,valid
+394458,"Charlotte, NC",23.0,16740,2019,"Charlotte-Concord-Gastonia, NC-SC Metro Area",66399,1371,310M500US16740,valid
+394458,"Charlotte, NC",23.0,16740,2021,"Charlotte-Concord-Gastonia, NC-SC Metro Area",71041,1298,310M600US16740,valid
+394458,"Charlotte, NC",23.0,16740,2022,"Charlotte-Concord-Gastonia, NC-SC Metro Area",77154,1313,310M600US16740,valid
+394458,"Charlotte, NC",23.0,16740,2023,"Charlotte-Concord-Gastonia, NC-SC Metro Area",81262,1347,310M700US16740,valid
+394458,"Charlotte, NC",23.0,16740,2024,"Charlotte-Concord-Gastonia, NC-SC Metro Area",85938,1325,310M700US16740,valid
+395055,"San Antonio, TX",24.0,41700,2019,"San Antonio-New Braunfels, TX Metro Area",62355,940,310M500US41700,valid
+395055,"San Antonio, TX",24.0,41700,2021,"San Antonio-New Braunfels, TX Metro Area",66775,1353,310M600US41700,valid
+395055,"San Antonio, TX",24.0,41700,2022,"San Antonio-New Braunfels, TX Metro Area",70538,1451,310M600US41700,valid
+395055,"San Antonio, TX",24.0,41700,2023,"San Antonio-New Braunfels, TX Metro Area",73195,1812,310M700US41700,valid
+395055,"San Antonio, TX",24.0,41700,2024,"San Antonio-New Braunfels, TX Metro Area",78112,2023,310M700US41700,valid
+394998,"Portland, OR",25.0,38900,2019,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",78439,1786,310M500US38900,valid
+394998,"Portland, OR",25.0,38900,2021,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",83943,1164,310M600US38900,valid
+394998,"Portland, OR",25.0,38900,2022,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",89312,1494,310M600US38900,valid
+394998,"Portland, OR",25.0,38900,2023,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",94925,1706,310M700US38900,valid
+394998,"Portland, OR",25.0,38900,2024,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",98994,1710,310M700US38900,valid
+395045,"Sacramento, CA",26.0,40900,2019,"Sacramento-Roseville-Folsom, CA Metro Area",76706,1513,310M500US40900,valid
+395045,"Sacramento, CA",26.0,40900,2021,"Sacramento-Roseville-Folsom, CA Metro Area",84421,1676,310M600US40900,valid
+395045,"Sacramento, CA",26.0,40900,2022,"Sacramento-Roseville-Folsom, CA Metro Area",89237,1731,310M600US40900,valid
+395045,"Sacramento, CA",26.0,40900,2023,"Sacramento-Roseville-Folsom, CA Metro Area",94992,1576,310M700US40900,valid
+395045,"Sacramento, CA",26.0,40900,2024,"Sacramento-Roseville-Folsom, CA Metro Area",98775,1975,310M700US40900,valid
+394355,"Austin, TX",29.0,12420,2019,"Austin-Round Rock-Georgetown, TX Metro Area",80954,1107,310M500US12420,valid
+394355,"Austin, TX",29.0,12420,2021,"Austin-Round Rock-Georgetown, TX Metro Area",86530,1873,310M600US12420,valid
+394355,"Austin, TX",29.0,12420,2022,"Austin-Round Rock-Georgetown, TX Metro Area",94604,2244,310M600US12420,valid
+394355,"Austin, TX",29.0,12420,2023,"Austin-Round Rock-San Marcos, TX Metro Area",98508,2382,310M700US12420,valid
+394355,"Austin, TX",29.0,12420,2024,"Austin-Round Rock-San Marcos, TX Metro Area",99897,2027,310M700US12420,valid
+394775,"Las Vegas, NV",30.0,29820,2019,"Las Vegas-Henderson-Paradise, NV Metro Area",62107,863,310M500US29820,valid
+394775,"Las Vegas, NV",30.0,29820,2021,"Las Vegas-Henderson-Paradise, NV Metro Area",63677,1264,310M600US29820,valid
+394775,"Las Vegas, NV",30.0,29820,2022,"Las Vegas-Henderson-Paradise, NV Metro Area",70797,1193,310M600US29820,valid
+394775,"Las Vegas, NV",30.0,29820,2023,"Las Vegas-Henderson-North Las Vegas, NV Metro Area",75065,1652,310M700US29820,valid
+394775,"Las Vegas, NV",30.0,29820,2024,"Las Vegas-Henderson-North Las Vegas, NV Metro Area",80028,1491,310M700US29820,valid
+394735,"Kansas City, MO",31.0,28140,2019,"Kansas City, MO-KS Metro Area",70215,1212,310M500US28140,valid
+394735,"Kansas City, MO",31.0,28140,2021,"Kansas City, MO-KS Metro Area",73900,1407,310M600US28140,valid
+394735,"Kansas City, MO",31.0,28140,2022,"Kansas City, MO-KS Metro Area",75280,1231,310M600US28140,valid
+394735,"Kansas City, MO",31.0,28140,2023,"Kansas City, MO-KS Metro Area",79842,1667,310M700US28140,valid
+394735,"Kansas City, MO",31.0,28140,2024,"Kansas City, MO-KS Metro Area",83785,1719,310M700US28140,valid
+394492,"Columbus, OH",32.0,18140,2019,"Columbus, OH Metro Area",67207,1091,310M500US18140,valid
+394492,"Columbus, OH",32.0,18140,2021,"Columbus, OH Metro Area",71839,1250,310M600US18140,valid
+394492,"Columbus, OH",32.0,18140,2022,"Columbus, OH Metro Area",75777,1639,310M600US18140,valid
+394492,"Columbus, OH",32.0,18140,2023,"Columbus, OH Metro Area",77390,1550,310M700US18140,valid
+394492,"Columbus, OH",32.0,18140,2024,"Columbus, OH Metro Area",82938,1487,310M700US18140,valid
+395059,"San Jose, CA",36.0,41940,2019,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",130865,2664,310M500US41940,valid
+395059,"San Jose, CA",36.0,41940,2021,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",139892,3162,310M600US41940,valid
+395059,"San Jose, CA",36.0,41940,2022,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",148900,3463,310M600US41940,valid
+395059,"San Jose, CA",36.0,41940,2023,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",153202,3027,310M700US41940,valid
+395059,"San Jose, CA",36.0,41940,2024,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",164801,4433,310M700US41940,valid
+395005,"Providence, RI",39.0,39300,2019,"Providence-Warwick, RI-MA Metro Area",70967,1292,310M500US39300,valid
+395005,"Providence, RI",39.0,39300,2021,"Providence-Warwick, RI-MA Metro Area",73788,2322,310M600US39300,valid
+395005,"Providence, RI",39.0,39300,2022,"Providence-Warwick, RI-MA Metro Area",81784,2021,310M600US39300,valid
+395005,"Providence, RI",39.0,39300,2023,"Providence-Warwick, RI-MA Metro Area",83330,1936,310M700US39300,valid
+395005,"Providence, RI",39.0,39300,2024,"Providence-Warwick, RI-MA Metro Area",82870,2747,310M700US39300,valid
+394714,"Jacksonville, FL",40.0,27260,2019,"Jacksonville, FL Metro Area",65880,1921,310M500US27260,valid
+394714,"Jacksonville, FL",40.0,27260,2021,"Jacksonville, FL Metro Area",68394,1734,310M600US27260,valid
+394714,"Jacksonville, FL",40.0,27260,2022,"Jacksonville, FL Metro Area",77583,2511,310M600US27260,valid
+394714,"Jacksonville, FL",40.0,27260,2023,"Jacksonville, FL Metro Area",77044,1981,310M700US27260,valid
+394714,"Jacksonville, FL",40.0,27260,2024,"Jacksonville, FL Metro Area",82053,2018,310M700US27260,valid
+394862,"Milwaukee, WI",41.0,33340,2019,"Milwaukee-Waukesha, WI Metro Area",65845,1171,310M500US33340,valid
+394862,"Milwaukee, WI",41.0,33340,2021,"Milwaukee-Waukesha, WI Metro Area",68449,1478,310M600US33340,valid
+394862,"Milwaukee, WI",41.0,33340,2022,"Milwaukee-Waukesha, WI Metro Area",70898,1563,310M600US33340,valid
+394862,"Milwaukee, WI",41.0,33340,2023,"Milwaukee-Waukesha, WI Metro Area",77006,1755,310M700US33340,valid
+394862,"Milwaukee, WI",41.0,33340,2024,"Milwaukee-Waukesha, WI Metro Area",77919,2186,310M700US33340,valid
+394935,"Oklahoma City, OK",42.0,36420,2019,"Oklahoma City, OK Metro Area",60605,870,310M500US36420,valid
+394935,"Oklahoma City, OK",42.0,36420,2021,"Oklahoma City, OK Metro Area",61815,1558,310M600US36420,valid
+394935,"Oklahoma City, OK",42.0,36420,2022,"Oklahoma City, OK Metro Area",66301,1628,310M600US36420,valid
+394935,"Oklahoma City, OK",42.0,36420,2023,"Oklahoma City, OK Metro Area",69895,1620,310M700US36420,valid
+394935,"Oklahoma City, OK",42.0,36420,2024,"Oklahoma City, OK Metro Area",72930,1674,310M700US36420,valid
+395012,"Raleigh, NC",43.0,39580,2019,"Raleigh-Cary, NC Metro Area",80096,2432,310M500US39580,valid
+395012,"Raleigh, NC",43.0,39580,2021,"Raleigh-Cary, NC Metro Area",85303,2663,310M600US39580,valid
+395012,"Raleigh, NC",43.0,39580,2022,"Raleigh-Cary, NC Metro Area",92739,2385,310M600US39580,valid
+395012,"Raleigh, NC",43.0,39580,2023,"Raleigh-Cary, NC Metro Area",96096,3288,310M700US39580,valid
+395012,"Raleigh, NC",43.0,39580,2024,"Raleigh-Cary, NC Metro Area",102144,1979,310M700US39580,valid
+395022,"Richmond, VA",45.0,40060,2019,"Richmond, VA Metro Area",68324,2050,310M500US40060,valid
+395022,"Richmond, VA",45.0,40060,2021,"Richmond, VA Metro Area",74151,2025,310M600US40060,valid
+395022,"Richmond, VA",45.0,40060,2022,"Richmond, VA Metro Area",81388,1570,310M600US40060,valid
+395022,"Richmond, VA",45.0,40060,2023,"Richmond, VA Metro Area",84332,2098,310M700US40060,valid
+395022,"Richmond, VA",45.0,40060,2024,"Richmond, VA Metro Area",83460,3303,310M700US40060,valid
+395053,"Salt Lake City, UT",48.0,41620,2019,"Salt Lake City, UT Metro Area",80196,1618,310M500US41620,valid
+395053,"Salt Lake City, UT",48.0,41620,2021,"Salt Lake City, UT Metro Area",81307,1675,310M600US41620,valid
+395053,"Salt Lake City, UT",48.0,41620,2022,"Salt Lake City, UT Metro Area",91891,2041,310M600US41620,valid
+395053,"Salt Lake City, UT",48.0,41620,2023,"Salt Lake City-Murray, UT Metro Area",94409,2963,310M700US41620,valid
+395053,"Salt Lake City, UT",48.0,41620,2024,"Salt Lake City-Murray, UT Metro Area",100548,2071,310M700US41620,valid
+394425,"Buffalo, NY",50.0,15380,2019,"Buffalo-Cheektowaga, NY Metro Area",60105,1413,310M500US15380,valid
+394425,"Buffalo, NY",50.0,15380,2021,"Buffalo-Cheektowaga, NY Metro Area",62794,1634,310M600US15380,valid
+394425,"Buffalo, NY",50.0,15380,2022,"Buffalo-Cheektowaga, NY Metro Area",68698,1861,310M600US15380,valid
+394425,"Buffalo, NY",50.0,15380,2023,"Buffalo-Cheektowaga, NY Metro Area",69861,1917,310M700US15380,valid
+394425,"Buffalo, NY",50.0,15380,2024,"Buffalo-Cheektowaga, NY Metro Area",72300,1724,310M700US15380,valid
+395167,"Tucson, AZ",54.0,46060,2019,"Tucson, AZ Metro Area",56169,1608,310M500US46060,valid
+395167,"Tucson, AZ",54.0,46060,2021,"Tucson, AZ Metro Area",60667,1952,310M600US46060,valid
+395167,"Tucson, AZ",54.0,46060,2022,"Tucson, AZ Metro Area",64014,2028,310M600US46060,valid
+395167,"Tucson, AZ",54.0,46060,2023,"Tucson, AZ Metro Area",69758,2409,310M700US46060,valid
+395167,"Tucson, AZ",54.0,46060,2024,"Tucson, AZ Metro Area",72067,1874,310M700US46060,valid
+753924,"Urban Honolulu, HI",55.0,46520,2019,"Urban Honolulu, HI Metro Area",87470,2197,310M500US46520,valid
+753924,"Urban Honolulu, HI",55.0,46520,2021,"Urban Honolulu, HI Metro Area",90704,2311,310M600US46520,valid
+753924,"Urban Honolulu, HI",55.0,46520,2022,"Urban Honolulu, HI Metro Area",96580,1755,310M600US46520,valid
+753924,"Urban Honolulu, HI",55.0,46520,2023,"Urban Honolulu, HI Metro Area",103131,2767,310M700US46520,valid
+753924,"Urban Honolulu, HI",55.0,46520,2024,"Urban Honolulu, HI Metro Area",105205,3089,310M700US46520,valid
+395169,"Tulsa, OK",56.0,46140,2019,"Tulsa, OK Metro Area",57859,1102,310M500US46140,valid
+395169,"Tulsa, OK",56.0,46140,2021,"Tulsa, OK Metro Area",59696,1367,310M600US46140,valid
+395169,"Tulsa, OK",56.0,46140,2022,"Tulsa, OK Metro Area",63396,1126,310M600US46140,valid
+395169,"Tulsa, OK",56.0,46140,2023,"Tulsa, OK Metro Area",65561,1265,310M700US46140,valid
+395169,"Tulsa, OK",56.0,46140,2024,"Tulsa, OK Metro Area",69658,1319,310M700US46140,valid
+394938,"Omaha, NE",59.0,36540,2019,"Omaha-Council Bluffs, NE-IA Metro Area",70373,1489,310M500US36540,valid
+394938,"Omaha, NE",59.0,36540,2021,"Omaha-Council Bluffs, NE-IA Metro Area",73720,1897,310M600US36540,valid
+394938,"Omaha, NE",59.0,36540,2022,"Omaha-Council Bluffs, NE-IA Metro Area",79638,2135,310M600US36540,valid
+394938,"Omaha, NE",59.0,36540,2023,"Omaha, NE-IA Metro Area",81376,1700,310M700US36540,valid
+394938,"Omaha, NE",59.0,36540,2024,"Omaha, NE-IA Metro Area",84524,2267,310M700US36540,valid
+394653,"Greenville, SC",61.0,24860,2019,"Greenville-Anderson, SC Metro Area",58621,2268,310M500US24860,valid
+394653,"Greenville, SC",61.0,24860,2021,"Greenville-Anderson, SC Metro Area",62265,1557,310M600US24860,valid
+394653,"Greenville, SC",61.0,24860,2022,"Greenville-Anderson, SC Metro Area",65681,2317,310M600US24860,valid
+394653,"Greenville, SC",61.0,24860,2023,"Greenville-Anderson-Greer, SC Metro Area",69413,2168,310M700US24860,valid
+394653,"Greenville, SC",61.0,24860,2024,"Greenville-Anderson-Greer, SC Metro Area",75881,2142,310M700US24860,valid
+394312,"Albuquerque, NM",62.0,10740,2019,"Albuquerque, NM Metro Area",58512,2342,310M500US10740,valid
+394312,"Albuquerque, NM",62.0,10740,2021,"Albuquerque, NM Metro Area",60070,1862,310M600US10740,valid
+394312,"Albuquerque, NM",62.0,10740,2022,"Albuquerque, NM Metro Area",66392,2175,310M600US10740,valid
+394312,"Albuquerque, NM",62.0,10740,2023,"Albuquerque, NM Metro Area",67640,2150,310M700US10740,valid
+394312,"Albuquerque, NM",62.0,10740,2024,"Albuquerque, NM Metro Area",76097,2523,310M700US10740,valid
+394357,"Bakersfield, CA",63.0,12540,2019,"Bakersfield, CA Metro Area",53067,2168,310M500US12540,valid
+394357,"Bakersfield, CA",63.0,12540,2021,"Bakersfield, CA Metro Area",58217,3668,310M600US12540,valid
+394357,"Bakersfield, CA",63.0,12540,2022,"Bakersfield, CA Metro Area",66234,1948,310M600US12540,valid
+394357,"Bakersfield, CA",63.0,12540,2023,"Bakersfield-Delano, CA Metro Area",68893,2594,310M700US12540,valid
+394357,"Bakersfield, CA",63.0,12540,2024,"Bakersfield-Delano, CA Metro Area",71596,2131,310M700US12540,valid
+394308,"Albany, NY",64.0,10580,2019,"Albany-Schenectady-Troy, NY Metro Area",73398,2605,310M500US10580,valid
+394308,"Albany, NY",64.0,10580,2021,"Albany-Schenectady-Troy, NY Metro Area",78272,1948,310M600US10580,valid
+394308,"Albany, NY",64.0,10580,2022,"Albany-Schenectady-Troy, NY Metro Area",80970,2119,310M600US10580,valid
+394308,"Albany, NY",64.0,10580,2023,"Albany-Schenectady-Troy, NY Metro Area",82410,1860,310M700US10580,valid
+394308,"Albany, NY",64.0,10580,2024,"Albany-Schenectady-Troy, NY Metro Area",86637,2732,310M700US10580,valid
+394367,"Baton Rouge, LA",66.0,12940,2019,"Baton Rouge, LA Metro Area",60746,1941,310M500US12940,valid
+394367,"Baton Rouge, LA",66.0,12940,2021,"Baton Rouge, LA Metro Area",58276,3877,310M600US12940,valid
+394367,"Baton Rouge, LA",66.0,12940,2022,"Baton Rouge, LA Metro Area",64222,1600,310M600US12940,valid
+394367,"Baton Rouge, LA",66.0,12940,2023,"Baton Rouge, LA Metro Area",64550,2748,310M700US12940,valid
+394367,"Baton Rouge, LA",66.0,12940,2024,"Baton Rouge, LA Metro Area",69293,3794,310M700US12940,valid
+394843,"McAllen, TX",67.0,32580,2019,"McAllen-Edinburg-Mission, TX Metro Area",41800,1745,310M500US32580,valid
+394843,"McAllen, TX",67.0,32580,2021,"McAllen-Edinburg-Mission, TX Metro Area",44818,3156,310M600US32580,valid
+394843,"McAllen, TX",67.0,32580,2022,"McAllen-Edinburg-Mission, TX Metro Area",49142,2108,310M600US32580,valid
+394843,"McAllen, TX",67.0,32580,2023,"McAllen-Edinburg-Mission, TX Metro Area",53661,2030,310M700US32580,valid
+394843,"McAllen, TX",67.0,32580,2024,"McAllen-Edinburg-Mission, TX Metro Area",56720,2766,310M700US32580,valid
+394561,"El Paso, TX",69.0,21340,2019,"El Paso, TX Metro Area",48823,2249,310M500US21340,valid
+394561,"El Paso, TX",69.0,21340,2021,"El Paso, TX Metro Area",51002,1518,310M600US21340,valid
+394561,"El Paso, TX",69.0,21340,2022,"El Paso, TX Metro Area",53359,1703,310M600US21340,valid
+394561,"El Paso, TX",69.0,21340,2023,"El Paso, TX Metro Area",59037,2523,310M700US21340,valid
+394561,"El Paso, TX",69.0,21340,2024,"El Paso, TX Metro Area",59834,2556,310M700US21340,valid
+394318,"Allentown, PA",70.0,10900,2019,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",70793,2229,310M500US10900,valid
+394318,"Allentown, PA",70.0,10900,2021,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",72058,2310,310M600US10900,valid
+394318,"Allentown, PA",70.0,10900,2022,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",76041,2823,310M600US10900,valid
+394318,"Allentown, PA",70.0,10900,2023,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",81159,1947,310M700US10900,valid
+394318,"Allentown, PA",70.0,10900,2024,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",83974,2520,310M700US10900,valid
+394952,"Oxnard, CA",71.0,37100,2019,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",92236,3264,310M500US37100,valid
+394952,"Oxnard, CA",71.0,37100,2021,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",96454,2936,310M600US37100,valid
+394952,"Oxnard, CA",71.0,37100,2022,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",102569,3323,310M600US37100,valid
+394952,"Oxnard, CA",71.0,37100,2023,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",107667,4582,310M700US37100,valid
+394952,"Oxnard, CA",71.0,37100,2024,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",114238,4245,310M700US37100,valid
+394486,"Columbia, SC",72.0,17900,2019,"Columbia, SC Metro Area",55725,1576,310M500US17900,valid
+394486,"Columbia, SC",72.0,17900,2021,"Columbia, SC Metro Area",58213,1708,310M600US17900,valid
+394486,"Columbia, SC",72.0,17900,2022,"Columbia, SC Metro Area",63933,2294,310M600US17900,valid
+394486,"Columbia, SC",72.0,17900,2023,"Columbia, SC Metro Area",67189,2541,310M700US17900,valid
+394486,"Columbia, SC",72.0,17900,2024,"Columbia, SC Metro Area",70788,2496,310M700US17900,valid
+753906,"North Port, FL",73.0,35840,2019,"North Port-Sarasota-Bradenton, FL Metro Area",65526,1963,310M500US35840,valid
+753906,"North Port, FL",73.0,35840,2021,"North Port-Sarasota-Bradenton, FL Metro Area",70095,2246,310M600US35840,valid
+753906,"North Port, FL",73.0,35840,2022,"North Port-Sarasota-Bradenton, FL Metro Area",75631,2782,310M600US35840,valid
+753906,"North Port, FL",73.0,35840,2023,"North Port-Bradenton-Sarasota, FL Metro Area",78914,2589,310M700US35840,valid
+753906,"North Port, FL",73.0,35840,2024,"North Port-Bradenton-Sarasota, FL Metro Area",82106,3026,310M700US35840,valid
+394457,"Charleston, SC",75.0,16700,2019,"Charleston-North Charleston, SC Metro Area",70505,1853,310M500US16700,valid
+394457,"Charleston, SC",75.0,16700,2021,"Charleston-North Charleston, SC Metro Area",72719,2745,310M600US16700,valid
+394457,"Charleston, SC",75.0,16700,2022,"Charleston-North Charleston, SC Metro Area",78927,2461,310M600US16700,valid
+394457,"Charleston, SC",75.0,16700,2023,"Charleston-North Charleston, SC Metro Area",85165,2757,310M700US16700,valid
+394457,"Charleston, SC",75.0,16700,2024,"Charleston-North Charleston, SC Metro Area",90307,3362,310M700US16700,valid
+394648,"Greensboro, NC",76.0,24660,2019,"Greensboro-High Point, NC Metro Area",51770,1503,310M500US24660,valid
+394648,"Greensboro, NC",76.0,24660,2021,"Greensboro-High Point, NC Metro Area",57908,1697,310M600US24660,valid
+394648,"Greensboro, NC",76.0,24660,2022,"Greensboro-High Point, NC Metro Area",60271,2854,310M600US24660,valid
+394648,"Greensboro, NC",76.0,24660,2023,"Greensboro-High Point, NC Metro Area",63280,2430,310M700US24660,valid
+394648,"Greensboro, NC",76.0,24660,2024,"Greensboro-High Point, NC Metro Area",66072,2072,310M700US24660,valid
+395134,"Stockton, CA",77.0,44700,2019,"Stockton, CA Metro Area",68997,2715,310M500US44700,valid
+395134,"Stockton, CA",77.0,44700,2021,"Stockton, CA Metro Area",80681,2951,310M600US44700,valid
+395134,"Stockton, CA",77.0,44700,2022,"Stockton, CA Metro Area",86056,3720,310M600US44700,valid
+395134,"Stockton, CA",77.0,44700,2023,"Stockton-Lodi, CA Metro Area",87418,3755,310M700US44700,valid
+395134,"Stockton, CA",77.0,44700,2024,"Stockton-Lodi, CA Metro Area",93038,3385,310M700US44700,valid
+394440,"Cape Coral, FL",78.0,15980,2019,"Cape Coral-Fort Myers, FL Metro Area",62240,1875,310M500US15980,valid
+394440,"Cape Coral, FL",78.0,15980,2021,"Cape Coral-Fort Myers, FL Metro Area",66256,2021,310M600US15980,valid
+394440,"Cape Coral, FL",78.0,15980,2022,"Cape Coral-Fort Myers, FL Metro Area",71072,3279,310M600US15980,valid
+394440,"Cape Coral, FL",78.0,15980,2023,"Cape Coral-Fort Myers, FL Metro Area",71547,1921,310M700US15980,valid
+394440,"Cape Coral, FL",78.0,15980,2024,"Cape Coral-Fort Myers, FL Metro Area",83602,2555,310M700US15980,valid
+394399,"Boise City, ID",79.0,14260,2019,"Boise City, ID Metro Area",66466,2301,310M500US14260,valid
+394399,"Boise City, ID",79.0,14260,2021,"Boise City, ID Metro Area",73343,2808,310M600US14260,valid
+394399,"Boise City, ID",79.0,14260,2022,"Boise City, ID Metro Area",80928,1454,310M600US14260,valid
+394399,"Boise City, ID",79.0,14260,2023,"Boise City, ID Metro Area",82526,2481,310M700US14260,valid
+394399,"Boise City, ID",79.0,14260,2024,"Boise City, ID Metro Area",88695,2915,310M700US14260,valid
+394484,"Colorado Springs, CO",80.0,17820,2019,"Colorado Springs, CO Metro Area",72633,1921,310M500US17820,valid
+394484,"Colorado Springs, CO",80.0,17820,2021,"Colorado Springs, CO Metro Area",79014,3015,310M600US17820,valid
+394484,"Colorado Springs, CO",80.0,17820,2022,"Colorado Springs, CO Metro Area",81912,2556,310M600US17820,valid
+394484,"Colorado Springs, CO",80.0,17820,2023,"Colorado Springs, CO Metro Area",89792,3762,310M700US17820,valid
+394484,"Colorado Springs, CO",80.0,17820,2024,"Colorado Springs, CO Metro Area",90760,2571,310M700US17820,valid
+394798,"Little Rock, AR",81.0,30780,2019,"Little Rock-North Little Rock-Conway, AR Metro Area",56849,2015,310M500US30780,valid
+394798,"Little Rock, AR",81.0,30780,2021,"Little Rock-North Little Rock-Conway, AR Metro Area",58357,2309,310M600US30780,valid
+394798,"Little Rock, AR",81.0,30780,2022,"Little Rock-North Little Rock-Conway, AR Metro Area",60931,1564,310M600US30780,valid
+394798,"Little Rock, AR",81.0,30780,2023,"Little Rock-North Little Rock-Conway, AR Metro Area",66225,1839,310M700US30780,valid
+394798,"Little Rock, AR",81.0,30780,2024,"Little Rock-North Little Rock-Conway, AR Metro Area",68344,2678,310M700US30780,valid
+394766,"Lakeland, FL",82.0,29460,2019,"Lakeland-Winter Haven, FL Metro Area",51833,1157,310M500US29460,valid
+394766,"Lakeland, FL",82.0,29460,2021,"Lakeland-Winter Haven, FL Metro Area",56379,2073,310M600US29460,valid
+394766,"Lakeland, FL",82.0,29460,2022,"Lakeland-Winter Haven, FL Metro Area",62051,1884,310M600US29460,valid
+394766,"Lakeland, FL",82.0,29460,2023,"Lakeland-Winter Haven, FL Metro Area",66909,1958,310M700US29460,valid
+394766,"Lakeland, FL",82.0,29460,2024,"Lakeland-Winter Haven, FL Metro Area",66779,2467,310M700US29460,valid
+394304,"Akron, OH",83.0,10420,2019,"Akron, OH Metro Area",57158,1720,310M500US10420,valid
+394304,"Akron, OH",83.0,10420,2021,"Akron, OH Metro Area",63367,1596,310M600US10420,valid
+394304,"Akron, OH",83.0,10420,2022,"Akron, OH Metro Area",66652,2036,310M600US10420,valid
+394304,"Akron, OH",83.0,10420,2023,"Akron, OH Metro Area",70125,2884,310M700US10420,valid
+394304,"Akron, OH",83.0,10420,2024,"Akron, OH Metro Area",71364,1942,310M700US10420,valid
+394531,"Des Moines, IA",84.0,19780,2019,"Des Moines-West Des Moines, IA Metro Area",71164,1411,310M500US19780,valid
+394531,"Des Moines, IA",84.0,19780,2021,"Des Moines-West Des Moines, IA Metro Area",74208,1999,310M600US19780,valid
+394531,"Des Moines, IA",84.0,19780,2022,"Des Moines-West Des Moines, IA Metro Area",80061,2262,310M600US19780,valid
+394531,"Des Moines, IA",84.0,19780,2023,"Des Moines-West Des Moines, IA Metro Area",82728,1845,310M700US19780,valid
+394531,"Des Moines, IA",84.0,19780,2024,"Des Moines-West Des Moines, IA Metro Area",85446,2705,310M700US19780,valid
+394816,"Madison, WI",88.0,31540,2019,"Madison, WI Metro Area",75545,2174,310M500US31540,valid
+394816,"Madison, WI",88.0,31540,2021,"Madison, WI Metro Area",76731,2013,310M600US31540,valid
+394816,"Madison, WI",88.0,31540,2022,"Madison, WI Metro Area",83214,1906,310M600US31540,valid
+394816,"Madison, WI",88.0,31540,2023,"Madison, WI Metro Area",82132,2531,310M700US31540,valid
+394816,"Madison, WI",88.0,31540,2024,"Madison, WI Metro Area",89714,2396,310M700US31540,valid
+395235,"Winston, NC",89.0,49180,2019,"Winston-Salem, NC Metro Area",52322,2272,310M500US49180,valid
+395235,"Winston, NC",89.0,49180,2021,"Winston-Salem, NC Metro Area",57392,2244,310M600US49180,valid
+395235,"Winston, NC",89.0,49180,2022,"Winston-Salem, NC Metro Area",61556,2768,310M600US49180,valid
+395235,"Winston, NC",89.0,49180,2023,"Winston-Salem, NC Metro Area",64406,2048,310M700US49180,valid
+395235,"Winston, NC",89.0,49180,2024,"Winston-Salem, NC Metro Area",65903,2905,310M700US49180,valid
+394528,"Deltona, FL",90.0,19660,2019,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",54533,2250,310M500US19660,valid
+394528,"Deltona, FL",90.0,19660,2021,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",59171,1649,310M600US19660,valid
+394528,"Deltona, FL",90.0,19660,2022,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",65889,2094,310M600US19660,valid
+394528,"Deltona, FL",90.0,19660,2023,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",67176,2834,310M700US19660,valid
+394528,"Deltona, FL",90.0,19660,2024,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",73701,3348,310M700US19660,valid
+395143,"Syracuse, NY",91.0,45060,2019,"Syracuse, NY Metro Area",61213,1638,310M500US45060,valid
+395143,"Syracuse, NY",91.0,45060,2021,"Syracuse, NY Metro Area",64296,1589,310M600US45060,valid
+395143,"Syracuse, NY",91.0,45060,2022,"Syracuse, NY Metro Area",68304,1939,310M600US45060,valid
+395143,"Syracuse, NY",91.0,45060,2023,"Syracuse, NY Metro Area",73268,3114,310M700US45060,valid
+395143,"Syracuse, NY",91.0,45060,2024,"Syracuse, NY Metro Area",76313,2648,310M700US45060,valid
+395006,"Provo, UT",92.0,39340,2019,"Provo-Orem, UT Metro Area",79152,2632,310M500US39340,valid
+395006,"Provo, UT",92.0,39340,2021,"Provo-Orem, UT Metro Area",86629,3114,310M600US39340,valid
+395006,"Provo, UT",92.0,39340,2022,"Provo-Orem, UT Metro Area",95687,3387,310M600US39340,valid
+395006,"Provo, UT",92.0,39340,2023,"Provo-Orem-Lehi, UT Metro Area",100791,2948,310M700US39340,valid
+395006,"Provo, UT",92.0,39340,2024,"Provo-Orem-Lehi, UT Metro Area",101014,2657,310M700US39340,valid
+395224,"Wichita, KS",94.0,48620,2019,"Wichita, KS Metro Area",59779,1922,310M500US48620,valid
+395224,"Wichita, KS",94.0,48620,2021,"Wichita, KS Metro Area",61131,1291,310M600US48620,valid
+395224,"Wichita, KS",94.0,48620,2022,"Wichita, KS Metro Area",67012,2720,310M600US48620,valid
+395224,"Wichita, KS",94.0,48620,2023,"Wichita, KS Metro Area",67434,2651,310M700US48620,valid
+395224,"Wichita, KS",94.0,48620,2024,"Wichita, KS Metro Area",71810,1733,310M700US48620,valid
+394352,"Augusta, GA",96.0,12260,2019,"Augusta-Richmond County, GA-SC Metro Area",55143,3421,310M500US12260,valid
+394352,"Augusta, GA",96.0,12260,2021,"Augusta-Richmond County, GA-SC Metro Area",56515,2241,310M600US12260,valid
+394352,"Augusta, GA",96.0,12260,2022,"Augusta-Richmond County, GA-SC Metro Area",64581,3137,310M600US12260,valid
+394352,"Augusta, GA",96.0,12260,2023,"Augusta-Richmond County, GA-SC Metro Area",67152,2867,310M700US12260,valid
+394352,"Augusta, GA",96.0,12260,2024,"Augusta-Richmond County, GA-SC Metro Area",72176,2631,310M700US12260,valid
+394957,"Palm Bay, FL",97.0,37340,2019,"Palm Bay-Melbourne-Titusville, FL Metro Area",57305,2633,310M500US37340,valid
+394957,"Palm Bay, FL",97.0,37340,2021,"Palm Bay-Melbourne-Titusville, FL Metro Area",65333,2802,310M600US37340,valid
+394957,"Palm Bay, FL",97.0,37340,2022,"Palm Bay-Melbourne-Titusville, FL Metro Area",75320,2772,310M600US37340,valid
+394957,"Palm Bay, FL",97.0,37340,2023,"Palm Bay-Melbourne-Titusville, FL Metro Area",78575,3530,310M700US37340,valid
+394957,"Palm Bay, FL",97.0,37340,2024,"Palm Bay-Melbourne-Titusville, FL Metro Area",78196,2004,310M700US37340,valid
+394666,"Harrisburg, PA",99.0,25420,2019,"Harrisburg-Carlisle, PA Metro Area",67069,2137,310M500US25420,valid
+394666,"Harrisburg, PA",99.0,25420,2021,"Harrisburg-Carlisle, PA Metro Area",73559,3187,310M600US25420,valid
+394666,"Harrisburg, PA",99.0,25420,2022,"Harrisburg-Carlisle, PA Metro Area",73739,2199,310M600US25420,valid
+394666,"Harrisburg, PA",99.0,25420,2023,"Harrisburg-Carlisle, PA Metro Area",76758,2155,310M700US25420,valid
+394666,"Harrisburg, PA",99.0,25420,2024,"Harrisburg-Carlisle, PA Metro Area",80904,3035,310M700US25420,valid
+395113,"Spokane, WA",100.0,44060,2019,"Spokane-Spokane Valley, WA Metro Area",59646,2170,310M500US44060,valid
+395113,"Spokane, WA",100.0,44060,2021,"Spokane-Spokane Valley, WA Metro Area",65283,2533,310M600US44060,valid
+395113,"Spokane, WA",100.0,44060,2022,"Spokane-Spokane Valley, WA Metro Area",68829,3079,310M600US44060,valid
+395113,"Spokane, WA",100.0,44060,2023,"Spokane-Spokane Valley, WA Metro Area",72819,2651,310M700US44060,valid
+395113,"Spokane, WA",100.0,44060,2024,"Spokane-Spokane Valley, WA Metro Area",84350,3751,310M700US44060,valid
+395075,"Scranton, PA",101.0,42540,2019,"Scranton--Wilkes-Barre, PA Metro Area",54304,2294,310M500US42540,valid
+395075,"Scranton, PA",101.0,42540,2021,"Scranton--Wilkes-Barre, PA Metro Area",61174,2011,310M600US42540,valid
+395075,"Scranton, PA",101.0,42540,2022,"Scranton--Wilkes-Barre, PA Metro Area",60537,1838,310M600US42540,valid
+395075,"Scranton, PA",101.0,42540,2023,"Scranton--Wilkes-Barre, PA Metro Area",58834,2457,310M700US42540,valid
+395075,"Scranton, PA",101.0,42540,2024,"Scranton--Wilkes-Barre, PA Metro Area",68079,2911,310M700US42540,valid
+394460,"Chattanooga, TN",102.0,16860,2019,"Chattanooga, TN-GA Metro Area",55366,2325,310M500US16860,valid
+394460,"Chattanooga, TN",102.0,16860,2021,"Chattanooga, TN-GA Metro Area",62385,2423,310M600US16860,valid
+394460,"Chattanooga, TN",102.0,16860,2022,"Chattanooga, TN-GA Metro Area",69018,3018,310M600US16860,valid
+394460,"Chattanooga, TN",102.0,16860,2023,"Chattanooga, TN-GA Metro Area",68677,2820,310M700US16860,valid
+394460,"Chattanooga, TN",102.0,16860,2024,"Chattanooga, TN-GA Metro Area",75076,2389,310M700US16860,valid
+394871,"Modesto, CA",103.0,33700,2019,"Modesto, CA Metro Area",63037,2741,310M500US33700,valid
+394871,"Modesto, CA",103.0,33700,2021,"Modesto, CA Metro Area",73982,2658,310M600US33700,valid
+394871,"Modesto, CA",103.0,33700,2022,"Modesto, CA Metro Area",75886,2955,310M600US33700,valid
+394871,"Modesto, CA",103.0,33700,2023,"Modesto, CA Metro Area",82758,3418,310M700US33700,valid
+394871,"Modesto, CA",103.0,33700,2024,"Modesto, CA Metro Area",78673,4378,310M700US33700,valid
+394768,"Lancaster, PA",104.0,29540,2019,"Lancaster, PA Metro Area",67376,2343,310M500US29540,valid
+394768,"Lancaster, PA",104.0,29540,2021,"Lancaster, PA Metro Area",75688,2256,310M600US29540,valid
+394768,"Lancaster, PA",104.0,29540,2022,"Lancaster, PA Metro Area",82691,3103,310M600US29540,valid
+394768,"Lancaster, PA",104.0,29540,2023,"Lancaster, PA Metro Area",80067,3071,310M700US29540,valid
+394768,"Lancaster, PA",104.0,29540,2024,"Lancaster, PA Metro Area",85802,2767,310M700US29540,valid
+394997,"Portland, ME",105.0,38860,2019,"Portland-South Portland, ME Metro Area",71913,2552,310M500US38860,valid
+394997,"Portland, ME",105.0,38860,2021,"Portland-South Portland, ME Metro Area",78558,3248,310M600US38860,valid
+394997,"Portland, ME",105.0,38860,2022,"Portland-South Portland, ME Metro Area",84312,2592,310M600US38860,valid
+394997,"Portland, ME",105.0,38860,2023,"Portland-South Portland, ME Metro Area",92117,2897,310M700US38860,valid
+394997,"Portland, ME",105.0,38860,2024,"Portland-South Portland, ME Metro Area",93062,2016,310M700US38860,valid
+394590,"Fayetteville, AR",108.0,22220,2019,"Fayetteville-Springdale-Rogers, AR Metro Area",61674,2817,310M500US22220,valid
+394590,"Fayetteville, AR",108.0,22220,2021,"Fayetteville-Springdale-Rogers, AR Metro Area",71767,2791,310M600US22220,valid
+394590,"Fayetteville, AR",108.0,22220,2022,"Fayetteville-Springdale-Rogers, AR Metro Area",73364,3200,310M600US22220,valid
+394590,"Fayetteville, AR",108.0,22220,2023,"Fayetteville-Springdale-Rogers, AR Metro Area",77695,2606,310M700US22220,valid
+394590,"Fayetteville, AR",108.0,22220,2024,"Fayetteville-Springdale-Rogers, AR Metro Area",81208,1961,310M700US22220,valid
+394792,"Lexington, KY",110.0,30460,2019,"Lexington-Fayette, KY Metro Area",60492,1856,310M500US30460,valid
+394792,"Lexington, KY",110.0,30460,2021,"Lexington-Fayette, KY Metro Area",62612,2050,310M600US30460,valid
+394792,"Lexington, KY",110.0,30460,2022,"Lexington-Fayette, KY Metro Area",65964,2359,310M600US30460,valid
+394792,"Lexington, KY",110.0,30460,2023,"Lexington-Fayette, KY Metro Area",70027,2880,310M700US30460,valid
+394792,"Lexington, KY",110.0,30460,2024,"Lexington-Fayette, KY Metro Area",71444,2948,310M700US30460,valid
+394971,"Pensacola, FL",111.0,37860,2019,"Pensacola-Ferry Pass-Brent, FL Metro Area",56507,2420,310M500US37860,valid
+394971,"Pensacola, FL",111.0,37860,2021,"Pensacola-Ferry Pass-Brent, FL Metro Area",64877,2436,310M600US37860,valid
+394971,"Pensacola, FL",111.0,37860,2022,"Pensacola-Ferry Pass-Brent, FL Metro Area",68034,2889,310M600US37860,valid
+394971,"Pensacola, FL",111.0,37860,2023,"Pensacola-Ferry Pass-Brent, FL Metro Area",78315,3374,310M700US37860,valid
+394971,"Pensacola, FL",111.0,37860,2024,"Pensacola-Ferry Pass-Brent, FL Metro Area",74248,2741,310M700US37860,valid
+395068,"Santa Rosa, CA",112.0,42220,2019,"Santa Rosa-Petaluma, CA Metro Area",87828,3370,310M500US42220,valid
+395068,"Santa Rosa, CA",112.0,42220,2021,"Santa Rosa-Petaluma, CA Metro Area",94295,4337,310M600US42220,valid
+395068,"Santa Rosa, CA",112.0,42220,2022,"Santa Rosa-Petaluma, CA Metro Area",96830,4065,310M600US42220,valid
+395068,"Santa Rosa, CA",112.0,42220,2023,"Santa Rosa-Petaluma, CA Metro Area",100707,3474,310M700US42220,valid
+395068,"Santa Rosa, CA",112.0,42220,2024,"Santa Rosa-Petaluma, CA Metro Area",107274,4759,310M700US42220,valid
+394698,"Huntsville, AL",114.0,26620,2019,"Huntsville, AL Metro Area",67157,3547,310M500US26620,valid
+394698,"Huntsville, AL",114.0,26620,2021,"Huntsville, AL Metro Area",76963,2609,310M600US26620,valid
+394698,"Huntsville, AL",114.0,26620,2022,"Huntsville, AL Metro Area",81066,3019,310M600US26620,valid
+394698,"Huntsville, AL",114.0,26620,2023,"Huntsville, AL Metro Area",84929,2662,310M700US26620,valid
+394698,"Huntsville, AL",114.0,26620,2024,"Huntsville, AL Metro Area",87049,2290,310M700US26620,valid
+394995,"Port St. Lucie, FL",115.0,38940,2019,"Port St. Lucie, FL Metro Area",62608,3163,310M500US38940,valid
+394995,"Port St. Lucie, FL",115.0,38940,2021,"Port St. Lucie, FL Metro Area",63771,3584,310M600US38940,valid
+394995,"Port St. Lucie, FL",115.0,38940,2022,"Port St. Lucie, FL Metro Area",68460,4325,310M600US38940,valid
+394995,"Port St. Lucie, FL",115.0,38940,2023,"Port St. Lucie, FL Metro Area",68316,3023,310M700US38940,valid
+394995,"Port St. Lucie, FL",115.0,38940,2024,"Port St. Lucie, FL Metro Area",80659,3403,310M700US38940,valid
+395116,"Springfield, MO",118.0,44180,2019,"Springfield, MO Metro Area",47034,3026,310M500US44180,valid
+395116,"Springfield, MO",118.0,44180,2021,"Springfield, MO Metro Area",56896,2332,310M600US44180,valid
+395116,"Springfield, MO",118.0,44180,2022,"Springfield, MO Metro Area",57822,3414,310M600US44180,valid
+395116,"Springfield, MO",118.0,44180,2023,"Springfield, MO Metro Area",62921,2408,310M700US44180,valid
+395116,"Springfield, MO",118.0,44180,2024,"Springfield, MO Metro Area",67219,2134,310M700US44180,valid
+395195,"Visalia, CA",119.0,47300,2019,"Visalia, CA Metro Area",57692,2874,310M500US47300,valid
+395195,"Visalia, CA",119.0,47300,2021,"Visalia, CA Metro Area",58209,3914,310M600US47300,valid
+395195,"Visalia, CA",119.0,47300,2022,"Visalia, CA Metro Area",64722,2241,310M600US47300,valid
+395195,"Visalia, CA",119.0,47300,2023,"Visalia, CA Metro Area",73097,3640,310M700US47300,valid
+395195,"Visalia, CA",119.0,47300,2024,"Visalia, CA Metro Area",69880,3509,310M700US47300,valid
+394746,"Killeen, TX",120.0,28660,2019,"Killeen-Temple, TX Metro Area",54370,2680,310M500US28660,valid
+394746,"Killeen, TX",120.0,28660,2021,"Killeen-Temple, TX Metro Area",59753,2499,310M600US28660,valid
+394746,"Killeen, TX",120.0,28660,2022,"Killeen-Temple, TX Metro Area",62904,2956,310M600US28660,valid
+394746,"Killeen, TX",120.0,28660,2023,"Killeen-Temple, TX Metro Area",71013,2137,310M700US28660,valid
+394746,"Killeen, TX",120.0,28660,2024,"Killeen-Temple, TX Metro Area",68465,3701,310M700US28660,valid
+395244,"York, PA",122.0,49620,2019,"York-Hanover, PA Metro Area",69172,2508,310M500US49620,valid
+395244,"York, PA",122.0,49620,2021,"York-Hanover, PA Metro Area",72949,2626,310M600US49620,valid
+395244,"York, PA",122.0,49620,2022,"York-Hanover, PA Metro Area",80130,2685,310M600US49620,valid
+395244,"York, PA",122.0,49620,2023,"York-Hanover, PA Metro Area",81362,2630,310M700US49620,valid
+395244,"York, PA",122.0,49620,2024,"York-Hanover, PA Metro Area",81453,2464,310M700US49620,valid
+395183,"Vallejo, CA",123.0,46700,2019,"Vallejo, CA Metro Area",86652,3867,310M500US46700,valid
+395183,"Vallejo, CA",123.0,46700,2021,"Vallejo, CA Metro Area",87770,3664,310M600US46700,valid
+395183,"Vallejo, CA",123.0,46700,2022,"Vallejo, CA Metro Area",92959,3593,310M600US46700,valid
+395183,"Vallejo, CA",123.0,46700,2023,"Vallejo, CA Metro Area",100027,4218,310M700US46700,valid
+395183,"Vallejo, CA",123.0,46700,2024,"Vallejo, CA Metro Area",94930,5208,310M700US46700,valid
+753917,"Santa Maria, CA",124.0,42200,2019,"Santa Maria-Santa Barbara, CA Metro Area",75653,4506,310M500US42200,valid
+753917,"Santa Maria, CA",124.0,42200,2021,"Santa Maria-Santa Barbara, CA Metro Area",84846,4078,310M600US42200,valid
+753917,"Santa Maria, CA",124.0,42200,2022,"Santa Maria-Santa Barbara, CA Metro Area",90894,4463,310M600US42200,valid
+753917,"Santa Maria, CA",124.0,42200,2023,"Santa Maria-Santa Barbara, CA Metro Area",91197,4173,310M700US42200,valid
+753917,"Santa Maria, CA",124.0,42200,2024,"Santa Maria-Santa Barbara, CA Metro Area",95637,4131,310M700US42200,valid
+395050,"Salinas, CA",125.0,41500,2019,"Salinas, CA Metro Area",77514,3300,310M500US41500,valid
+395050,"Salinas, CA",125.0,41500,2021,"Salinas, CA Metro Area",82163,2503,310M600US41500,valid
+395050,"Salinas, CA",125.0,41500,2022,"Salinas, CA Metro Area",92840,3400,310M600US41500,valid
+395050,"Salinas, CA",125.0,41500,2023,"Salinas, CA Metro Area",88035,4366,310M700US41500,valid
+395050,"Salinas, CA",125.0,41500,2024,"Salinas, CA Metro Area",93290,4462,310M700US41500,valid
+395048,"Salem, OR",126.0,41420,2019,"Salem, OR Metro Area",65689,2348,310M500US41420,valid
+395048,"Salem, OR",126.0,41420,2021,"Salem, OR Metro Area",65665,3009,310M600US41420,valid
+395048,"Salem, OR",126.0,41420,2022,"Salem, OR Metro Area",72150,3643,310M600US41420,valid
+395048,"Salem, OR",126.0,41420,2023,"Salem, OR Metro Area",74554,3992,310M700US41420,valid
+395048,"Salem, OR",126.0,41420,2024,"Salem, OR Metro Area",82732,4078,310M700US41420,valid
+395015,"Reading, PA",128.0,39740,2019,"Reading, PA Metro Area",67708,2892,310M500US39740,valid
+395015,"Reading, PA",128.0,39740,2021,"Reading, PA Metro Area",68658,2924,310M600US39740,valid
+395015,"Reading, PA",128.0,39740,2022,"Reading, PA Metro Area",72070,2491,310M600US39740,valid
+395015,"Reading, PA",128.0,39740,2023,"Reading, PA Metro Area",75675,2808,310M700US39740,valid
+395015,"Reading, PA",128.0,39740,2024,"Reading, PA Metro Area",78074,3457,310M700US39740,valid
+394421,"Brownsville, TX",130.0,15180,2019,"Brownsville-Harlingen, TX Metro Area",41123,2705,310M500US15180,valid
+394421,"Brownsville, TX",130.0,15180,2021,"Brownsville-Harlingen, TX Metro Area",48115,4262,310M600US15180,valid
+394421,"Brownsville, TX",130.0,15180,2022,"Brownsville-Harlingen, TX Metro Area",50649,3925,310M600US15180,valid
+394421,"Brownsville, TX",130.0,15180,2023,"Brownsville-Harlingen, TX Metro Area",52210,2610,310M700US15180,valid
+394421,"Brownsville, TX",130.0,15180,2024,"Brownsville-Harlingen, TX Metro Area",53267,3027,310M700US15180,valid
+394820,"Manchester, NH",131.0,31700,2019,"Manchester-Nashua, NH Metro Area",83626,4891,310M500US31700,valid
+394820,"Manchester, NH",131.0,31700,2021,"Manchester-Nashua, NH Metro Area",91627,4234,310M600US31700,valid
+394820,"Manchester, NH",131.0,31700,2022,"Manchester-Nashua, NH Metro Area",96921,3759,310M600US31700,valid
+394820,"Manchester, NH",131.0,31700,2023,"Manchester-Nashua, NH Metro Area",103727,3128,310M700US31700,valid
+394820,"Manchester, NH",131.0,31700,2024,"Manchester-Nashua, NH Metro Area",106013,4667,310M700US31700,valid
+394658,"Gulfport, MS",133.0,25060,2019,"Gulfport-Biloxi, MS Metro Area",50642,2787,310M500US25060,valid
+394658,"Gulfport, MS",133.0,25060,2021,"Gulfport-Biloxi, MS Metro Area",56348,4170,310M600US25060,valid
+394658,"Gulfport, MS",133.0,25060,2022,"Gulfport-Biloxi, MS Metro Area",58007,2768,310M600US25060,valid
+394658,"Gulfport, MS",133.0,25060,2023,"Gulfport-Biloxi, MS Metro Area",60114,2622,310M700US25060,valid
+394658,"Gulfport, MS",133.0,25060,2024,"Gulfport-Biloxi, MS Metro Area",65256,3386,310M700US25060,valid
+394596,"Flint, MI",135.0,22420,2019,"Flint, MI Metro Area",50389,1752,310M500US22420,valid
+394596,"Flint, MI",135.0,22420,2021,"Flint, MI Metro Area",52025,1222,310M600US22420,valid
+394596,"Flint, MI",135.0,22420,2022,"Flint, MI Metro Area",57003,3020,310M600US22420,valid
+394596,"Flint, MI",135.0,22420,2023,"Flint, MI Metro Area",60027,2534,310M700US22420,valid
+394596,"Flint, MI",135.0,22420,2024,"Flint, MI Metro Area",63594,3114,310M700US22420,valid
+394439,"Canton, OH",137.0,15940,2019,"Canton-Massillon, OH Metro Area",55706,1771,310M500US15940,valid
+394439,"Canton, OH",137.0,15940,2021,"Canton-Massillon, OH Metro Area",58810,1863,310M600US15940,valid
+394439,"Canton, OH",137.0,15940,2022,"Canton-Massillon, OH Metro Area",64546,2616,310M600US15940,valid
+394439,"Canton, OH",137.0,15940,2023,"Canton-Massillon, OH Metro Area",63774,3658,310M700US15940,valid
+394439,"Canton, OH",137.0,15940,2024,"Canton-Massillon, OH Metro Area",69597,3007,310M700US15940,valid
+395070,"Savannah, GA",138.0,42340,2019,"Savannah, GA Metro Area",60371,2662,310M500US42340,valid
+395070,"Savannah, GA",138.0,42340,2021,"Savannah, GA Metro Area",66245,2705,310M600US42340,valid
+395070,"Savannah, GA",138.0,42340,2022,"Savannah, GA Metro Area",72098,2815,310M600US42340,valid
+395070,"Savannah, GA",138.0,42340,2023,"Savannah, GA Metro Area",75196,2722,310M700US42340,valid
+395070,"Savannah, GA",138.0,42340,2024,"Savannah, GA Metro Area",80518,3106,310M700US42340,valid
+394327,"Anchorage, AK",139.0,11260,2019,"Anchorage, AK Metro Area",80676,2883,310M500US11260,valid
+394327,"Anchorage, AK",139.0,11260,2021,"Anchorage, AK Metro Area",84476,4493,310M600US11260,valid
+394327,"Anchorage, AK",139.0,11260,2022,"Anchorage, AK Metro Area",95791,4722,310M600US11260,valid
+394327,"Anchorage, AK",139.0,11260,2023,"Anchorage, AK Metro Area",94150,4935,310M700US11260,valid
+394327,"Anchorage, AK",139.0,11260,2024,"Anchorage, AK Metro Area",102698,4241,310M700US11260,valid
+394372,"Beaumont, TX",140.0,13140,2019,"Beaumont-Port Arthur, TX Metro Area",58818,2764,310M500US13140,valid
+394372,"Beaumont, TX",140.0,13140,2021,"Beaumont-Port Arthur, TX Metro Area",61429,3270,310M600US13140,valid
+394372,"Beaumont, TX",140.0,13140,2022,"Beaumont-Port Arthur, TX Metro Area",60067,3223,310M600US13140,valid
+394372,"Beaumont, TX",140.0,13140,2023,"Beaumont-Port Arthur, TX Metro Area",62896,3308,310M700US13140,valid
+394372,"Beaumont, TX",140.0,13140,2024,"Beaumont-Port Arthur, TX Metro Area",65775,5114,310M700US13140,valid
+395096,"Shreveport, LA",141.0,43340,2019,"Shreveport-Bossier City, LA Metro Area",47447,2586,310M500US43340,valid
+395096,"Shreveport, LA",141.0,43340,2021,"Shreveport-Bossier City, LA Metro Area",48164,2924,310M600US43340,valid
+395096,"Shreveport, LA",141.0,43340,2022,"Shreveport-Bossier City, LA Metro Area",52775,2364,310M600US43340,valid
+395096,"Shreveport, LA",141.0,43340,2023,"Shreveport-Bossier City, LA Metro Area",54904,3567,310M700US43340,valid
+395096,"Shreveport, LA",141.0,43340,2024,"Shreveport-Bossier City, LA Metro Area",57514,3211,310M700US43340,valid
+395164,"Trenton, NJ",142.0,45940,2019,"Trenton-Princeton, NJ Metro Area",79492,5633,310M500US45940,valid
+395164,"Trenton, NJ",142.0,45940,2021,"Trenton-Princeton, NJ Metro Area",87662,6060,310M600US45940,valid
+395164,"Trenton, NJ",142.0,45940,2022,"Trenton-Princeton, NJ Metro Area",95668,4707,310M600US45940,valid
+395164,"Trenton, NJ",142.0,45940,2023,"Trenton-Princeton, NJ Metro Area",96152,4654,310M700US45940,valid
+395164,"Trenton, NJ",142.0,45940,2024,"Trenton-Princeton, NJ Metro Area",104148,4883,310M700US45940,valid
+394875,"Montgomery, AL",143.0,33860,2019,"Montgomery, AL Metro Area",53834,1730,310M500US33860,valid
+394875,"Montgomery, AL",143.0,33860,2021,"Montgomery, AL Metro Area",52677,3042,310M600US33860,valid
+394875,"Montgomery, AL",143.0,33860,2022,"Montgomery, AL Metro Area",60677,2961,310M600US33860,valid
+394875,"Montgomery, AL",143.0,33860,2023,"Montgomery, AL Metro Area",62362,3193,310M700US33860,valid
+394875,"Montgomery, AL",143.0,33860,2024,"Montgomery, AL Metro Area",66706,4823,310M700US33860,valid

@@ -1,0 +1,8 @@
+* text=auto
+# Preserve the exact bytes of source snapshots for provenance hashes.
+data/raw/** -text
+modules/**/data/raw/** -text
+*.csv -text
+*.sqlite binary
+*.pdf binary
+*.png binary

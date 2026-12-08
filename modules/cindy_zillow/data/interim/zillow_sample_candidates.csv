@@ -1,0 +1,908 @@
+zillow_region_id,region_name,size_rank_zhvi,metadata_review_required,complete_housing_years_5,eligible_housing_5_years,eligible_housing_6_years,eligible_housing_5_years_strict12,missing_analysis_years,housing_eligibility_reason,in_zhvi_top100,acs_review_status
+394913,"New York, NY",1.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753899,"Los Angeles, CA",2.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394463,"Chicago, IL",3.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394514,"Dallas, TX",4.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394692,"Houston, TX",5.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395209,"Washington, DC",6.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394974,"Philadelphia, PA",7.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394856,"Miami, FL",8.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394347,"Atlanta, GA",9.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394404,"Boston, MA",10.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394976,"Phoenix, AZ",11.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395057,"San Francisco, CA",12.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395025,"Riverside, CA",13.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394532,"Detroit, MI",14.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395078,"Seattle, WA",15.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394865,"Minneapolis, MN",16.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395056,"San Diego, CA",17.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395148,"Tampa, FL",18.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394530,"Denver, CO",19.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394358,"Baltimore, MD",20.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395121,"St. Louis, MO",21.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394943,"Orlando, FL",22.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394458,"Charlotte, NC",23.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395055,"San Antonio, TX",24.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394998,"Portland, OR",25.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395045,"Sacramento, CA",26.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394982,"Pittsburgh, PA",27.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394466,"Cincinnati, OH",28.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394355,"Austin, TX",29.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394775,"Las Vegas, NV",30.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394735,"Kansas City, MO",31.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394492,"Columbus, OH",32.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394705,"Indianapolis, IN",34.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394475,"Cleveland, OH",35.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395059,"San Jose, CA",36.0,False,5,True,True,False,,passes housing coverage; ACS review pending,True,not_assessed
+394902,"Nashville, TN",37.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395194,"Virginia Beach, VA",38.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395005,"Providence, RI",39.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394714,"Jacksonville, FL",40.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394862,"Milwaukee, WI",41.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394935,"Oklahoma City, OK",42.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395012,"Raleigh, NC",43.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394849,"Memphis, TN",44.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395022,"Richmond, VA",45.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394807,"Louisville, KY",46.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394910,"New Orleans, LA",47.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395053,"Salt Lake City, UT",48.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394669,"Hartford, CT",49.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394425,"Buffalo, NY",50.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394388,"Birmingham, AL",51.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395031,"Rochester, NY",52.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394640,"Grand Rapids, MI",53.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395167,"Tucson, AZ",54.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753924,"Urban Honolulu, HI",55.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395169,"Tulsa, OK",56.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394619,"Fresno, CA",57.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395238,"Worcester, MA",58.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394938,"Omaha, NE",59.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394415,"Bridgeport, CT",60.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394653,"Greenville, SC",61.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394312,"Albuquerque, NM",62.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394357,"Bakersfield, CA",63.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394308,"Albany, NY",64.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394753,"Knoxville, TN",65.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394367,"Baton Rouge, LA",66.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394843,"McAllen, TX",67.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394908,"New Haven, CT",68.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394561,"El Paso, TX",69.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394318,"Allentown, PA",70.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394952,"Oxnard, CA",71.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394486,"Columbia, SC",72.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+753906,"North Port, FL",73.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394457,"Charleston, SC",75.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394648,"Greensboro, NC",76.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395134,"Stockton, CA",77.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394440,"Cape Coral, FL",78.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394399,"Boise City, ID",79.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394484,"Colorado Springs, CO",80.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394798,"Little Rock, AR",81.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394766,"Lakeland, FL",82.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394304,"Akron, OH",83.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394531,"Des Moines, IA",84.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395115,"Springfield, MA",85.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394931,"Ogden, UT",87.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394816,"Madison, WI",88.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395235,"Winston, NC",89.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394528,"Deltona, FL",90.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395143,"Syracuse, NY",91.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395006,"Provo, UT",92.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395160,"Toledo, OH",93.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395224,"Wichita, KS",94.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394549,"Durham, NC",95.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394352,"Augusta, GA",96.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394957,"Palm Bay, FL",97.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394711,"Jackson, MS",98.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394666,"Harrisburg, PA",99.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395113,"Spokane, WA",100.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+395075,"Scranton, PA",101.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394460,"Chattanooga, TN",102.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394871,"Modesto, CA",103.0,False,5,True,True,True,,passes housing coverage; ACS review pending,True,not_assessed
+394768,"Lancaster, PA",104.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394997,"Portland, ME",105.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395245,"Youngstown, OH",106.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394770,"Lansing, MI",107.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394590,"Fayetteville, AR",108.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394589,"Fayetteville, NC",109.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394792,"Lexington, KY",110.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394971,"Pensacola, FL",111.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395068,"Santa Rosa, CA",112.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395019,"Reno, NV",113.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394698,"Huntsville, AL",114.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394995,"Port St. Lucie, FL",115.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394761,"Lafayette, LA",116.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394898,"Myrtle Beach, SC",117.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395116,"Springfield, MO",118.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395195,"Visalia, CA",119.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394746,"Killeen, TX",120.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394338,"Asheville, NC",121.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395244,"York, PA",122.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395183,"Vallejo, CA",123.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+753917,"Santa Maria, CA",124.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395050,"Salinas, CA",125.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395048,"Salem, OR",126.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394870,"Mobile, AL",127.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395015,"Reading, PA",128.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394502,"Corpus Christi, TX",129.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394421,"Brownsville, TX",130.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394820,"Manchester, NH",131.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394612,"Fort Wayne, IN",132.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394658,"Gulfport, MS",133.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395051,"Salisbury, MD",134.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394596,"Flint, MI",135.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394972,"Peoria, IL",136.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394439,"Canton, OH",137.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395070,"Savannah, GA",138.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394327,"Anchorage, AK",139.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394372,"Beaumont, TX",140.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395096,"Shreveport, LA",141.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395164,"Trenton, NJ",142.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394875,"Montgomery, AL",143.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394520,"Davenport, IA",144.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395146,"Tallahassee, FL",145.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394576,"Eugene, OR",146.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394901,"Naples, FL",147.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394332,"Ann Arbor, MI",148.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394927,"Ocala, FL",149.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394679,"Hickory, NC",150.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394697,"Huntington, WV",151.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394602,"Fort Collins, CO",152.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395033,"Rockford, IL",153.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394796,"Lincoln, NE",154.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394622,"Gainesville, FL",155.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394405,"Boulder, CO",156.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394646,"Green Bay, WI",157.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394488,"Columbus, GA",158.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395107,"South Bend, IN",159.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395109,"Spartanburg, SC",160.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394645,"Greeley, CO",161.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394808,"Lubbock, TX",162.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394471,"Clarksville, TN",163.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395028,"Roanoke, VA",164.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394579,"Evansville, IN",165.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394747,"Kingsport, TN",167.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394741,"Kennewick, WA",168.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395179,"Utica, NY",169.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394660,"Hagerstown, MD",170.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394543,"Duluth, MN",171.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394937,"Olympia, WA",172.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394803,"Longview, TX",173.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395229,"Wilmington, NC",174.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395061,"San Luis Obispo, CA",175.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+753875,"Crestview, FL",176.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394851,"Merced, CA",177.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395197,"Waco, TX",178.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394447,"Cedar Rapids, IA",179.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394348,"Atlantic City, NJ",180.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394412,"Bremerton, WA",181.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395103,"Sioux Falls, SD",182.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395065,"Santa Cruz, CA",183.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394572,"Erie, PA",184.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394924,"Norwich, CT",185.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394323,"Amarillo, TX",186.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394772,"Laredo, TX",187.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395171,"Tuscaloosa, AL",188.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394483,"College Station, TX",189.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394732,"Kalamazoo, MI",190.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394811,"Lynchburg, VA",191.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394455,"Charleston, WV",192.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395240,"Yakima, WA",193.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394585,"Fargo, ND",194.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394387,"Binghamton, NY",195.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394609,"Fort Smith, AR",196.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394334,"Appleton, WI",197.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395161,"Topeka, KS",199.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394813,"Macon, GA",200.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395174,"Tyler, TX",201.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394361,"Barnstable Town, MA",202.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394519,"Daphne, AL",203.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394378,"Bellingham, WA",205.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394429,"Burlington, VT",206.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395030,"Rochester, MN",207.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+753895,"Lafayette, IN",208.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394454,"Champaign, IL",209.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394848,"Medford, OR",210.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394459,"Charlottesville, VA",212.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394763,"Lake Charles, LA",213.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394773,"Las Cruces, NM",214.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394464,"Chico, CA",215.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394681,"Hilton Head Island, SC",216.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394346,"Athens, GA",217.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394765,"Lake Havasu City, AZ",218.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394485,"Columbia, MO",219.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395114,"Springfield, IL",220.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394691,"Houma, LA",221.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394872,"Monroe, LA",222.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394565,"Elkhart, IN",223.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394726,"Johnson City, TN",224.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395247,"Yuma, AZ",225.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394623,"Gainesville, GA",226.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394716,"Jacksonville, NC",227.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394597,"Florence, SC",228.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394680,"Hilo, HI",229.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395118,"St. Cloud, MN",230.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395011,"Racine, WI",231.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394380,"Bend, OR",232.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395047,"Saginaw, MI",233.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+395202,"Warner Robins, GA",234.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395151,"Terre Haute, IN",235.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+395162,"Torrington, CT",236.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395009,"Punta Gorda, FL",237.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394386,"Billings, MT",239.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395018,"Redding, CA",240.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394748,"Kingston, NY",241.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394960,"Panama City, FL",242.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394729,"Joplin, MO",243.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394539,"Dover, DE",244.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394559,"El Centro, CA",245.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394712,"Jackson, TN",246.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395246,"Yuba City, CA",247.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394406,"Bowling Green, KY",248.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395119,"St. George, UT",249.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394896,"Muskegon, MI",250.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394299,"Abilene, TX",251.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394707,"Iowa City, IA",252.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394351,"Auburn, AL",253.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394860,"Midland, TX",254.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394671,"Hattiesburg, MS",255.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+753869,"Bloomington, IL",255.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394944,"Oshkosh, WI",257.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394555,"Eau Claire, WI",258.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394651,"Greenville, NC",259.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394428,"Burlington, NC",260.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395210,"Waterloo, IA",261.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394480,"Coeur d'Alene, ID",262.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394553,"East Stroudsburg, PA",263.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395007,"Pueblo, CO",264.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394392,"Blacksburg, VA",265.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395215,"Wausau, WI",266.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394731,"Kahului, HI",267.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394720,"Janesville, WI",268.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395170,"Tupelo, MS",269.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394393,"Bloomington, IN",270.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394930,"Odessa, TX",271.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394710,"Jackson, MI",272.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395125,"State College, PA",273.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395079,"Sebastian, FL",274.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394814,"Madera, CA",275.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394523,"Decatur, AL",276.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394453,"Chambersburg, PA",277.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395193,"Vineland, NJ",278.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394703,"Idaho Falls, ID",279.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394639,"Grand Junction, CO",280.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394563,"Elizabethtown, KY",281.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394917,"Niles, MI",282.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394873,"Monroe, MI",283.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395066,"Santa Fe, NM",284.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394493,"Concord, NH",285.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394314,"Alexandria, LA",286.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395163,"Traverse City, MI",287.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394359,"Bangor, ME",288.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394685,"Homosassa Springs, FL",289.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394662,"Hanford, CA",290.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394723,"Jefferson City, MO",291.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394598,"Florence, AL",292.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394537,"Dothan, AL",293.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394802,"London, KY",294.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394306,"Albany, GA",295.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395102,"Sioux City, IA",297.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395223,"Wichita Falls, TX",298.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395152,"Texarkana, TX",299.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395182,"Valdosta, GA",300.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394800,"Logan, UT",301.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394595,"Flagstaff, AZ",302.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395036,"Rocky Mount, NC",303.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395000,"Pottsville, PA",304.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394515,"Dalton, GA",305.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394783,"Lebanon, PA",306.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394880,"Morristown, TN",307.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395232,"Winchester, VA",308.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395221,"Wheeling, WV",309.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394879,"Morgantown, WV",310.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394756,"La Crosse, WI",311.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394900,"Napa, CA",312.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395013,"Rapid City, SD",313.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395139,"Sumter, SC",314.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394577,"Eureka, CA",315.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395117,"Springfield, OH",316.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394668,"Harrisonburg, VA",317.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394368,"Battle Creek, MI",318.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395094,"Sherman, TX",319.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394821,"Manhattan, KS",320.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394442,"Carbondale, IL",321.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394727,"Johnstown, PA",322.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394728,"Jonesboro, AR",323.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394390,"Bismarck, ND",324.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394661,"Hammond, LA",325.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394983,"Pittsfield, MA",326.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394890,"Mount Vernon, WA",327.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394719,"Jamestown, NY",328.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395153,"The Villages, FL",329.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394307,"Albany, OR",330.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394633,"Glens Falls, NY",331.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394780,"Lawton, OK",332.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394474,"Cleveland, TN",334.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+395098,"Sierra Vista, AZ",335.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394325,"Ames, IA",336.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394824,"Mansfield, OH",337.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395128,"Staunton, VA",338.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394353,"Augusta, ME",339.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394321,"Altoona, PA",340.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394905,"New Bern, NC",341.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394588,"Farmington, NM",342.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395120,"St. Joseph, MO",343.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395054,"San Angelo, TX",344.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395218,"Wenatchee, WA",345.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394949,"Owensboro, KY",346.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+753890,"Holland, MI",347.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394810,"Lumberton, NC",348.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394778,"Lawrence, KS",349.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394635,"Goldsboro, NC",350.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395213,"Watertown, NY",351.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395089,"Sheboygan, WI",352.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395217,"Weirton, WV",353.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394867,"Missoula, MT",354.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394407,"Bozeman, MT",356.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394333,"Anniston, AL",357.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394374,"Beckley, WV",358.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395225,"Williamsport, PA",359.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394423,"Brunswick, GA",360.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395173,"Twin Falls, ID",361.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+753872,"California, MD",361.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394495,"Cookeville, TN",363.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394893,"Muncie, IN",364.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394857,"Michigan City, IN",365.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395039,"Roseburg, OR",366.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394788,"Lewiston, ME",367.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394804,"Longview, WA",368.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394932,"Ogdensburg, NY",369.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394734,"Kankakee, IL",370.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394396,"Bluefield, WV",371.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395095,"Show Low, AZ",372.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395023,"Richmond, KY",373.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395168,"Tullahoma, TN",374.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395222,"Whitewater, WI",375.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394709,"Ithaca, NY",376.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394637,"Grand Forks, ND",377.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394524,"Decatur, IL",378.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394762,"LaGrange, GA",379.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394369,"Bay City, MI",380.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394599,"Fond du Lac, WI",381.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394630,"Gettysburg, PA",382.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394620,"Gadsden, AL",383.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394733,"Kalispell, MT",384.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394518,"Danville, VA",385.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394823,"Mankato, MN",386.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394794,"Lima, OH",387.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753915,"Salem, OH",388.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395166,"Truckee, CA",389.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395080,"Sebring, FL",390.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394462,"Cheyenne, WY",391.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394689,"Hot Springs, AR",392.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394302,"Adrian, MI",393.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395090,"Shelby, NC",394.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394542,"Dubuque, IA",396.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394852,"Meridian, MS",397.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753912,"Pinehurst, NC",398.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394953,"Paducah, KY",399.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395190,"Victoria, TX",400.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395038,"Rome, GA",401.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395086,"Sevierville, TN",402.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394882,"Moses Lake, WA",403.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394340,"Ashtabula, OH",404.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394441,"Cape Girardeau, MO",405.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394311,"Albertville, AL",406.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394580,"Fairbanks, AK",407.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394410,"Brainerd, MN",408.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394513,"Cumberland, MD",409.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394928,"Ocean City, NJ",410.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394505,"Corvallis, OR",411.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394988,"Pocatello, ID",412.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394501,"Corning, NY",413.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394911,"New Philadelphia, OH",414.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395140,"Sunbury, PA",415.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395175,"Ukiah, CA",416.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753887,"Hermiston, OR",417.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394469,"Clarksburg, WV",418.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394964,"Parkersburg, WV",419.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394373,"Beaver Dam, WI",420.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394980,"Pine Bluff, AR",421.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394641,"Grants Pass, OR",422.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394511,"Cullman, AL",424.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394809,"Lufkin, TX",425.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395248,"Zanesville, OH",426.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394907,"New Castle, PA",427.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394925,"Oak Harbor, WA",428.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394942,"Orangeburg, SC",429.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395212,"Watertown, WI",430.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394847,"Meadville, PA",431.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394568,"Elmira, NY",432.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394644,"Great Falls, MT",433.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394776,"Laurel, MS",434.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395042,"Russellville, AR",435.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394704,"Indiana, PA",436.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394859,"Midland, MI",437.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394755,"Kokomo, IN",438.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394395,"Bloomsburg, PA",439.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394941,"Opelousas, LA",440.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394675,"Helena, MT",441.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394744,"Key West, FL",442.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395145,"Talladega, AL",443.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395133,"Stillwater, OK",444.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394489,"Columbus, IN",445.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394345,"Athens, TX",446.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394452,"Centralia, WA",447.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394822,"Manitowoc, WI",448.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394682,"Hinesville, GA",449.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394541,"DuBois, PA",450.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395205,"Warsaw, IN",451.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394986,"Plattsburgh, NY",452.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395126,"Statesboro, GA",453.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394445,"Casper, WY",454.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395231,"Wilson, NC",455.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+753881,"Glenwood Springs, CO",456.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+395085,"Seneca, SC",457.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394866,"Minot, ND",458.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394936,"Olean, NY",459.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394465,"Chillicothe, OH",460.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395077,"Searcy, AR",461.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394638,"Grand Island, NE",462.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394994,"Port Angeles, WA",463.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394350,"Auburn, NY",464.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394699,"Huntsville, TX",465.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394738,"Keene, NH",466.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394674,"Heber, UT",467.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+395010,"Quincy, IL",468.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395062,"Sandusky, OH",469.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394593,"Findlay, OH",470.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394614,"Frankfort, KY",471.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394516,"Danville, IL",472.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394298,"Aberdeen, WA",473.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394999,"Portsmouth, OH",474.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395106,"Somerset, PA",475.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753928,"Wisconsin Rapids, WI",476.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753893,"Jefferson, GA",477.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394736,"Kapaa, HI",478.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394955,"Palatka, FL",479.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394626,"Gallup, NM",480.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394683,"Hobbs, NM",481.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395088,"Shawnee, OK",482.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394884,"Mount Airy, NC",484.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395132,"Stevens Point, WI",485.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394647,"Greeneville, TN",486.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394655,"Greenwood, SC",488.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394764,"Lake City, FL",489.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394752,"Klamath Falls, OR",490.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394877,"Morehead City, NC",491.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394472,"Clearlake, CA",492.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394305,"Alamogordo, NM",493.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395027,"Roanoke Rapids, NC",494.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394587,"Farmington, MO",495.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394897,"Muskogee, OK",496.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394826,"Marion, IN",497.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394586,"Faribault, MN",498.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395021,"Richmond, IN",499.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394829,"Marquette, MI",500.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394922,"North Wilkesboro, NC",501.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394885,"Mount Pleasant, MI",502.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395024,"Rio Grande City, TX",503.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394827,"Marion, OH",504.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394360,"Baraboo, WI",505.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395016,"Red Bluff, CA",506.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394825,"Marinette, WI",507.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395040,"Roswell, NM",509.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395092,"Shelton, WA",510.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394540,"Dublin, GA",511.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394899,"Nacogdoches, TX",512.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395105,"Somerset, KY",513.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394496,"Coos Bay, OR",514.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394600,"Forest City, NC",515.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394836,"Martinsville, VA",516.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395020,"Rexburg, ID",517.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394787,"Lewiston, ID",518.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394759,"Laconia, NH",519.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394629,"Georgetown, SC",520.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394343,"Athens, OH",521.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395063,"Sanford, NC",522.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394570,"Enid, OK",523.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394889,"Mount Vernon, OH",524.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395199,"Walla Walla, WA",525.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394309,"Albemarle, NC",526.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394701,"Hutchinson, KS",527.0,False,5,True,True,False,,passes housing coverage; ACS review pending,False,not_assessed
+394693,"Hudson, NY",528.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395124,"Starkville, MS",529.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394443,"Carlsbad, NM",530.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394631,"Gillette, WY",531.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+395136,"Sturgis, MI",532.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395044,"Rutland, VT",533.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394509,"Crossville, TN",534.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395071,"Sayre, PA",536.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395049,"Salina, KS",537.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+753903,"Marietta, OH",538.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394591,"Fergus Falls, MN",539.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394362,"Barre, VT",540.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394618,"Fremont, OH",541.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394939,"Oneonta, NY",542.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394490,"Columbus, MS",543.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394923,"Norwalk, OH",544.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394365,"Batavia, NY",545.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394336,"Ardmore, OK",546.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394956,"Palestine, TX",547.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394605,"Fort Madison, IA",548.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394456,"Charleston, IL",549.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394592,"Fernley, NV",550.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394444,"Carson City, NV",551.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394551,"Eagle Pass, TX",552.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394432,"Calhoun, GA",553.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753877,"Cullowhee, NC",554.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394737,"Kearney, NE",555.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394582,"Fairmont, WV",556.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394940,"Ontario, OR",557.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394621,"Gaffney, SC",558.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394977,"Picayune, MS",559.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395131,"Sterling, IL",560.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394411,"Branson, MO",561.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394446,"Cedar City, UT",562.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395216,"Waycross, GA",563.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394951,"Oxford, MS",564.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394721,"Jasper, IN",565.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394556,"Edwards, CO",566.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394547,"Durango, CO",567.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394750,"Kinston, NC",568.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753920,"Sonora, CA",569.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395157,"Tiffin, OH",570.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394366,"Batesville, AR",571.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394989,"Point Pleasant, WV",572.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394566,"Elko, NV",573.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394517,"Danville, KY",574.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394632,"Glasgow, KY",575.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395122,"St. Marys, GA",576.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394402,"Boone, NC",577.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395204,"Warrensburg, MO",578.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394634,"Gloversville, NY",579.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394604,"Fort Leonard Wood, MO",580.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394993,"Poplar Bluff, MO",581.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394562,"Elizabeth City, NC",582.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394967,"Payson, AZ",583.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394344,"Athens, TN",584.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394571,"Enterprise, AL",585.0,False,5,True,True,True,,passes housing coverage; ACS review pending,False,not_assessed
+394339,"Ashland, OH",586.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395073,"Scottsboro, AL",587.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394861,"Milledgeville, GA",588.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394742,"Kerrville, TX",589.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394363,"Bartlesville, OK",590.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394985,"Platteville, WI",591.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394503,"Corsicana, TX",592.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394652,"Greenville, OH",593.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395029,"Rochelle, IL",594.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394538,"Douglas, GA",596.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394933,"Oil City, PA",597.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394838,"Mason City, IA",598.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394717,"Jacksonville, TX",599.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394625,"Galesburg, IL",600.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394954,"Pahrump, NV",601.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394963,"Paris, TX",602.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395234,"Winona, MN",603.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+753905,"Newport, OR",604.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394878,"Morgan City, LA",605.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395091,"Shelbyville, TN",606.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394326,"Amsterdam, NY",607.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753911,"Ozark, AL",608.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394316,"Alice, TX",609.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394628,"Gardnerville Ranchos, NV",610.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394608,"Fort Polk South, LA",611.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394437,"Ca±on City, CO",612.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394903,"Natchez, MS",613.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394906,"New Castle, IN",614.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394478,"Clovis, NM",615.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394919,"Norfolk, NE",616.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394431,"Cadillac, MI",617.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395043,"Ruston, LA",618.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+395097,"Sidney, OH",619.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395008,"Pullman, WA",620.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394819,"Malone, NY",621.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394527,"Del Rio, TX",622.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394391,"Blackfoot, ID",623.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395017,"Red Wing, MN",624.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394918,"Nogales, AZ",625.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395144,"Tahlequah, OK",626.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394739,"Kendallville, IN",627.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394876,"Montrose, CO",628.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394504,"Cortland, NY",629.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394887,"Mount Sterling, KY",630.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394477,"Clinton, IA",631.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753916,"Sandpoint, ID",632.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753865,"Bardstown, KY",633.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395201,"Wapakoneta, OH",634.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394987,"Plymouth, IN",635.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394789,"Lewistown, PA",636.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394379,"Bemidji, MN",637.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394377,"Bellefontaine, OH",638.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395087,"Seymour, IN",639.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394426,"Burley, ID",640.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394548,"Durant, OK",641.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394883,"Moultrie, GA",642.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394398,"Bogalusa, LA",643.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394500,"Cornelia, GA",644.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753889,"Hillsdale, MI",645.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395155,"Thomasville, GA",646.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394961,"Paragould, AR",647.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394650,"Greenville, MS",648.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394427,"Burlington, IA",649.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394817,"Madisonville, KY",650.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394850,"Menomonie, WI",651.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+753918,"Shawano, WI",652.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395189,"Vicksburg, MS",653.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394375,"Bedford, IN",654.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395208,"Washington, NC",656.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394616,"Freeport, IL",657.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394667,"Harrison, AR",658.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395037,"Rolla, MO",659.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394482,"Coldwater, MI",660.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753904,"Marion, NC",661.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394695,"Huntingdon, PA",662.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394567,"Ellensburg, WA",663.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394990,"Ponca City, OK",664.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394779,"Lawrenceburg, TN",665.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394842,"McAlester, OK",666.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394886,"Mount Pleasant, TX",667.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395228,"Willmar, MN",668.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395034,"Rockingham, NC",669.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394895,"Muscatine, IA",670.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394785,"Lewisburg, PA",671.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394349,"Auburn, IN",672.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394545,"Duncan, OK",673.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395081,"Sedalia, MO",674.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394448,"Cedartown, GA",675.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394677,"Henderson, NC",676.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394297,"Aberdeen, SD",677.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395032,"Rock Springs, WY",678.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394627,"Garden City, KS",679.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395129,"Stephenville, TX",680.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394449,"Celina, OH",681.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395230,"Wilmington, OH",682.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394424,"Bucyrus, OH",683.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394319,"Alma, MI",684.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394558,"El Campo, TX",685.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394891,"Mountain Home, AR",686.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394624,"Gainesville, TX",687.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395158,"Tifton, GA",688.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394397,"Blytheville, AR",689.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394845,"McMinnville, TN",690.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394341,"Astoria, OR",691.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394409,"Bradford, PA",692.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394574,"Espa±ola, NM",693.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394844,"McComb, MS",694.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753866,"Big Stone Gap, VA",695.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394833,"Marshalltown, IA",696.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394384,"Big Rapids, MI",697.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394354,"Austin, MN",698.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+395082,"Selinsgrove, PA",699.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395219,"West Plains, MO",700.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394934,"Okeechobee, FL",701.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394690,"Houghton, MI",702.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394881,"Moscow, ID",703.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394476,"Clewiston, FL",704.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395026,"Riverton, WY",705.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394560,"El Dorado, AR",706.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395083,"Selma, AL",707.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394981,"Pittsburg, KS",708.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394663,"Hannibal, MO",709.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395203,"Warren, PA",710.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394315,"Alexandria, MN",711.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395178,"Urbana, OH",712.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394654,"Greenwood, MS",713.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394434,"Cambridge, OH",714.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395227,"Williston, ND",715.0,False,4,False,False,False,2019,insufficient housing coverage in 2019,False,not_assessed
+394526,"Defiance, OH",716.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395099,"Sikeston, MO",717.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395046,"Safford, AZ",718.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394715,"Jacksonville, IL",719.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394300,"Ada, OK",720.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394422,"Brownwood, TX",721.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394507,"Crawfordsville, IN",722.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394801,"Logansport, IN",723.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395072,"Scottsbluff, NE",724.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394904,"Natchitoches, LA",725.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394914,"Newberry, SC",726.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394799,"Lock Haven, PA",727.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394451,"Centralia, IL",728.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394554,"Easton, MD",729.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394948,"Owatonna, MN",730.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394888,"Mount Vernon, IL",731.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394771,"Laramie, WY",733.0,False,3,False,False,False,2019;2021,insufficient housing coverage in 2019;2021,False,not_assessed
+394894,"Murray, KY",734.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394617,"Fremont, NE",735.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394382,"Bennington, VT",736.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395069,"Sault Ste. Marie, MI",738.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394436,"Campbellsville, KY",739.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394550,"Dyersburg, TN",740.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394573,"Escanaba, MI",742.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394840,"Mayfield, KY",743.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394745,"Kill Devil Hills, NC",744.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395137,"Sulphur Springs, TX",745.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394702,"Hutchinson, MN",746.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394506,"Coshocton, OH",747.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394696,"Huntington, IN",748.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394522,"DeRidder, LA",749.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395192,"Vincennes, IN",750.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394370,"Bay City, TX",751.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394920,"North Platte, NE",752.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394973,"Peru, IN",753.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394992,"Pontiac, IL",754.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394781,"Lebanon, MO",755.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394915,"Newport, TN",756.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394525,"Decatur, IN",757.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395191,"Vidalia, GA",758.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394413,"Brenham, TX",759.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395187,"Vernal, UT",760.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394947,"Ottumwa, IA",762.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394430,"Butte, MT",764.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394499,"Corinth, MS",765.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394417,"Brookhaven, MS",766.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394569,"Emporia, KS",767.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394713,"Jackson, WY",768.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394385,"Big Spring, TX",770.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394557,"Effingham, IL",771.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394536,"Dodge City, KS",772.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395211,"Watertown, SD",773.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394331,"Angola, IN",774.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394535,"Dixon, IL",775.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394777,"Laurinburg, NC",776.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395149,"Taos, NM",777.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394419,"Brookings, SD",778.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394324,"Americus, GA",779.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394491,"Columbus, NE",780.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395150,"Taylorville, IL",781.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394335,"Arcadia, FL",782.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394786,"Lewisburg, TN",783.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395084,"Seneca Falls, NY",784.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394533,"Dickinson, ND",785.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395207,"Washington, IN",787.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395165,"Troy, AL",788.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753902,"Malvern, AR",789.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394613,"Frankfort, IN",790.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394815,"Madison, IN",791.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394414,"Brevard, NC",792.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395141,"Susanville, CA",793.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394835,"Martin, TN",794.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394984,"Plainview, TX",795.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753878,"Dayton, TN",797.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753892,"Jackson, OH",798.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394433,"Cambridge, MD",799.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394962,"Paris, TN",800.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394730,"Juneau, AK",802.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394481,"Coffeyville, KS",803.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394774,"Las Vegas, NM",804.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394383,"Berlin, NH",805.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394473,"Cleveland, MS",806.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394670,"Hastings, NE",807.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394376,"Beeville, TX",808.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394749,"Kingsville, TX",809.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395196,"Wabash, IN",810.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753871,"Breckenridge, CO",811.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394310,"Albert Lea, MN",814.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395093,"Sheridan, WY",815.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395176,"Union City, TN",816.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394855,"Miami, OK",817.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394708,"Iron Mountain, MI",818.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394725,"Jesup, GA",819.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394846,"McPherson, KS",820.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394751,"Kirksville, MO",821.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+753901,"Ludington, MI",822.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394356,"Bainbridge, GA",823.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394320,"Alpena, MI",824.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395206,"Washington Court House, OH",825.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394673,"Hays, KS",826.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394606,"Fort Morgan, CO",827.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395185,"Van Wert, OH",828.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394740,"Kennett, MO",830.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753926,"Weatherford, OK",831.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394892,"Mountain Home, ID",832.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394864,"Mineral Wells, TX",833.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394795,"Lincoln, IL",834.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395100,"Silver City, NM",835.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753879,"Elkins, WV",836.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394812,"Macomb, IL",838.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394435,"Camden, AR",839.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394508,"Crescent City, CA",840.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394921,"North Vernon, IN",841.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395154,"Thomaston, GA",843.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394642,"Grants, NM",845.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394381,"Bennettsville, SC",846.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394615,"Fredericksburg, TX",847.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395159,"Toccoa, GA",848.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753923,"The Dalles, OR",849.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394649,"Greensburg, IN",850.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394706,"Indianola, MS",851.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394758,"La Grande, OR",852.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753909,"Ottawa, KS",854.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394912,"New Ulm, MN",855.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394791,"Lexington, NE",856.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394643,"Great Bend, KS",857.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395110,"Spearfish, SD",858.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395214,"Wauchula, FL",859.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394830,"Marshall, MN",860.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394529,"Deming, NM",861.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394854,"Mexico, MO",862.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394584,"Fallon, NV",863.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394322,"Altus, OK",864.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395181,"Uvalde, TX",865.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753884,"Hailey, ID",866.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753921,"Steamboat Springs, CO",867.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395138,"Summerville, GA",868.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394869,"Moberly, MO",869.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394858,"Middlesborough, KY",870.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395236,"Woodward, OK",871.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395004,"Prineville, OR",872.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394687,"Hood River, OR",875.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394601,"Forrest City, AR",876.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394494,"Connersville, IN",877.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394868,"Mitchell, SD",878.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394831,"Marshall, MO",879.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394418,"Brookings, OR",880.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395241,"Yankton, SD",881.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395198,"Wahpeton, ND",882.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394818,"Magnolia, AR",883.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394564,"Elk City, OK",884.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394793,"Liberal, KS",885.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395239,"Worthington, MN",885.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394945,"Oskaloosa, IA",887.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394959,"Pampa, TX",888.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394470,"Clarksdale, MS",889.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395130,"Sterling, CO",890.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394371,"Beatrice, NE",891.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394718,"Jamestown, ND",892.0,False,2,False,False,False,2019;2021;2022,insufficient housing coverage in 2019;2021;2022,False,not_assessed
+394784,"Levelland, TX",893.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394656,"Grenada, MS",894.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394837,"Maryville, MO",895.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394337,"Arkadelphia, AR",896.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394544,"Dumas, TX",897.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394659,"Guymon, OK",898.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394403,"Borger, TX",899.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394979,"Pierre, SD",900.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394700,"Huron, SD",901.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395135,"Storm Lake, IA",903.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394498,"Cordele, GA",905.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394578,"Evanston, WY",906.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395014,"Raymondville, TX",907.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753914,"Port Lavaca, TX",908.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753908,"Othello, WA",909.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753925,"Vineyard Haven, MA",910.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394965,"Parsons, KS",911.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395003,"Price, UT",912.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394996,"Portales, NM",915.0,False,1,False,False,False,2019;2021;2022;2023,insufficient housing coverage in 2019;2021;2022;2023,False,not_assessed
+394805,"Los Alamos, NM",916.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394678,"Hereford, TX",918.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394330,"Andrews, TX",920.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395112,"Spirit Lake, IA",922.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394594,"Fitzgerald, GA",923.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753927,"Winnemucca, NV",924.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394841,"Maysville, KY",925.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395104,"Snyder, TX",926.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394676,"Helena, AR",927.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395111,"Spencer, IA",928.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394342,"Atchison, KS",929.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753880,"Fairfield, IA",930.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395186,"Vermillion, SD",932.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395142,"Sweetwater, TX",933.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394968,"Pecos, TX",934.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753929,"Zapata, TX",935.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394743,"Ketchikan, AK",936.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+753874,"Craig, CO",937.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395188,"Vernon, TX",938.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394767,"Lamesa, TX",939.0,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+394603,"Fort Dodge, IA",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+395237,"Wooster, OH",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+786252,"Bonham, TX",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+786253,"Brownsville, TN",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+786262,"Pella, IA",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845158,"Dayton, OH",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845159,"Poughkeepsie, NY",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845160,"Prescott Valley, AZ",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845162,"Granbury, TX",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845163,"Jasper, AL",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845164,"Lebanon, NH",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845167,"Ottawa, IL",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed
+845169,"Rockport, TX",,False,0,False,False,False,2019;2021;2022;2023;2024,insufficient housing coverage in 2019;2021;2022;2023;2024,False,not_assessed

@@ -1,0 +1,496 @@
+{
+  "source_files": [
+    {
+      "path": "modules/cindy_zillow/CINDY_START_HERE.md",
+      "size": 6117,
+      "sha256": "0bf61d6c40aaeb33890d82e626743ef7b083eca7cc5e10a98986348c683a57ca",
+      "drive_id": "16HHpOSiR3cNdmoRDxn0mxfSXDB7WO4E3",
+      "drive_url": "https://docs.google.com/document/d/16HHpOSiR3cNdmoRDxn0mxfSXDB7WO4E3/edit?usp=drivesdk&ouid=101076728917937249970&rtpof=true&sd=true"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_home_values_monthly_2019_2024.csv",
+      "size": 4122677,
+      "sha256": "ae3d02f6b66c3f3a7beed8584c6cfba25c483d5fb28d6f415bf8ae2d6b1fdc0b",
+      "drive_id": "1s98_n-BchnTz5DmbVm4oHMqY2wjPMgRL",
+      "drive_url": "https://drive.google.com/file/d/1s98_n-BchnTz5DmbVm4oHMqY2wjPMgRL/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_regions.csv",
+      "size": 76316,
+      "sha256": "77e21a015294b03ae687f16f4fc597f56dddec89a374b035cd2b911a07d8be6d",
+      "drive_id": "17DJLjwuQZFTbHEiBNJSnh4MB0UiJMuCL",
+      "drive_url": "https://drive.google.com/file/d/17DJLjwuQZFTbHEiBNJSnh4MB0UiJMuCL/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_rents_monthly_2019_2024.csv",
+      "size": 2974103,
+      "sha256": "bacc6c6c3375bc4eaccfb86b39a1befedcb71499a9eca1bb47fc1d3a0472e93b",
+      "drive_id": "1VH6hUuP8IMKBQbIkrvMAfN6R_-K7doIy",
+      "drive_url": "https://drive.google.com/file/d/1VH6hUuP8IMKBQbIkrvMAfN6R_-K7doIy/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_sample_candidates.csv",
+      "size": 125239,
+      "sha256": "78427cb2180b8f34ae7deb066a4d565e033d5b90eae5f449eec94aad546b4b75",
+      "drive_id": "1NxUq2mLdZmEvSTE6BsQiHhtZiknqyS8y",
+      "drive_url": "https://drive.google.com/file/d/1NxUq2mLdZmEvSTE6BsQiHhtZiknqyS8y/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_top100_candidates_for_nick.csv",
+      "size": 11627,
+      "sha256": "1f3016b0ad3be3e9fe500ba041a328e88d23582c96f0e888c134038068da7ad4",
+      "drive_id": "16ZPaBCwyX2rZny3lV7-0guW-bYVj52Td",
+      "drive_url": "https://drive.google.com/file/d/16ZPaBCwyX2rZny3lV7-0guW-bYVj52Td/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_fixed_top100_housing_5years.csv",
+      "size": 70008,
+      "sha256": "3c0bf8eb9f14b87067861afcfe06194c807fd540d45a12bfc1d144fc32ebff2c",
+      "drive_id": "142ulI_YvFeEqTgQkPYIBqLQt9pePzNOx",
+      "drive_url": "https://drive.google.com/file/d/142ulI_YvFeEqTgQkPYIBqLQt9pePzNOx/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_fixed_top100_housing_6years.csv",
+      "size": 91176,
+      "sha256": "68f348cf5fc18f3e3ee317c8fba51f07ffef7dc83190848d91ee4b298eff70ce",
+      "drive_id": "18fYmNXKSjDlNxS3RYfCH_KQoOji9RjJj",
+      "drive_url": "https://drive.google.com/file/d/18fYmNXKSjDlNxS3RYfCH_KQoOji9RjJj/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_housing_annual_2019_2024.csv",
+      "size": 464488,
+      "sha256": "516b91f8f865ccfe196cd2b7f3c3c25016e905240d5c1854e19f7124ef9f4db6",
+      "drive_id": "1qYay-sC0MIH-xwNACtBJfm5Ys7Yv5rsN",
+      "drive_url": "https://drive.google.com/file/d/1qYay-sC0MIH-xwNACtBJfm5Ys7Yv5rsN/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/raw/zillow_metro_home_values_monthly.csv",
+      "size": 4491441,
+      "sha256": "f921b1a98ae8b14a58c50a8be28c2dbe1bc141af8b6afcf88acb5f0ebff3b8e7",
+      "drive_id": "1fouKBh5b19Mqf4Y9jC1yWLlFTGkB035h",
+      "drive_url": "https://drive.google.com/file/d/1fouKBh5b19Mqf4Y9jC1yWLlFTGkB035h/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/data/raw/zillow_metro_rents_monthly.csv",
+      "size": 1075563,
+      "sha256": "1397d89685ad547c94771e6527fb58c5ff057e1c6c3c57b4637ff98de1f45c5a",
+      "drive_id": "1XuLs91As2HRYI-xa8zM_Rfzu-ic0O8zf",
+      "drive_url": "https://drive.google.com/file/d/1XuLs91As2HRYI-xa8zM_Rfzu-ic0O8zf/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/cindy_next_steps.md",
+      "size": 1766,
+      "sha256": "12f1dcaa8943238a8807fc29a6bb97ceaf179c364eba480c6288ad621e25ba24",
+      "drive_id": "1lLtox4-kAi1dg4kup59T2o9MZKJiuYKR",
+      "drive_url": "https://docs.google.com/document/d/1lLtox4-kAi1dg4kup59T2o9MZKJiuYKR/edit?usp=drivesdk&ouid=101076728917937249970&rtpof=true&sd=true"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_annual_coverage.csv",
+      "size": 197,
+      "sha256": "3605cca17bb9f6156d03a0a6166dc96aec535c6f4d6fe2bbb891b2ac01a77691",
+      "drive_id": "1f9d3EARkUJEk_f4qBWQTa_JDzxwG3jK9",
+      "drive_url": "https://drive.google.com/file/d/1f9d3EARkUJEk_f4qBWQTa_JDzxwG3jK9/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_cleaning_summary.json",
+      "size": 1790,
+      "sha256": "8b25a39d7e9480fe9432fe0137158ead5e21916ff02bde9ed8afd41f73b338f0",
+      "drive_id": "11lpZQ_xX0HBMoSECR_0qo-pgMkRva-xs",
+      "drive_url": "https://drive.google.com/file/d/11lpZQ_xX0HBMoSECR_0qo-pgMkRva-xs/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_cleaning_summary.md",
+      "size": 4985,
+      "sha256": "8bd545fc3c2423eff1e670ae9189a6208fe4840d2cf2a491d7faaaee5ab90783",
+      "drive_id": "1rgU0HeWDsBIC0Dss3G1RXvhStpLJ7v24",
+      "drive_url": "https://docs.google.com/document/d/1rgU0HeWDsBIC0Dss3G1RXvhStpLJ7v24/edit?usp=drivesdk&ouid=101076728917937249970&rtpof=true&sd=true"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_coverage_sensitivity.csv",
+      "size": 92,
+      "sha256": "e9119fd953c6a98db5a1f1c24834c2e20251b53036a70e413fc65dfcd8436eab",
+      "drive_id": "1ypSbSLFcfTEqDoZ9egf_Bai_fG-TcNN0",
+      "drive_url": "https://drive.google.com/file/d/1ypSbSLFcfTEqDoZ9egf_Bai_fG-TcNN0/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_deepening_report.md",
+      "size": 4426,
+      "sha256": "cfd006d882eea04ef5792fc81970e79fb6797a6984776e53255b7818e8c09cab",
+      "drive_id": "1EWD-XdMMr2EVYzOUX3st_Ds-6B9vDRde",
+      "drive_url": "https://docs.google.com/document/d/1EWD-XdMMr2EVYzOUX3st_Ds-6B9vDRde/edit?usp=drivesdk&ouid=101076728917937249970&rtpof=true&sd=true"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_deepening_summary.json",
+      "size": 524,
+      "sha256": "a7e88551b0898dd4a8fe714012e9c0796ee4ae64ea21d440d63d15cfc1040951",
+      "drive_id": "1bO2Z1ZVnZ4nJgisBF7rIh8GxJpi6dCBQ",
+      "drive_url": "https://drive.google.com/file/d/1bO2Z1ZVnZ4nJgisBF7rIh8GxJpi6dCBQ/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_extension_validation.json",
+      "size": 270,
+      "sha256": "67881f71cb00e8f6d1c93e7bb9ec393fe948f0ba0589c4c0539e681e730640de",
+      "drive_id": "1_p-hOgg7W8ekamJwFoI9bJFqrOCnlA00",
+      "drive_url": "https://drive.google.com/file/d/1_p-hOgg7W8ekamJwFoI9bJFqrOCnlA00/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_metadata_conflicts.csv",
+      "size": 127,
+      "sha256": "efca416dc4bac69cddd74171da6d89a727aa97b5bf6f71a11e372926ac562791",
+      "drive_id": "1QpQ6b9ZOYADtGiDHqmOSpqNDZOUDi2xP",
+      "drive_url": "https://drive.google.com/file/d/1QpQ6b9ZOYADtGiDHqmOSpqNDZOUDi2xP/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_missing_months_2019_2024.csv",
+      "size": 1094535,
+      "sha256": "51918959d76e5eb4b30ee7bf3813a8e76e36bcb4dff8d0a58cc91886f0726be2",
+      "drive_id": "1we7s1Roh-2YH1STjr3DRfDTMEZSgmijc",
+      "drive_url": "https://drive.google.com/file/d/1we7s1Roh-2YH1STjr3DRfDTMEZSgmijc/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_monthly_change_review.csv",
+      "size": 7947,
+      "sha256": "0983b5979bad6cff85f34356717d6a7b2b2f4055f53bbb1f442da7d97e1ee6ad",
+      "drive_id": "1RvJ_4TkWw8I2y_uAlQ93aFz7k1JGxD0-",
+      "drive_url": "https://drive.google.com/file/d/1RvJ_4TkWw8I2y_uAlQ93aFz7k1JGxD0-/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_rent_missing_pattern_summary.csv",
+      "size": 228,
+      "sha256": "fcf4fdb600f4d80d76efcdf3c389694910b9f20ac0764ccfced062018302b700",
+      "drive_id": "1_rzWSMw0m0B8oDLoB2MVOy0jx5vjww87",
+      "drive_url": "https://drive.google.com/file/d/1_rzWSMw0m0B8oDLoB2MVOy0jx5vjww87/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_rent_missing_patterns.csv",
+      "size": 51627,
+      "sha256": "16b11f99307ad16b5b1e6a05448c5976d525556d9c4457c4fa3dd7dd3d0954c9",
+      "drive_id": "1r4e78V8PTT7b92GIsoHTM50eYqz0_hnr",
+      "drive_url": "https://drive.google.com/file/d/1r4e78V8PTT7b92GIsoHTM50eYqz0_hnr/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_sample_composition_comparison.csv",
+      "size": 917,
+      "sha256": "05919096efc0e2953d31f2db6a2f08f7e42c657c7a5ffaad5aada78803626bd5",
+      "drive_id": "1JWfEtd9n3IBjFKJBPrfQE_RlAPFD-I-A",
+      "drive_url": "https://drive.google.com/file/d/1JWfEtd9n3IBjFKJBPrfQE_RlAPFD-I-A/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_san_jose_2022_monthly.csv",
+      "size": 840,
+      "sha256": "8c4d76ac4acb038154c850604528bdc10b41c14c0fdd2e75f56d461748bd1413",
+      "drive_id": "1CMDrrA3wCnPZA88675m5ZnFJxlGQJijf",
+      "drive_url": "https://drive.google.com/file/d/1CMDrrA3wCnPZA88675m5ZnFJxlGQJijf/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_st_louis_verification.csv",
+      "size": 242,
+      "sha256": "cb647dee9cd7d55bfacbede2d947c5c120ae73026e7e5e7da22290a3cda5aa35",
+      "drive_id": "1jBSQv0jwsuaOl8rd-mYYhPXDHsCFJFA2",
+      "drive_url": "https://drive.google.com/file/d/1jBSQv0jwsuaOl8rd-mYYhPXDHsCFJFA2/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_test_results.txt",
+      "size": 1034,
+      "sha256": "84bf2361dc2078a73d4c671a6be2aa517b2c2d1ad8084fa9687b3e0074cfea4c",
+      "drive_id": "1FJkJUWB_6lFWuz2FhgAHiVEzE7lcnhUz",
+      "drive_url": "https://drive.google.com/file/d/1FJkJUWB_6lFWuz2FhgAHiVEzE7lcnhUz/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_threshold_affected_regions.csv",
+      "size": 10989,
+      "sha256": "e85171b973da2ae79a22eaed3400f4c98dcc950f18e5059ff703d4d7ff413a6f",
+      "drive_id": "12SO-ryWDQcchOC1GRuJ2QshGFdQ5Wmfr",
+      "drive_url": "https://drive.google.com/file/d/12SO-ryWDQcchOC1GRuJ2QshGFdQ5Wmfr/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_threshold_comparison.csv",
+      "size": 423,
+      "sha256": "a66318de345e410fbf2480b7842bd633f06be9f9abca9c05df42169701b3f3bd",
+      "drive_id": "1yjx0DRDaE35gZ3_shSfCSiUTirxbcGnA",
+      "drive_url": "https://drive.google.com/file/d/1yjx0DRDaE35gZ3_shSfCSiUTirxbcGnA/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_validation.json",
+      "size": 229,
+      "sha256": "53d0a630abe03c08a790be6a73c2dff90987be109afb26e35ad1f21f6fc87dbb",
+      "drive_id": "1NhCMT02Zh-gfNVr-e5yVINrN1ElGU9QN",
+      "drive_url": "https://drive.google.com/file/d/1NhCMT02Zh-gfNVr-e5yVINrN1ElGU9QN/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/requirements-cindy.txt",
+      "size": 14,
+      "sha256": "c087bb35b1686831d32296b4c880c2f00062bbb52d688756f8e867bfa6867269",
+      "drive_id": "1zwcdjTcBst6yeBPbz5dqSgZPnXGZW3C6",
+      "drive_url": "https://drive.google.com/file/d/1zwcdjTcBst6yeBPbz5dqSgZPnXGZW3C6/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/src/clean_zillow.py",
+      "size": 13600,
+      "sha256": "b92f6c54ac9e8acddd36f5a0257119bc2d201c418c171f3139dc0ad5b0173dd2",
+      "drive_id": "1KbVxFFqnlrMn3HTe56wOQQB2v5cjVVow",
+      "drive_url": "https://drive.google.com/file/d/1KbVxFFqnlrMn3HTe56wOQQB2v5cjVVow/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/src/deepen_zillow.py",
+      "size": 13471,
+      "sha256": "87eebf19fd4d7341805e18fa65f382d9d12851ce4d0ec7d1aa4a506d72dd77b7",
+      "drive_id": "1YwRJXbN6VgbDsvMuKCykdgfCj4fLsREF",
+      "drive_url": "https://drive.google.com/file/d/1YwRJXbN6VgbDsvMuKCykdgfCj4fLsREF/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/src/run_cindy_pipeline.py",
+      "size": 618,
+      "sha256": "258f9e63f3b71fa4dd70fac2a416706a4a098ca550133a50bd0b2a70794ceb9e",
+      "drive_id": "1e_CdIYA5B7GxBp26p3AJAjLdkFnmY4tt",
+      "drive_url": "https://drive.google.com/file/d/1e_CdIYA5B7GxBp26p3AJAjLdkFnmY4tt/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/src/verify_extensions.py",
+      "size": 2628,
+      "sha256": "046fd7cb8a197a6e3747738aeaa4ddd15741d0b85f73be12cb2642628dea213a",
+      "drive_id": "1yoYhWWrL35kxI09gJz7wbSVJppGiWl3v",
+      "drive_url": "https://drive.google.com/file/d/1yoYhWWrL35kxI09gJz7wbSVJppGiWl3v/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/src/verify_zillow.py",
+      "size": 2421,
+      "sha256": "f1051e641839728789fb562205f71c64060a7b4318ffe8f3dba3025480507336",
+      "drive_id": "1wlEQx3xWaKvdI4AT858ORK0EOqKbjvmt",
+      "drive_url": "https://drive.google.com/file/d/1wlEQx3xWaKvdI4AT858ORK0EOqKbjvmt/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/cindy_zillow/tests/test_zillow.py",
+      "size": 4707,
+      "sha256": "94929008361521a8145af80e798cf2f7ae97e141c9ef42cb4e19724731b11d7f",
+      "drive_id": "1yHPYcKI7dDFZzFkCBGvw9vz0G3IL1e5M",
+      "drive_url": "https://drive.google.com/file/d/1yHPYcKI7dDFZzFkCBGvw9vz0G3IL1e5M/view?usp=drivesdk"
+    },
+    {
+      "path": "modules/nick_acs/README.md",
+      "size": 5739,
+      "sha256": "8dfac4e7769ece4df1fba7efeaaab97277634bb6766d863d34526262cdaf6efd",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/README.md",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/TEAM_HANDOFF_CN.md",
+      "size": 2923,
+      "sha256": "b8f34cfb2f2104781a0c276a36d18e252c951b17f004a1c452a67c46968c5751",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/TEAM_HANDOFF_CN.md",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/geography_crosswalk.csv",
+      "size": 202167,
+      "sha256": "084ce500462f6b468fa82dfbd7336efd2733e199e3420569ccc4681763f3fb81",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/geography_crosswalk.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/geography_crosswalk_top100.csv",
+      "size": 51501,
+      "sha256": "3b2ca66f1fdfba943cb8377a3f3b0b9a67e5bcb7b0f34407fa38faf13403a7f6",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/geography_crosswalk_top100.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/provisional_fixed100_stable_candidates.csv",
+      "size": 8974,
+      "sha256": "0678f0439252fe436500dd208990dbf72b8faefe0d33e62190bc9abb3f9b2f0c",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/provisional_fixed100_stable_candidates.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_regions.csv",
+      "size": 76316,
+      "sha256": "77e21a015294b03ae687f16f4fc597f56dddec89a374b035cd2b911a07d8be6d",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/zillow_regions.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_sample_candidates.csv",
+      "size": 125239,
+      "sha256": "78427cb2180b8f34ae7deb066a4d565e033d5b90eae5f449eec94aad546b4b75",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/zillow_sample_candidates.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_top100_candidates_for_nick.csv",
+      "size": 11627,
+      "sha256": "1f3016b0ad3be3e9fe500ba041a328e88d23582c96f0e888c134038068da7ad4",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/interim/zillow_top100_candidates_for_nick.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/income_annual_2019_2024.csv",
+      "size": 150045,
+      "sha256": "1baa2f272b5fc5fbadcc19682aac719e372b69ed0f1a7a7e5ea0b80f7a8f0ad5",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/processed/income_annual_2019_2024.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/provisional_fixed100_income_5years.csv",
+      "size": 54458,
+      "sha256": "95603fa9ebcc5af54c9138cf0a53851ecbd732e8b8cfbb61d95916382353e730",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/processed/provisional_fixed100_income_5years.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/top100_income_coverage.csv",
+      "size": 60175,
+      "sha256": "e8f239a02d6c993484c3868174e762f83daa1c5fc1840b686a318dc6c5f3f4f2",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/processed/top100_income_coverage.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/CountyCrossWalk_Zillow.csv",
+      "size": 229072,
+      "sha256": "ebfdad22e93ea0f5a5fc9bce89043a3a29947b922831872c2f09c3374524a355",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/CountyCrossWalk_Zillow.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20191YR.csv",
+      "size": 1245779,
+      "sha256": "925ab62fa87c136815158a9cd4eea431fcd32da25765e6fbab9dd7e8ec2eac78",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/Geos20191YR.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20211YR.txt",
+      "size": 1044165,
+      "sha256": "f24e9ac0d255cf38d20c0c23ebed6b6874b181f462f417b522304047a03286ea",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/Geos20211YR.txt",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20221YR.txt",
+      "size": 1059747,
+      "sha256": "f29667153e72ac95a5a76b87725cf1e509b53bd5611802432a04f06806e8b63f",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/Geos20221YR.txt",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20231YR.txt",
+      "size": 1075332,
+      "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/Geos20231YR.txt",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20241YR.txt",
+      "size": 1065169,
+      "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/Geos20241YR.txt",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acs23_cbsa20_cbsa23_natl.txt",
+      "size": 206293,
+      "sha256": "f6006889938e38df09c764938b1e2b0448a9c4d5054a50748875398eca629573",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acs23_cbsa20_cbsa23_natl.txt",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2019-b19013.dat",
+      "size": 216722,
+      "sha256": "b80816f67e41358e8372eadbd789957a146dffdbc58d95ff73f287a2cc2c4860",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acsdt1y2019-b19013.dat",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2021-b19013.dat",
+      "size": 217231,
+      "sha256": "fe172b34d6fa8272013a8f597ebcdbaa7c3ff0773ac01c5d22024a718bc10cd7",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acsdt1y2021-b19013.dat",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2022-b19013.dat",
+      "size": 222034,
+      "sha256": "ff4318d2222fac54eddce6e7e0d8766335e292e08539c4bc3dbfaa453d5190c3",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acsdt1y2022-b19013.dat",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2023-b19013.dat",
+      "size": 222333,
+      "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acsdt1y2023-b19013.dat",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2024-b19013.dat",
+      "size": 224344,
+      "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/data/raw/acsdt1y2024-b19013.dat",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/reports/nick_handoff.md",
+      "size": 4860,
+      "sha256": "d2f0d851e2bab836b4e1309215202b0ea15f3a791c570a390fd0e53d8604f118",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/reports/nick_handoff.md",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/reports/nick_validation.json",
+      "size": 2460,
+      "sha256": "c9f164d5d35a71f053194099de0480d9ea4b67657deafa7ba5c2db561539407f",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/reports/nick_validation.json",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/reports/progress_report_draft.md",
+      "size": 3541,
+      "sha256": "2cb55262e6a38021450e18896524026c1627290db5590311595dd8fd953fb20c",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/reports/progress_report_draft.md",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/reports/unmatched_zillow_regions.csv",
+      "size": 24287,
+      "sha256": "a341759ae59a6e86259f7fee7531631eead95dbd7564a1937dd583331b3b5dcf",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/reports/unmatched_zillow_regions.csv",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    },
+    {
+      "path": "modules/nick_acs/src/clean_acs.py",
+      "size": 14987,
+      "sha256": "0f5b62990ebd10855005aa53ef1808c2c006c24d3777dcfd615eede91d603ea6",
+      "archive": "Nick_Wu_upload.zip",
+      "archive_member": "Nick_Wu_upload/Nick_ACS/src/clean_acs.py",
+      "drive_url": "https://drive.google.com/file/d/1bv6P4-mE8YDpcH7kyDeVGR_kf_-8zsVq/view"
+    }
+  ],
+  "nick_archive_sha256": "e139389e2bd5cded21d4e7188f45f480494b0b967aa57dacdc8b3515ae61539d",
+  "organization": "Original contributor files are unmodified. Root README, requirements, runner, and package validation report were added during assembly."
+}

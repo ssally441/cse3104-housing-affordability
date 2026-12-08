@@ -1,0 +1,70 @@
+{
+  "acs_by_year": {
+    "2019": {
+      "metro_rows": 392,
+      "micro_excluded": 126,
+      "valid_income": 392
+    },
+    "2021": {
+      "metro_rows": 392,
+      "micro_excluded": 121,
+      "valid_income": 392
+    },
+    "2022": {
+      "metro_rows": 392,
+      "micro_excluded": 124,
+      "valid_income": 392
+    },
+    "2023": {
+      "metro_rows": 393,
+      "micro_excluded": 137,
+      "valid_income": 393
+    },
+    "2024": {
+      "metro_rows": 393,
+      "micro_excluded": 142,
+      "valid_income": 393
+    }
+  },
+  "acs_income_rows": 1962,
+  "zillow_regions": 907,
+  "official_zillow_crosswalk_regions": 918,
+  "mapped_zillow_regions": 403,
+  "unmatched_zillow_regions": 504,
+  "top100_mapped_regions": 100,
+  "top100_unmatched_regions": 0,
+  "top100_complete_income_rows": 500,
+  "top100_2020_2023_stable_regions": 72,
+  "top100_cbsa_code_changes": [
+    "Cleveland, OH"
+  ],
+  "top100_zillow_crosswalk_label_differences": [
+    "Augusta, GA",
+    "Boise City, ID",
+    "Cape Coral, FL",
+    "Deltona, FL",
+    "Greensboro, NC",
+    "McAllen, TX",
+    "North Port, FL",
+    "St. Louis, MO",
+    "Urban Honolulu, HI",
+    "Winston, NC"
+  ],
+  "provisional_fixed100_regions": 100,
+  "provisional_fixed100_original_top100": 72,
+  "provisional_fixed100_income_rows": 500,
+  "raw_sha256": {
+    "acsdt1y2022-b19013.dat": "ff4318d2222fac54eddce6e7e0d8766335e292e08539c4bc3dbfaa453d5190c3",
+    "Geos20241YR.txt": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+    "Geos20191YR.csv": "925ab62fa87c136815158a9cd4eea431fcd32da25765e6fbab9dd7e8ec2eac78",
+    "Geos20221YR.txt": "f29667153e72ac95a5a76b87725cf1e509b53bd5611802432a04f06806e8b63f",
+    "CountyCrossWalk_Zillow.csv": "ebfdad22e93ea0f5a5fc9bce89043a3a29947b922831872c2f09c3374524a355",
+    "acsdt1y2019-b19013.dat": "b80816f67e41358e8372eadbd789957a146dffdbc58d95ff73f287a2cc2c4860",
+    "acsdt1y2023-b19013.dat": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d",
+    "acsdt1y2024-b19013.dat": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+    "Geos20231YR.txt": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62",
+    "Geos20211YR.txt": "f24e9ac0d255cf38d20c0c23ebed6b6874b181f462f417b522304047a03286ea",
+    "acs23_cbsa20_cbsa23_natl.txt": "f6006889938e38df09c764938b1e2b0448a9c4d5054a50748875398eca629573",
+    "acsdt1y2021-b19013.dat": "fe172b34d6fa8272013a8f597ebcdbaa7c3ff0773ac01c5d22024a718bc10cd7"
+  }
+}

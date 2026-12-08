@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "selected_regions": 100,
+  "six_year_rows": 600,
+  "complete_metric_rows": 500,
+  "null_2020_metric_rows": 100,
+  "down_payment_fraction": 0.2,
+  "loan_term_years": 30,
+  "formulas": {
+    "price_to_income_ratio": "home_value / annual household income",
+    "rent_to_income_ratio": "12 * monthly_rent / annual household income",
+    "mortgage_payment_burden": "12 * monthly principal-and-interest payment / annual household income"
+  },
+  "exclusions": "Mortgage estimate omits taxes, insurance, maintenance, HOA and transaction costs.",
+  "interpretation": "Ratios of typical costs to metro median income, not measured household-level burdens.",
+  "sample_status": "provisional geographic screen; not a national probability sample"
+}

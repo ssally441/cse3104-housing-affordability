@@ -1,0 +1,601 @@
+zillow_region_id,year,home_value,home_months_observed,monthly_rent,rent_months_observed,housing_source,region_name,state_name,metadata_source,metadata_review_required,complete_housing,sample_status
+394304,2019,149592.9879576167,12,819.856408245205,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394304,2020,159031.72794998376,12,860.0177124606304,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394304,2021,179821.9500000991,12,945.5859743734204,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394304,2022,196164.46061521376,12,1048.2464506244412,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394304,2023,205830.89469342693,12,1121.19078519349,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394304,2024,219243.37084160862,12,1185.1614746097,12,both,"Akron, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2019,236456.18519891848,12,1160.7941027672925,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2020,247763.69894100117,12,1204.189529438874,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2021,276094.33762337075,12,1289.8454800969723,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2022,302698.3137554704,12,1401.9469878899554,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2023,317797.5979072962,12,1464.6471628071158,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394308,2024,337659.5760524718,12,1535.8569076824488,12,both,"Albany, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2019,206549.7394175656,12,953.4125012173894,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2020,224704.37408167985,12,1005.154806702646,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2021,263014.1962774809,12,1144.1406900072054,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2022,304686.6357601462,12,1302.2423543383688,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2023,318995.72030724416,12,1377.4446831666728,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394312,2024,335986.006774301,12,1423.0256787479957,12,both,"Albuquerque, NM",NM,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2019,217312.08282874068,12,1194.0321636575516,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2020,231692.54477581035,12,1258.4716156781158,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2021,266824.09270403505,12,1417.3519580214831,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2022,300071.0754070533,12,1574.0414669856455,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2023,315790.0954237581,12,1641.7928458289907,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394318,2024,337262.6116307615,12,1700.884349071169,12,both,"Allentown, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2019,244611.0667215437,12,1289.5402924619882,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2020,260407.2882486561,12,1351.5918686456419,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2021,307257.6076448984,12,1546.5036054969912,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2022,372853.8241378751,12,1723.8499157800236,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2023,381278.3544020441,12,1755.364702545626,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394347,2024,392517.7445740581,12,1758.4267702134637,12,both,"Atlanta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2019,159316.95520319257,12,942.2234652022321,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2020,171256.19392866216,12,1008.3835906735981,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2021,196082.21180565938,12,1128.6206065444178,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2022,224533.6810108154,12,1238.6860907292248,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2023,234706.13882083618,12,1305.0417768755854,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394352,2024,241556.60189671346,12,1346.1357187888482,12,both,"Augusta, GA",GA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2019,317254.05232973205,12,1366.5651633823293,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2020,341789.0062307276,12,1385.5937640502655,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2021,445637.08680718945,12,1547.082028404204,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2022,537962.8049329341,12,1745.1959061230127,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2023,486921.6564478846,12,1726.4141744860488,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394355,2024,463924.82970627304,12,1659.22347618373,12,both,"Austin, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2019,228809.5259043474,12,1134.5726519509972,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2020,243806.6268473396,12,1205.9143861301045,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2021,283857.0420999623,12,1360.853878428846,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2022,329197.93665858876,12,1562.1292919169725,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2023,335237.1561278985,12,1630.957664793563,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394357,2024,354290.7183341415,12,1695.6448040014436,12,both,"Bakersfield, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2019,292704.31178205233,12,1426.8106538011036,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2020,304594.4577635562,12,1457.407593077685,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2021,337615.10681885097,12,1573.9390954455218,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2022,362520.02264842245,12,1703.8792664619696,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2023,373099.2224643044,12,1759.655109692833,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394358,2024,386004.09207925276,12,1814.7103911860922,12,both,"Baltimore, MD",MD,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2019,195109.76901064723,12,1078.9472044989773,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2020,201051.68743945422,12,1089.2594700941288,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2021,212791.93136383232,12,1158.0271102812942,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2022,229852.96070166142,12,1247.620181497586,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2023,236191.8301213839,12,1260.8534954239908,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394367,2024,240482.70129702662,12,1289.170075892616,12,both,"Baton Rouge, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2019,178016.25062718117,12,1003.394637924433,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2020,192356.37707112136,12,1043.18446773451,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2021,218817.92442763216,12,1125.2724004744819,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2022,248598.37694196738,12,1219.2848352754497,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2023,253640.7874966005,12,1277.6109824499251,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394388,2024,254286.5664174174,12,1323.020653803028,12,both,"Birmingham, AL",AL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2019,299444.30553959706,12,1211.8633217588083,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2020,340285.674914967,12,1294.608814398762,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2021,462523.21761654614,12,1551.423293864969,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2022,513493.5124012977,12,1690.14282583093,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2023,468846.74397655413,12,1695.273370474347,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394399,2024,480992.33406593517,12,1725.4904875902448,12,both,"Boise City, ID",ID,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2019,486433.676146644,12,2272.463391038692,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2020,510450.14453311847,12,2260.860624747004,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2021,574562.3921808574,12,2312.479804596161,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2022,628000.8153000949,12,2560.2207911080045,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2023,648312.1743268769,12,2729.32025263986,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394404,2024,694841.8708810447,12,2842.738591771294,12,both,"Boston, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2019,412707.9668394325,12,1923.3379039573365,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2020,423291.8375645259,12,2014.063504352329,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2021,487342.16539005516,12,2193.109855408867,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2022,540300.748387563,12,2406.8359286831387,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2023,572035.9745912272,12,2517.053601520613,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394415,2024,623220.2251438763,12,2650.7756498882172,12,both,"Bridgeport, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2019,171197.2824071214,12,960.5470904893494,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2020,182852.4263394204,12,1012.3082287374197,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2021,210880.40205708647,12,1098.3665816604164,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2022,235508.98141269278,12,1202.4875116857825,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2023,247115.18703993186,12,1277.8280568194514,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394425,2024,263599.68874974473,12,1339.720021298924,12,both,"Buffalo, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2019,238230.88741794263,12,1245.3801328896288,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2020,246651.6598096791,12,1303.6655484624227,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2021,296188.24256197823,12,1523.2566288800015,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2022,391093.093217168,12,1861.1485289440052,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2023,402876.4617070285,12,1975.375619247373,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394440,2024,392398.57832506206,12,1922.0939406470495,12,both,"Cape Coral, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2019,276210.63705623936,12,1305.6383513078456,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2020,288619.04577235866,12,1339.1247685678902,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2021,332680.13185302686,12,1487.8245234978192,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2022,397433.4280468687,12,1710.0617757742386,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2023,416738.308499916,12,1838.416360969689,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394457,2024,438688.2330020063,12,1906.2369910821888,12,both,"Charleston, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2019,235781.9950355317,12,1237.0798157486,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2020,253922.10449659065,12,1282.5758368572892,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2021,303232.068101714,12,1424.0377622192784,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2022,366507.8161072151,12,1603.8854332325384,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2023,372880.674871905,12,1666.317461377389,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394458,2024,386216.57297200215,12,1682.4010313444003,12,both,"Charlotte, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2019,198969.04755225868,12,1021.3131696979026,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2020,214753.25095213842,12,1078.6884971902784,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2021,249868.28616961304,12,1205.914510387526,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2022,289136.581894841,12,1361.8761797932657,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2023,302717.16813425557,12,1422.2449716824312,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394460,2024,318140.2947609489,12,1458.2293034499528,12,both,"Chattanooga, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2019,239592.64772973498,12,1514.8579804653866,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2020,246342.25947448614,12,1526.9778325314712,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2021,272262.34369025525,12,1576.0319253607313,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2022,296527.40754056507,12,1725.8114264066417,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2023,305091.69412545784,12,1834.1209666327004,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394463,2024,323756.0268773612,12,1927.8663580969962,12,both,"Chicago, IL",IL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2019,191532.37979650302,12,1017.9052316936246,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2020,206278.69012092066,12,1071.9996154833395,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2021,236879.36908057565,12,1152.8778439781474,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2022,262644.51788684557,12,1270.7747727462754,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2023,274582.8744978046,12,1352.7913875545094,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394466,2024,288400.42461427004,12,1417.2294047133373,12,both,"Cincinnati, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2019,153711.43970752828,12,930.1263483155831,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2020,162046.945079495,12,983.0657601305143,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2021,184504.6162329352,12,1060.8732465398646,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2022,202656.58661704152,12,1156.4427386095608,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2023,212258.32178510385,12,1219.3575009035328,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394475,2024,226885.84777598482,12,1300.0195461296878,12,both,"Cleveland, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2019,325318.5325577014,12,1279.9459927496946,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2020,352590.6079530152,12,1352.6486219466194,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2021,413971.1141448301,12,1506.0801062753817,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2022,471591.75768202095,12,1639.717872849131,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2023,458807.5471856553,12,1683.931980898609,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394484,2024,462786.5393764035,12,1713.4285555968781,12,both,"Colorado Springs, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2019,159164.5913504548,12,1017.2392650527378,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2020,169548.36919179864,12,1062.4031422071996,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2021,192628.316365103,12,1170.1113754900493,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2022,225037.0181918582,12,1299.855124431442,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2023,237050.47745910098,12,1383.0440759403446,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394486,2024,245770.39552201985,12,1443.5231368247132,12,both,"Columbia, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2019,205664.06226332064,12,1058.924708706025,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2020,222378.30065339917,12,1109.3758741054635,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2021,255339.82320527695,12,1194.75363213057,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2022,288004.7653572466,12,1301.9909567477716,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2023,301005.56586399436,12,1366.9278946494067,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394492,2024,316008.1547098055,12,1422.4151834789561,12,both,"Columbus, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2019,257120.50031879309,12,1286.5766430808162,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2020,268477.3270494296,12,1314.0856208701548,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2021,311044.22645137244,12,1444.3940434185718,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2022,377286.22847547964,12,1626.423012333032,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2023,379377.584261979,12,1654.4626404803287,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394514,2024,381185.5213323715,12,1646.3383025117826,12,both,"Dallas, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2019,221016.79851300316,12,1192.720703533318,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2020,235273.2629381628,12,1251.3166873231282,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2021,277326.4539504355,12,1412.7855135467041,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2022,343519.177803823,12,1636.6248359814238,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2023,351915.0690568546,12,1699.7681037497775,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394528,2024,352349.9653080764,12,1716.3508553294062,12,both,"Deltona, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2019,422326.4380626381,12,1543.7381941648312,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2020,445267.72422917705,12,1564.2282149365908,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2021,514618.80367175565,12,1676.1020742891471,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2022,589286.6246654937,12,1843.19329855835,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2023,575061.5363326956,12,1898.4319893426264,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394530,2024,582329.1820213544,12,1926.0005773213445,12,both,"Denver, CO",CO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2019,211006.3646049333,12,1013.5601170832991,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2020,219135.8869743758,12,1034.7403642076522,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2021,239840.13849092854,12,1075.3881510950375,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2022,264148.75221475196,12,1148.2007982669095,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2023,274045.5519537141,12,1193.3192865292303,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394531,2024,283829.5007675845,12,1227.7871673021,12,both,"Des Moines, IA",IA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2019,176105.44506887454,12,1022.6834318930238,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2020,185184.68038396063,12,1072.1910705073726,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2021,210976.05094306762,12,1190.4859743388834,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2022,230575.43346950845,12,1297.9069430589113,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2023,236048.92585645829,12,1338.9225265634802,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394532,2024,248731.44081223078,12,1396.311192379659,12,both,"Detroit, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2019,260442.0145403562,12,1198.2598113061429,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2020,277149.5494380165,11,1235.8492123499036,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2021,323679.32448357966,12,1349.4106535401518,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2022,392377.09639533935,12,1519.2918706737191,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2023,399990.6502611202,12,1568.6902783528024,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394549,2024,414347.2253336068,12,1584.3074346846906,12,both,"Durham, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2019,142061.1444239434,12,993.77890594857,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2020,150241.83590270532,12,1050.3555481445,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2021,170859.12047167806,12,1144.9867901769921,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2022,197714.7248375011,12,1296.488224056042,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2023,213869.94697181627,12,1382.8490062856683,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394561,2024,224308.90554860607,12,1425.9263231668967,12,both,"El Paso, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2019,270094.5417998839,12,1305.3000750599042,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2020,284258.11174494325,12,1386.2018435056896,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2021,331116.37094115606,12,1606.731157085221,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2022,381664.000945319,12,1767.2890350503046,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2023,380642.48387405905,12,1856.6283591278027,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394619,2024,397197.5107989406,12,1916.2564467863256,12,both,"Fresno, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2019,213967.78083782436,12,1070.1192452416788,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2020,229204.50990937903,12,1117.6658024182718,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2021,265427.5128153173,12,1217.4976219755954,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2022,299689.4796104695,12,1346.337515772985,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2023,309122.13748632494,12,1414.1686800410698,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394640,2024,324740.59030357056,12,1478.9172726034838,12,both,"Grand Rapids, MI",MI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2019,164314.87317728178,12,890.4612742386422,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2020,177906.74944615574,12,942.6621877143224,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2021,204917.26563255172,12,1047.1172306690012,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2022,233062.03325937307,12,1190.1481911654216,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2023,244917.5980317693,12,1263.1975641504348,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394648,2024,256098.12751452473,12,1318.8473822555952,12,both,"Greensboro, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2019,197162.2997900285,12,1093.3277976244578,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2020,210590.56762392816,12,1131.7679767679244,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2021,239474.1732741464,12,1245.0565609933965,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2022,280560.72176706884,12,1376.4810352100906,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2023,295517.3609371679,12,1435.8928160154037,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394653,2024,304620.7350471493,12,1478.5413174146277,12,both,"Greenville, SC",SC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2019,194554.8082092586,12,994.3023553832642,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2020,205966.57238617376,12,1046.5167415498458,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2021,229258.44202366922,12,1151.3212031586509,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2022,254842.98335391958,12,1265.6756426537188,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2023,271159.5411282477,12,1327.4091106323026,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394666,2024,284602.32604493754,12,1370.1395110946878,12,both,"Harrisburg, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2019,229109.91969749983,12,1279.0078803814756,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2020,239029.72000371735,12,1330.5220532240025,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2021,270047.21307002805,12,1454.2269393539557,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2022,299530.5051622604,12,1594.610605250914,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2023,324666.63717566343,12,1707.7502238724483,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394669,2024,357907.3334039405,12,1826.8362957837417,12,both,"Hartford, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2019,224370.4626293383,12,1322.8628645911988,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2020,233167.45756213475,12,1341.2151396336137,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2021,263289.5727782941,12,1429.225373721906,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2022,308521.5986154095,12,1551.0789447553586,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2023,312182.78483797895,12,1594.546344921628,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394692,2024,314604.7337827223,12,1619.9398426070686,12,both,"Houston, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2019,181606.3197268576,12,1001.4697203037481,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2020,196773.722051981,12,1061.2186920702122,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2021,230155.22177140345,12,1160.048634827702,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2022,266749.8498634609,12,1284.8720395442665,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2023,274192.0375245916,12,1352.4217729520294,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394705,2024,282199.92532474693,12,1412.3152857711045,12,both,"Indianapolis, IN",IN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2019,150396.519272589,12,1030.600032437838,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2020,156970.88428540053,12,1069.0256055017026,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2021,174615.27810353346,12,1136.9686570005867,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2022,193959.99143414176,12,1223.2993901924658,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2023,198302.9875969116,12,1277.0076651121344,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394711,2024,200107.1660385234,12,1337.7999419043758,12,both,"Jackson, MS",MS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2019,232634.944120168,12,1174.1321179127026,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2020,246167.40474398373,12,1222.8817682234987,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2021,287427.4067104207,12,1396.0938821759803,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2022,356579.98809625325,12,1580.7920845910796,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2023,362358.56905750796,12,1614.427933413241,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394714,2024,364065.84150975157,12,1623.5627354542487,12,both,"Jacksonville, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2019,204314.36908255063,12,1021.8283168788603,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2020,218539.62942381762,12,1070.7253638418474,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2021,250791.65009159656,12,1149.142626527539,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2022,279977.0759474965,12,1259.4898498531304,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2023,292341.4918631371,12,1333.005392501347,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394735,2024,304163.94577277655,12,1398.4681502396497,12,both,"Kansas City, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2019,192656.12104471005,12,1032.3723445389478,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2020,210447.50175479616,12,1092.2502188957103,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2021,249463.30502121532,12,1257.4716047215038,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2022,301290.6274560967,12,1475.6474307162855,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2023,326700.9254854532,12,1593.2703250797942,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394753,2024,350801.4313922306,12,1652.9018829240583,12,both,"Knoxville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2019,194293.7197502012,12,1239.7060424694098,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2020,208909.762169964,12,1310.2292756191257,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2021,244774.80374260992,12,1485.820537581226,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2022,308742.5411841222,12,1706.2515631348294,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2023,316490.4973746981,12,1758.3294725784872,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394766,2024,317997.1037536482,12,1778.6595258571388,12,both,"Lakeland, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2019,294156.10924960015,12,1245.79252500255,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2020,304012.6467780298,12,1298.32122284525,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2021,350615.1613911325,12,1517.8626916220262,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2022,427166.00065902947,12,1688.3165339483105,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2023,410253.74384858116,12,1677.494910869488,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394775,2024,431019.13305770705,12,1709.692722616607,12,both,"Las Vegas, NV",NV,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2019,160963.56871797427,12,879.0579943258799,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2020,168288.29153089522,12,917.8855637049077,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2021,185926.1083528589,12,1007.6844056331717,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2022,206584.72715542893,12,1085.4838232502127,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2023,211649.7039627093,12,1127.4678258806923,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394798,2024,217963.024385491,12,1176.6077129227958,12,both,"Little Rock, AR",AR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2019,187890.13241599084,12,938.6428927057905,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2020,199680.37225980932,12,976.5049749404228,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2021,223335.35763342117,12,1031.6441297683862,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2022,243828.52301957412,12,1137.7970047345145,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2023,252978.6377996742,12,1202.5156889202424,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394807,2024,262744.9093432925,12,1271.2248235734905,12,both,"Louisville, KY",KY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2019,286624.82884312776,12,1250.447926401168,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2020,303522.3172644112,12,1289.9653838963138,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2021,337839.8540656534,12,1346.681934856714,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2022,370037.4538757905,12,1448.933867963464,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2023,393011.57328317995,12,1591.0017487917376,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394816,2024,416298.68084788724,12,1672.3696068073632,12,both,"Madison, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2019,114800.48333987774,12,864.2519273327847,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2020,125297.37094267814,12,888.9572404840909,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2021,144216.41513939528,12,957.7264861248997,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2022,167937.25974448133,12,1041.4707728673422,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2023,181117.22114608367,12,1085.1513955539046,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394843,2024,190607.60671875637,12,1101.6583293545336,12,both,"McAllen, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2019,159988.72114280358,12,953.742088029532,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2020,174700.2534342024,12,1027.0259662930814,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2021,203106.57832203258,12,1156.045136954588,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2022,236885.22497713042,12,1261.9374707084517,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2023,241086.41875202514,12,1301.7315444928352,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394849,2024,243316.9766539849,12,1344.3302484483286,12,both,"Memphis, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2019,298072.6240675457,12,1677.667752956129,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2020,313041.1772821201,12,1719.8482180615622,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2021,356293.9848217748,12,1997.9671113142042,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2022,436937.02246219973,12,2447.1139337866657,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2023,471608.8761636147,12,2540.569242550089,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394856,2024,496608.29854152206,12,2580.9847297978486,12,both,"Miami, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2019,242374.97538571034,12,1080.3998071342808,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2020,257564.78592085125,12,1118.131150544996,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2021,286125.63899267255,12,1179.0461269655523,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2022,306756.4494003646,12,1270.1224873900237,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2023,328248.7672525475,12,1346.8908847160712,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394862,2024,349186.9970526087,12,1408.9223134264942,12,both,"Milwaukee, WI",WI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2019,289561.6119599137,12,1376.1264312580595,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2020,304937.88865622383,12,1412.6603248899385,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2021,341145.8804136113,12,1452.42427200289,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2022,368811.56701971457,12,1526.5869234449399,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2023,368953.286048983,12,1565.690358879041,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394865,2024,373671.9189466052,12,1607.3142212135924,12,both,"Minneapolis, MN",MN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2019,320683.67582820304,12,1393.2995431440504,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2020,340794.7911820581,12,1494.667691779275,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2021,402726.5025607673,12,1674.4741746840837,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2022,454260.1283628291,12,1843.7995620656109,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2023,441351.29585620697,12,1902.3182935378982,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394871,2024,460893.16441575816,12,1974.1375855545891,12,both,"Modesto, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2019,295248.3004610702,12,1349.0835714454665,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2020,313120.45426510455,12,1390.5597840972048,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2021,361884.02451865753,12,1518.997423873462,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2022,442625.93922247685,12,1716.6808245464392,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2023,444174.50431218254,12,1752.0345498405852,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394902,2024,451027.08167214645,12,1760.5131747932446,12,both,"Nashville, TN",TN,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2019,227995.8222045924,12,1288.1028259811005,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2020,240990.8920789672,12,1346.7010641004779,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2021,279315.2397638836,12,1475.1758412747606,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2022,313389.9109852097,12,1643.115660972825,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2023,336999.964738356,12,1766.6758815374942,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394908,2024,368691.9529220756,12,1895.7294376404598,12,both,"New Haven, CT",CT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2019,236254.9224338635,12,1204.4968143829408,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2020,250292.164081383,12,1240.6254700926886,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2021,270902.56524107786,12,1327.7550959670793,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2022,287704.75173155684,12,1459.1428127272513,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2023,271218.6049896964,12,1488.916726478173,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394910,2024,255334.00970718995,12,1526.5337400033413,12,both,"New Orleans, LA",LA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2019,497080.46373575827,12,2520.7228340025927,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2020,513995.3298404308,12,2462.817061925405,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2021,562314.2132124363,12,2504.7908053162096,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2022,609246.465527895,12,2918.684746952702,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2023,623091.0319013776,12,3073.8954639019084,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394913,2024,665043.9515760534,12,3196.009926308199,12,both,"New York, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2019,310297.952314494,12,1116.0582838834348,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2020,340824.9595852034,12,1180.5684583232664,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2021,420444.959004716,12,1338.9874706640214,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2022,492318.5348471829,12,1509.3914038463208,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2023,478251.92713083274,12,1554.3008000325392,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394931,2024,488590.63905939116,12,1572.7118818464808,12,both,"Ogden, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2019,161789.1229798893,12,990.1041967877736,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2020,171554.46826974102,12,1022.8100077172118,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2021,192021.2231322816,12,1114.0662607832817,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2022,219344.3009568553,12,1216.33279257243,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2023,231427.15713565043,12,1258.2466573231213,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394935,2024,237465.47020595998,12,1297.2333511778957,12,both,"Oklahoma City, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2019,196713.93287254823,12,973.4103785685132,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2020,212125.3508629365,12,1016.0877627089217,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2021,240555.30769056393,12,1079.3323554661704,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2022,266921.1161095518,12,1175.9644263467994,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2023,282070.9952291683,12,1260.7592520411831,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394938,2024,292804.147799471,12,1311.4472609661673,12,both,"Omaha, NE",NE,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2019,255021.62477952123,12,1373.7426737405797,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2020,270191.9029724226,12,1406.6927110158251,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2021,307964.5608418608,12,1572.8172606108844,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2022,380274.2702776003,12,1838.3295394575055,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2023,397032.4134808899,12,1889.0548628162317,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394943,2024,406622.8813896778,12,1899.1607317874186,12,both,"Orlando, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2019,613546.9757804455,12,2091.946031445755,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2020,637481.6024276691,12,2161.5265191635312,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2021,731262.1376393639,12,2392.308523285446,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2022,823900.7843747452,12,2627.1026937383795,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2023,819696.7240392393,12,2699.935883985288,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394952,2024,867253.9077956366,12,2803.340778047941,12,both,"Oxnard, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2019,225635.44007913073,12,1263.2471596800299,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2020,240208.93301291906,12,1321.310636237994,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2021,283408.5860922591,12,1512.4141026788454,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2022,349635.8420714683,12,1757.14813062357,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2023,360251.57523796294,12,1819.2245054775565,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394957,2024,362135.45311441395,12,1837.0498592775555,12,both,"Palm Bay, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2019,245810.47031672063,12,1373.8646814734939,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2020,261381.7098184143,12,1416.6353658676414,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2021,295293.32277072634,12,1508.6263801078337,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2022,324717.55343550496,12,1645.451526534449,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2023,340767.48224835325,12,1705.3527905282833,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394974,2024,361746.6301834435,12,1765.6956530862237,12,both,"Philadelphia, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2019,286765.08520233154,12,1212.5168129398387,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2020,315655.6469518316,12,1302.3351914192858,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2021,392062.78567664017,12,1533.7788599291587,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2022,476219.68848238303,12,1714.8325435703175,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2023,452439.4595883612,12,1717.8828033547309,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394976,2024,462939.8968969286,12,1718.7660507578876,12,both,"Phoenix, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2019,165183.58239981034,12,1062.332115672714,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2020,176246.00587516828,12,1100.717257017527,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2021,199090.81200276152,12,1159.5511552605453,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2022,210868.51301729857,12,1244.3739941033366,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2023,213087.31438243715,12,1295.7773406085214,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394982,2024,222518.0072078633,12,1349.27410639539,12,both,"Pittsburgh, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2019,405986.26018686435,12,1401.3233454246508,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2020,427851.75353316986,12,1433.4357143241907,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2021,494453.59053608874,12,1537.7953213256449,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2022,550882.5454056332,12,1683.2984148557432,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2023,537456.5572271725,12,1714.5441814816859,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+394998,2024,545210.6996383927,12,1739.5435703460498,12,both,"Portland, OR",OR,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2019,310723.22928980197,12,1319.545791300444,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2020,330894.6232825843,12,1394.146247837851,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2021,383396.080439945,12,1548.2141759399117,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2022,427306.5349710178,12,1729.7987500270326,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2023,447699.9450774414,12,1855.2084339542437,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395005,2024,482636.60468309483,12,1972.1783887306146,12,both,"Providence, RI",RI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2019,346953.4105591414,12,1262.138899414873,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2020,374558.9768296278,12,1305.5983224435388,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2021,460308.1460637343,12,1463.8312641672885,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2022,538441.8492550448,12,1640.559172068505,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2023,514486.5401395581,12,1677.9752894067324,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395006,2024,520387.9904873977,12,1707.3820287988785,12,both,"Provo, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2019,285476.60366659035,12,1237.3277259977829,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2020,300344.1886818921,12,1279.0267976681225,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2021,350885.43303191755,12,1413.3249651361336,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2022,434438.0897818827,12,1590.0648265719667,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2023,435849.1466958998,12,1633.567422541412,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395012,2024,445091.00056259613,12,1633.748153014516,12,both,"Raleigh, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2019,249960.6710795722,12,1149.6540979590068,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2020,265070.3228241641,12,1198.3058519837675,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2021,301053.20144254994,12,1311.8933323993786,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2022,337821.56799369276,12,1465.056109670143,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2023,356610.4406892264,12,1517.2839965144283,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395022,2024,373763.1810189074,12,1584.8580558687772,12,both,"Richmond, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2019,377172.70050993655,12,1648.8454525791583,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2020,398035.03900051425,12,1744.9259923869201,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2021,475668.7005539517,12,2027.9379635742134,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2022,560092.3820870827,12,2270.0668051284133,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2023,558322.8309816498,12,2332.3616092506486,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395025,2024,585914.6561866305,12,2393.1541948640624,12,both,"Riverside, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2019,158210.35603579163,12,1010.5892860022433,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2020,169638.64168705916,12,1056.552643483872,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2021,194066.21297766207,12,1149.9973112438715,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2022,216071.45125737073,12,1263.4694954616064,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2023,233418.5159662486,12,1337.9116516990834,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395031,2024,253563.16121935225,12,1406.0216213666397,12,both,"Rochester, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2019,427835.58995003725,12,1644.1836913352229,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2020,449974.6235705214,12,1721.3721353929095,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2021,530281.0402247997,12,1919.4886683089417,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2022,597907.6885904387,12,2073.5715623863507,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2023,568210.5202244519,12,2105.8085424900296,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395045,2024,583491.4607756351,12,2165.4319616956977,12,both,"Sacramento, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2019,355910.8084269485,12,1211.1321849021333,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2020,388119.8326776436,12,1248.830056066009,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2021,473399.5604831336,12,1395.122609488689,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2022,549785.9391952456,12,1577.9735146684864,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2023,532679.7405367235,12,1600.253507066355,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395053,2024,542201.4253743904,12,1614.1255906292272,12,both,"Salt Lake City, UT",UT,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2019,210107.7396431729,12,1187.2142142813318,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2020,221751.8733084364,12,1213.5233065518735,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2021,253579.43615018856,12,1312.759389746254,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2022,296486.6372260641,12,1441.9064815092017,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2023,296681.0712145249,12,1455.0919324537083,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395055,2024,289225.98204254644,12,1440.5173460822027,12,both,"San Antonio, TX",TX,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2019,592378.4376694039,12,2031.6885005595047,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2020,624496.3928135204,12,2082.288506300039,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2021,733817.196365408,12,2301.8299033533817,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2022,859855.1707546944,12,2655.201925877109,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2023,863964.0497330365,12,2788.578161752453,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395056,2024,935618.6243695308,12,2834.4957522315326,12,both,"San Diego, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2019,906033.4905879825,12,2731.6772044696004,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2020,933662.5832565912,12,2679.4447930167603,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2021,1057331.588385798,12,2647.6734374554803,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2022,1167087.5337536335,12,2837.150366400771,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2023,1087780.4984193363,12,2860.185277012934,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395057,2024,1120752.7216373158,12,2898.5011667427298,12,both,"San Francisco, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2019,1102395.192555672,12,3020.947586089557,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2020,1118333.0204984602,12,2966.18063657279,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2021,1272379.8512460885,12,2921.580010351216,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2022,1455840.5157786107,11,3186.5011335045365,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2023,1390644.7132223914,12,3245.0768581180055,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395059,2024,1521055.6323475495,12,3340.53693550066,12,both,"San Jose, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2019,142852.71794043292,12,864.9645118839813,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2020,153087.2601431426,12,915.5300014535247,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2021,176425.6214878081,12,1040.2607271348772,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2022,193110.6140315575,12,1151.4173206239227,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2023,200779.78458632794,12,1202.6037153839595,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395075,2024,214569.21249403016,12,1256.221391201598,12,both,"Scranton, PA",PA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2019,500844.083040409,12,1726.546104914017,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2020,535962.1477232301,12,1757.650357344968,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2021,632926.7245602394,12,1833.4504367175116,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2022,727111.3555296803,12,2031.648105423916,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2023,698829.6293812599,12,2067.989145061389,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395078,2024,732024.8230775463,12,2129.972251473386,12,both,"Seattle, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2019,261774.58823323637,12,991.324519039163,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2020,295842.5033207599,12,1059.003514927387,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2021,362283.64316578774,12,1256.7794632673147,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2022,417583.5241794753,12,1380.3538475481134,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2023,409160.4039071893,12,1397.5123913718865,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395113,2024,413442.4138765932,12,1421.8318078570544,12,both,"Spokane, WA",WA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2019,233907.6701205553,12,1234.9137962327854,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2020,247998.62588632616,12,1299.8399727839992,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2021,282085.4357716928,12,1401.1318410834374,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2022,310842.8853942707,12,1550.3029369465996,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2023,327263.020331794,12,1677.8269108838037,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395115,2024,348723.4852319805,12,1784.8858429602512,12,both,"Springfield, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2019,180438.80432647432,12,958.6561450846671,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2020,191052.19383022553,12,1000.6801974168035,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2021,214406.13509928298,12,1074.6156873200716,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2022,235310.72854853745,12,1178.33102123397,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2023,245560.4217676739,12,1244.4198272922547,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395121,2024,256720.7710466493,12,1305.808199078276,12,both,"St. Louis, MO",MO,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2019,390314.9737610344,12,1714.5760401297841,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2020,410330.5710035134,12,1833.1337837521316,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2021,489169.317460187,12,2084.549596000879,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2022,553993.2659547528,12,2229.400854467322,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2023,531293.7181227467,12,2264.0226466558383,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395134,2024,546340.0545702889,12,2326.95955949848,12,both,"Stockton, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2019,145668.80405293155,12,1027.8407530955435,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2020,155411.05520913764,12,1082.0493893466635,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2021,176534.9753571195,12,1182.0345980534455,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2022,194894.50215686645,12,1310.3358947772113,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2023,210969.22045912998,12,1382.4936051006835,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395143,2024,234026.41478723136,12,1480.793251861546,12,both,"Syracuse, NY",NY,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2019,229109.6332676329,12,1295.7880712258034,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2020,245931.35584051997,12,1357.8486692991225,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2021,293154.9006105427,12,1591.0744099099866,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2022,369983.1955399495,12,1865.6780223496,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2023,379632.4182004432,12,1928.526294243277,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395148,2024,385523.642066563,12,1950.9553732012544,12,both,"Tampa, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2019,129435.66861948917,12,822.2538270776063,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2020,138204.49783741363,12,858.7710199405178,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2021,155770.9010435692,12,943.0919581838176,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2022,167486.09990262293,12,1044.5762462704902,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2023,174994.39313672556,12,1090.5563593030831,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395160,2024,187131.73606227015,12,1147.8328565154566,12,both,"Toledo, OH",OH,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2019,223978.20680047316,12,1009.0618725141695,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2020,242508.37936526284,12,1074.5415685610935,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2021,291530.35754653806,12,1233.7043104976347,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2022,342300.3855527249,12,1383.6564256708182,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2023,342759.08816744044,12,1430.7178761807043,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395167,2024,351955.5217990516,12,1459.8386460659885,12,both,"Tucson, AZ",AZ,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2019,155816.42422477246,12,917.4198067766723,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2020,168893.97611393125,12,960.25211148136,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2021,193134.08500539733,12,1066.8478352282525,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2022,219663.246776195,12,1184.6175487062976,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2023,228756.70233664688,12,1230.6909684546415,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395169,2024,238034.76143658443,12,1285.8298724219328,12,both,"Tulsa, OK",OK,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2019,244290.12040246488,12,1181.6432642630004,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2020,257847.98712021133,12,1232.6522750655226,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2021,289100.7560195919,12,1388.7968513843018,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2022,317647.6949110207,12,1524.4341947548303,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2023,333581.4193787849,12,1597.247884016666,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395194,2024,351111.16818796843,12,1668.6726283732976,12,both,"Virginia Beach, VA",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2019,423369.8062997915,12,1883.7740167361587,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2020,445182.9892534477,12,1897.3951483574263,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2021,495108.80218140053,12,1957.524547713391,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2022,531800.2601855646,12,2128.780777449691,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2023,537893.9727721539,12,2211.1428691309247,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395209,2024,559733.2907979558,12,2306.5320936738995,12,both,"Washington, DC",VA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2019,138081.991351974,12,821.8091411713585,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2020,150517.17997505114,12,855.7063390965759,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2021,166393.0728879115,12,916.9041874358464,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2022,187255.67358535485,12,994.1435622194005,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2023,200061.77613101597,12,1058.1701446484306,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395224,2024,211528.8029240443,12,1103.063070861115,12,both,"Wichita, KS",KS,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2019,169123.87124276275,12,949.0092395780648,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2020,182750.65525389512,12,1003.5595536992538,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2021,212120.56091487128,12,1127.880126420235,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2022,242620.013551612,12,1264.8223209125968,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2023,254997.25970108,12,1335.4952811320338,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395235,2024,268333.34991363686,12,1392.2800487433858,12,both,"Winston, NC",NC,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2019,288821.9814448003,12,1321.5925892963303,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2020,308409.3138529725,12,1398.4125756348496,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2021,357189.6602914747,12,1523.3739474104104,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2022,395238.11317434517,12,1698.065791736766,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2023,418215.6971960719,12,1830.0405707885336,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+395238,2024,452035.47138185473,12,1948.6708724855107,12,both,"Worcester, MA",MA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2019,646194.3743140283,12,2217.8563807821715,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2020,679563.4325531999,12,2243.4053655055664,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2021,774110.6193657386,12,2376.1610761982333,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2022,878182.7347331262,12,2651.086389372361,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2023,876984.5712832562,12,2730.5787014749567,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753899,2024,935839.9552754922,12,2791.1339898446586,12,both,"Los Angeles, CA",CA,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2019,278101.3969894678,12,1440.7614216177865,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2020,290601.3160831838,12,1494.290484594081,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2021,347747.2200314119,12,1766.5954547674926,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2022,457833.6493251825,12,2101.6186486232195,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2023,470822.2062587382,12,2167.7221758341725,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753906,2024,459681.5094912695,12,2151.814392348053,12,both,"North Port, FL",FL,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2019,660365.0597074063,12,2200.7887983515593,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2020,669972.7722315395,12,2216.0437447268014,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2021,743323.4529833646,12,2372.106777030881,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2022,857706.2287943232,12,2538.183559058921,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2023,844807.5186212701,12,2630.7179683792933,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately
+753924,2024,848954.52447062,12,2736.2740647905825,12,both,"Urban Honolulu, HI",HI,ZHVI,False,True,same housing candidate regions; 2020 retained separately

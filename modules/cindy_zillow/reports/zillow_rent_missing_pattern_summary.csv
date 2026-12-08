@@ -1,0 +1,8 @@
+pattern,regions,missing_months
+complete,285,0
+internal_gaps,14,17
+late_start,206,9695
+late_start+early_end,4,243
+late_start+internal_gaps,53,2301
+late_start+internal_gaps+early_end,1,68
+no_observations_in_study_period,177,12744

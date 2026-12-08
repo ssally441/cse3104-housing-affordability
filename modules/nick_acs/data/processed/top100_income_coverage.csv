@@ -1,0 +1,501 @@
+zillow_region_id,zillow_name,size_rank_zhvi,year,cbsa_code,acs_name,median_household_income,income_moe,review_status,cross_year_comparable_2020_2023
+394913,"New York, NY",1.0,2019,35620,"New York-Newark-Jersey City, NY-NJ-PA Metro Area",83160,791,mapped_boundary_change_review,False
+394913,"New York, NY",1.0,2021,35620,"New York-Newark-Jersey City, NY-NJ-PA Metro Area",84409,717,mapped_boundary_change_review,False
+394913,"New York, NY",1.0,2022,35620,"New York-Newark-Jersey City, NY-NJ-PA Metro Area",91562,610,mapped_boundary_change_review,False
+394913,"New York, NY",1.0,2023,35620,"New York-Newark-Jersey City, NY-NJ Metro Area",95220,777,mapped_boundary_change_review,False
+394913,"New York, NY",1.0,2024,35620,"New York-Newark-Jersey City, NY-NJ Metro Area",99852,781,mapped_boundary_change_review,False
+753899,"Los Angeles, CA",2.0,2019,31080,"Los Angeles-Long Beach-Anaheim, CA Metro Area",77774,850,mapped_stable_2020_2023,True
+753899,"Los Angeles, CA",2.0,2021,31080,"Los Angeles-Long Beach-Anaheim, CA Metro Area",82503,785,mapped_stable_2020_2023,True
+753899,"Los Angeles, CA",2.0,2022,31080,"Los Angeles-Long Beach-Anaheim, CA Metro Area",87743,878,mapped_stable_2020_2023,True
+753899,"Los Angeles, CA",2.0,2023,31080,"Los Angeles-Long Beach-Anaheim, CA Metro Area",91960,779,mapped_stable_2020_2023,True
+753899,"Los Angeles, CA",2.0,2024,31080,"Los Angeles-Long Beach-Anaheim, CA Metro Area",96405,980,mapped_stable_2020_2023,True
+394463,"Chicago, IL",3.0,2019,16980,"Chicago-Naperville-Elgin, IL-IN-WI Metro Area",75379,696,mapped_boundary_change_review,False
+394463,"Chicago, IL",3.0,2021,16980,"Chicago-Naperville-Elgin, IL-IN-WI Metro Area",78166,830,mapped_boundary_change_review,False
+394463,"Chicago, IL",3.0,2022,16980,"Chicago-Naperville-Elgin, IL-IN-WI Metro Area",82914,948,mapped_boundary_change_review,False
+394463,"Chicago, IL",3.0,2023,16980,"Chicago-Naperville-Elgin, IL-IN Metro Area",87071,941,mapped_boundary_change_review,False
+394463,"Chicago, IL",3.0,2024,16980,"Chicago-Naperville-Elgin, IL-IN Metro Area",90770,879,mapped_boundary_change_review,False
+394514,"Dallas, TX",4.0,2019,19100,"Dallas-Fort Worth-Arlington, TX Metro Area",72265,610,mapped_stable_2020_2023,True
+394514,"Dallas, TX",4.0,2021,19100,"Dallas-Fort Worth-Arlington, TX Metro Area",75975,920,mapped_stable_2020_2023,True
+394514,"Dallas, TX",4.0,2022,19100,"Dallas-Fort Worth-Arlington, TX Metro Area",82823,1022,mapped_stable_2020_2023,True
+394514,"Dallas, TX",4.0,2023,19100,"Dallas-Fort Worth-Arlington, TX Metro Area",86860,1138,mapped_stable_2020_2023,True
+394514,"Dallas, TX",4.0,2024,19100,"Dallas-Fort Worth-Arlington, TX Metro Area",92733,1281,mapped_stable_2020_2023,True
+394692,"Houston, TX",5.0,2019,26420,"Houston-The Woodlands-Sugar Land, TX Metro Area",69193,1380,mapped_boundary_change_review,False
+394692,"Houston, TX",5.0,2021,26420,"Houston-The Woodlands-Sugar Land, TX Metro Area",70893,1037,mapped_boundary_change_review,False
+394692,"Houston, TX",5.0,2022,26420,"Houston-The Woodlands-Sugar Land, TX Metro Area",74863,959,mapped_boundary_change_review,False
+394692,"Houston, TX",5.0,2023,26420,"Houston-Pasadena-The Woodlands, TX Metro Area",79463,1117,mapped_boundary_change_review,False
+394692,"Houston, TX",5.0,2024,26420,"Houston-Pasadena-The Woodlands, TX Metro Area",81417,936,mapped_boundary_change_review,False
+395209,"Washington, DC",6.0,2019,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",105659,1128,mapped_boundary_change_review,False
+395209,"Washington, DC",6.0,2021,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",110355,1335,mapped_boundary_change_review,False
+395209,"Washington, DC",6.0,2022,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",117432,1324,mapped_boundary_change_review,False
+395209,"Washington, DC",6.0,2023,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",121469,1331,mapped_boundary_change_review,False
+395209,"Washington, DC",6.0,2024,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",126244,1374,mapped_boundary_change_review,False
+394974,"Philadelphia, PA",7.0,2019,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",74533,889,mapped_stable_2020_2023,True
+394974,"Philadelphia, PA",7.0,2021,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",80007,1028,mapped_stable_2020_2023,True
+394974,"Philadelphia, PA",7.0,2022,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",84123,976,mapped_stable_2020_2023,True
+394974,"Philadelphia, PA",7.0,2023,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",86867,1004,mapped_stable_2020_2023,True
+394974,"Philadelphia, PA",7.0,2024,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",90850,1092,mapped_stable_2020_2023,True
+394856,"Miami, FL",8.0,2019,33100,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",60141,680,mapped_stable_2020_2023,True
+394856,"Miami, FL",8.0,2021,33100,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",63814,803,mapped_stable_2020_2023,True
+394856,"Miami, FL",8.0,2022,33100,"Miami-Fort Lauderdale-Pompano Beach, FL Metro Area",70769,1077,mapped_stable_2020_2023,True
+394856,"Miami, FL",8.0,2023,33100,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",76271,970,mapped_stable_2020_2023,True
+394856,"Miami, FL",8.0,2024,33100,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",80625,777,mapped_stable_2020_2023,True
+394347,"Atlanta, GA",9.0,2019,12060,"Atlanta-Sandy Springs-Alpharetta, GA Metro Area",71742,702,mapped_boundary_change_review,False
+394347,"Atlanta, GA",9.0,2021,12060,"Atlanta-Sandy Springs-Alpharetta, GA Metro Area",77589,1068,mapped_boundary_change_review,False
+394347,"Atlanta, GA",9.0,2022,12060,"Atlanta-Sandy Springs-Alpharetta, GA Metro Area",84876,1026,mapped_boundary_change_review,False
+394347,"Atlanta, GA",9.0,2023,12060,"Atlanta-Sandy Springs-Roswell, GA Metro Area",86505,862,mapped_boundary_change_review,False
+394347,"Atlanta, GA",9.0,2024,12060,"Atlanta-Sandy Springs-Roswell, GA Metro Area",92344,963,mapped_boundary_change_review,False
+394404,"Boston, MA",10.0,2019,14460,"Boston-Cambridge-Newton, MA-NH Metro Area",94430,1212,mapped_stable_2020_2023,True
+394404,"Boston, MA",10.0,2021,14460,"Boston-Cambridge-Newton, MA-NH Metro Area",100750,1474,mapped_stable_2020_2023,True
+394404,"Boston, MA",10.0,2022,14460,"Boston-Cambridge-Newton, MA-NH Metro Area",104299,1371,mapped_stable_2020_2023,True
+394404,"Boston, MA",10.0,2023,14460,"Boston-Cambridge-Newton, MA-NH Metro Area",110697,1909,mapped_stable_2020_2023,True
+394404,"Boston, MA",10.0,2024,14460,"Boston-Cambridge-Newton, MA-NH Metro Area",117825,2297,mapped_stable_2020_2023,True
+394976,"Phoenix, AZ",11.0,2019,38060,"Phoenix-Mesa-Chandler, AZ Metro Area",67896,986,mapped_stable_2020_2023,True
+394976,"Phoenix, AZ",11.0,2021,38060,"Phoenix-Mesa-Chandler, AZ Metro Area",75731,741,mapped_stable_2020_2023,True
+394976,"Phoenix, AZ",11.0,2022,38060,"Phoenix-Mesa-Chandler, AZ Metro Area",82884,1345,mapped_stable_2020_2023,True
+394976,"Phoenix, AZ",11.0,2023,38060,"Phoenix-Mesa-Chandler, AZ Metro Area",85700,1382,mapped_stable_2020_2023,True
+394976,"Phoenix, AZ",11.0,2024,38060,"Phoenix-Mesa-Chandler, AZ Metro Area",90133,1235,mapped_stable_2020_2023,True
+395057,"San Francisco, CA",12.0,2019,41860,"San Francisco-Oakland-Berkeley, CA Metro Area",114696,1965,mapped_stable_2020_2023,True
+395057,"San Francisco, CA",12.0,2021,41860,"San Francisco-Oakland-Berkeley, CA Metro Area",116005,2033,mapped_stable_2020_2023,True
+395057,"San Francisco, CA",12.0,2022,41860,"San Francisco-Oakland-Berkeley, CA Metro Area",128151,2318,mapped_stable_2020_2023,True
+395057,"San Francisco, CA",12.0,2023,41860,"San Francisco-Oakland-Fremont, CA Metro Area",127792,2754,mapped_stable_2020_2023,True
+395057,"San Francisco, CA",12.0,2024,41860,"San Francisco-Oakland-Fremont, CA Metro Area",135590,2210,mapped_stable_2020_2023,True
+395025,"Riverside, CA",13.0,2019,40140,"Riverside-San Bernardino-Ontario, CA Metro Area",70954,1028,mapped_stable_2020_2023,True
+395025,"Riverside, CA",13.0,2021,40140,"Riverside-San Bernardino-Ontario, CA Metro Area",77018,1484,mapped_stable_2020_2023,True
+395025,"Riverside, CA",13.0,2022,40140,"Riverside-San Bernardino-Ontario, CA Metro Area",82803,1482,mapped_stable_2020_2023,True
+395025,"Riverside, CA",13.0,2023,40140,"Riverside-San Bernardino-Ontario, CA Metro Area",87843,1368,mapped_stable_2020_2023,True
+395025,"Riverside, CA",13.0,2024,40140,"Riverside-San Bernardino-Ontario, CA Metro Area",91013,1028,mapped_stable_2020_2023,True
+394532,"Detroit, MI",14.0,2019,19820,"Detroit-Warren-Dearborn, MI Metro Area",63474,891,mapped_stable_2020_2023,True
+394532,"Detroit, MI",14.0,2021,19820,"Detroit-Warren-Dearborn, MI Metro Area",67153,871,mapped_stable_2020_2023,True
+394532,"Detroit, MI",14.0,2022,19820,"Detroit-Warren-Dearborn, MI Metro Area",71265,1048,mapped_stable_2020_2023,True
+394532,"Detroit, MI",14.0,2023,19820,"Detroit-Warren-Dearborn, MI Metro Area",72574,867,mapped_stable_2020_2023,True
+394532,"Detroit, MI",14.0,2024,19820,"Detroit-Warren-Dearborn, MI Metro Area",76403,998,mapped_stable_2020_2023,True
+395078,"Seattle, WA",15.0,2019,42660,"Seattle-Tacoma-Bellevue, WA Metro Area",94027,1540,mapped_stable_2020_2023,True
+395078,"Seattle, WA",15.0,2021,42660,"Seattle-Tacoma-Bellevue, WA Metro Area",101721,1148,mapped_stable_2020_2023,True
+395078,"Seattle, WA",15.0,2022,42660,"Seattle-Tacoma-Bellevue, WA Metro Area",106909,1271,mapped_stable_2020_2023,True
+395078,"Seattle, WA",15.0,2023,42660,"Seattle-Tacoma-Bellevue, WA Metro Area",110744,1836,mapped_stable_2020_2023,True
+395078,"Seattle, WA",15.0,2024,42660,"Seattle-Tacoma-Bellevue, WA Metro Area",112388,2026,mapped_stable_2020_2023,True
+394865,"Minneapolis, MN",16.0,2019,33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",83698,1193,mapped_stable_2020_2023,True
+394865,"Minneapolis, MN",16.0,2021,33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",87433,1286,mapped_stable_2020_2023,True
+394865,"Minneapolis, MN",16.0,2022,33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",91341,1097,mapped_stable_2020_2023,True
+394865,"Minneapolis, MN",16.0,2023,33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",95102,1280,mapped_stable_2020_2023,True
+394865,"Minneapolis, MN",16.0,2024,33460,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",97928,1589,mapped_stable_2020_2023,True
+395056,"San Diego, CA",17.0,2019,41740,"San Diego-Chula Vista-Carlsbad, CA Metro Area",83985,1908,mapped_stable_2020_2023,True
+395056,"San Diego, CA",17.0,2021,41740,"San Diego-Chula Vista-Carlsbad, CA Metro Area",91003,1377,mapped_stable_2020_2023,True
+395056,"San Diego, CA",17.0,2022,41740,"San Diego-Chula Vista-Carlsbad, CA Metro Area",98928,2263,mapped_stable_2020_2023,True
+395056,"San Diego, CA",17.0,2023,41740,"San Diego-Chula Vista-Carlsbad, CA Metro Area",103674,1360,mapped_stable_2020_2023,True
+395056,"San Diego, CA",17.0,2024,41740,"San Diego-Chula Vista-Carlsbad, CA Metro Area",109132,1813,mapped_stable_2020_2023,True
+395148,"Tampa, FL",18.0,2019,45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",57906,1146,mapped_stable_2020_2023,True
+395148,"Tampa, FL",18.0,2021,45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",62951,877,mapped_stable_2020_2023,True
+395148,"Tampa, FL",18.0,2022,45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",69290,1273,mapped_stable_2020_2023,True
+395148,"Tampa, FL",18.0,2023,45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",72743,1336,mapped_stable_2020_2023,True
+395148,"Tampa, FL",18.0,2024,45300,"Tampa-St. Petersburg-Clearwater, FL Metro Area",78275,1790,mapped_stable_2020_2023,True
+394530,"Denver, CO",19.0,2019,19740,"Denver-Aurora-Lakewood, CO Metro Area",85641,1147,mapped_stable_2020_2023,True
+394530,"Denver, CO",19.0,2021,19740,"Denver-Aurora-Lakewood, CO Metro Area",90716,1559,mapped_stable_2020_2023,True
+394530,"Denver, CO",19.0,2022,19740,"Denver-Aurora-Lakewood, CO Metro Area",98975,1528,mapped_stable_2020_2023,True
+394530,"Denver, CO",19.0,2023,19740,"Denver-Aurora-Centennial, CO Metro Area",103055,1506,mapped_stable_2020_2023,True
+394530,"Denver, CO",19.0,2024,19740,"Denver-Aurora-Centennial, CO Metro Area",108046,2110,mapped_stable_2020_2023,True
+394358,"Baltimore, MD",20.0,2019,12580,"Baltimore-Columbia-Towson, MD Metro Area",83160,1702,mapped_stable_2020_2023,True
+394358,"Baltimore, MD",20.0,2021,12580,"Baltimore-Columbia-Towson, MD Metro Area",86302,1862,mapped_stable_2020_2023,True
+394358,"Baltimore, MD",20.0,2022,12580,"Baltimore-Columbia-Towson, MD Metro Area",90505,1447,mapped_stable_2020_2023,True
+394358,"Baltimore, MD",20.0,2023,12580,"Baltimore-Columbia-Towson, MD Metro Area",94289,1744,mapped_stable_2020_2023,True
+394358,"Baltimore, MD",20.0,2024,12580,"Baltimore-Columbia-Towson, MD Metro Area",98666,2168,mapped_stable_2020_2023,True
+395121,"St. Louis, MO",21.0,2019,41180,"St. Louis, MO-IL Metro Area",66417,905,mapped_stable_2020_2023,True
+395121,"St. Louis, MO",21.0,2021,41180,"St. Louis, MO-IL Metro Area",70189,1020,mapped_stable_2020_2023,True
+395121,"St. Louis, MO",21.0,2022,41180,"St. Louis, MO-IL Metro Area",74531,1073,mapped_stable_2020_2023,True
+395121,"St. Louis, MO",21.0,2023,41180,"St. Louis, MO-IL Metro Area",78224,1469,mapped_stable_2020_2023,True
+395121,"St. Louis, MO",21.0,2024,41180,"St. Louis, MO-IL Metro Area",81679,1475,mapped_stable_2020_2023,True
+394943,"Orlando, FL",22.0,2019,36740,"Orlando-Kissimmee-Sanford, FL Metro Area",61876,1173,mapped_stable_2020_2023,True
+394943,"Orlando, FL",22.0,2021,36740,"Orlando-Kissimmee-Sanford, FL Metro Area",64936,1329,mapped_stable_2020_2023,True
+394943,"Orlando, FL",22.0,2022,36740,"Orlando-Kissimmee-Sanford, FL Metro Area",71857,1375,mapped_stable_2020_2023,True
+394943,"Orlando, FL",22.0,2023,36740,"Orlando-Kissimmee-Sanford, FL Metro Area",77378,1827,mapped_stable_2020_2023,True
+394943,"Orlando, FL",22.0,2024,36740,"Orlando-Kissimmee-Sanford, FL Metro Area",81044,1436,mapped_stable_2020_2023,True
+394458,"Charlotte, NC",23.0,2019,16740,"Charlotte-Concord-Gastonia, NC-SC Metro Area",66399,1371,mapped_stable_2020_2023,True
+394458,"Charlotte, NC",23.0,2021,16740,"Charlotte-Concord-Gastonia, NC-SC Metro Area",71041,1298,mapped_stable_2020_2023,True
+394458,"Charlotte, NC",23.0,2022,16740,"Charlotte-Concord-Gastonia, NC-SC Metro Area",77154,1313,mapped_stable_2020_2023,True
+394458,"Charlotte, NC",23.0,2023,16740,"Charlotte-Concord-Gastonia, NC-SC Metro Area",81262,1347,mapped_stable_2020_2023,True
+394458,"Charlotte, NC",23.0,2024,16740,"Charlotte-Concord-Gastonia, NC-SC Metro Area",85938,1325,mapped_stable_2020_2023,True
+395055,"San Antonio, TX",24.0,2019,41700,"San Antonio-New Braunfels, TX Metro Area",62355,940,mapped_stable_2020_2023,True
+395055,"San Antonio, TX",24.0,2021,41700,"San Antonio-New Braunfels, TX Metro Area",66775,1353,mapped_stable_2020_2023,True
+395055,"San Antonio, TX",24.0,2022,41700,"San Antonio-New Braunfels, TX Metro Area",70538,1451,mapped_stable_2020_2023,True
+395055,"San Antonio, TX",24.0,2023,41700,"San Antonio-New Braunfels, TX Metro Area",73195,1812,mapped_stable_2020_2023,True
+395055,"San Antonio, TX",24.0,2024,41700,"San Antonio-New Braunfels, TX Metro Area",78112,2023,mapped_stable_2020_2023,True
+394998,"Portland, OR",25.0,2019,38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",78439,1786,mapped_stable_2020_2023,True
+394998,"Portland, OR",25.0,2021,38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",83943,1164,mapped_stable_2020_2023,True
+394998,"Portland, OR",25.0,2022,38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",89312,1494,mapped_stable_2020_2023,True
+394998,"Portland, OR",25.0,2023,38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",94925,1706,mapped_stable_2020_2023,True
+394998,"Portland, OR",25.0,2024,38900,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",98994,1710,mapped_stable_2020_2023,True
+395045,"Sacramento, CA",26.0,2019,40900,"Sacramento-Roseville-Folsom, CA Metro Area",76706,1513,mapped_stable_2020_2023,True
+395045,"Sacramento, CA",26.0,2021,40900,"Sacramento-Roseville-Folsom, CA Metro Area",84421,1676,mapped_stable_2020_2023,True
+395045,"Sacramento, CA",26.0,2022,40900,"Sacramento-Roseville-Folsom, CA Metro Area",89237,1731,mapped_stable_2020_2023,True
+395045,"Sacramento, CA",26.0,2023,40900,"Sacramento-Roseville-Folsom, CA Metro Area",94992,1576,mapped_stable_2020_2023,True
+395045,"Sacramento, CA",26.0,2024,40900,"Sacramento-Roseville-Folsom, CA Metro Area",98775,1975,mapped_stable_2020_2023,True
+394982,"Pittsburgh, PA",27.0,2019,38300,"Pittsburgh, PA Metro Area",62638,1092,mapped_boundary_change_review,False
+394982,"Pittsburgh, PA",27.0,2021,38300,"Pittsburgh, PA Metro Area",66609,1150,mapped_boundary_change_review,False
+394982,"Pittsburgh, PA",27.0,2022,38300,"Pittsburgh, PA Metro Area",70607,999,mapped_boundary_change_review,False
+394982,"Pittsburgh, PA",27.0,2023,38300,"Pittsburgh, PA Metro Area",72532,1008,mapped_boundary_change_review,False
+394982,"Pittsburgh, PA",27.0,2024,38300,"Pittsburgh, PA Metro Area",77214,1548,mapped_boundary_change_review,False
+394466,"Cincinnati, OH",28.0,2019,17140,"Cincinnati, OH-KY-IN Metro Area",66825,1322,mapped_boundary_change_review,False
+394466,"Cincinnati, OH",28.0,2021,17140,"Cincinnati, OH-KY-IN Metro Area",70818,1201,mapped_boundary_change_review,False
+394466,"Cincinnati, OH",28.0,2022,17140,"Cincinnati, OH-KY-IN Metro Area",75062,1195,mapped_boundary_change_review,False
+394466,"Cincinnati, OH",28.0,2023,17140,"Cincinnati, OH-KY-IN Metro Area",77844,1951,mapped_boundary_change_review,False
+394466,"Cincinnati, OH",28.0,2024,17140,"Cincinnati, OH-KY-IN Metro Area",81489,1445,mapped_boundary_change_review,False
+394355,"Austin, TX",29.0,2019,12420,"Austin-Round Rock-Georgetown, TX Metro Area",80954,1107,mapped_stable_2020_2023,True
+394355,"Austin, TX",29.0,2021,12420,"Austin-Round Rock-Georgetown, TX Metro Area",86530,1873,mapped_stable_2020_2023,True
+394355,"Austin, TX",29.0,2022,12420,"Austin-Round Rock-Georgetown, TX Metro Area",94604,2244,mapped_stable_2020_2023,True
+394355,"Austin, TX",29.0,2023,12420,"Austin-Round Rock-San Marcos, TX Metro Area",98508,2382,mapped_stable_2020_2023,True
+394355,"Austin, TX",29.0,2024,12420,"Austin-Round Rock-San Marcos, TX Metro Area",99897,2027,mapped_stable_2020_2023,True
+394775,"Las Vegas, NV",30.0,2019,29820,"Las Vegas-Henderson-Paradise, NV Metro Area",62107,863,mapped_stable_2020_2023,True
+394775,"Las Vegas, NV",30.0,2021,29820,"Las Vegas-Henderson-Paradise, NV Metro Area",63677,1264,mapped_stable_2020_2023,True
+394775,"Las Vegas, NV",30.0,2022,29820,"Las Vegas-Henderson-Paradise, NV Metro Area",70797,1193,mapped_stable_2020_2023,True
+394775,"Las Vegas, NV",30.0,2023,29820,"Las Vegas-Henderson-North Las Vegas, NV Metro Area",75065,1652,mapped_stable_2020_2023,True
+394775,"Las Vegas, NV",30.0,2024,29820,"Las Vegas-Henderson-North Las Vegas, NV Metro Area",80028,1491,mapped_stable_2020_2023,True
+394735,"Kansas City, MO",31.0,2019,28140,"Kansas City, MO-KS Metro Area",70215,1212,mapped_stable_2020_2023,True
+394735,"Kansas City, MO",31.0,2021,28140,"Kansas City, MO-KS Metro Area",73900,1407,mapped_stable_2020_2023,True
+394735,"Kansas City, MO",31.0,2022,28140,"Kansas City, MO-KS Metro Area",75280,1231,mapped_stable_2020_2023,True
+394735,"Kansas City, MO",31.0,2023,28140,"Kansas City, MO-KS Metro Area",79842,1667,mapped_stable_2020_2023,True
+394735,"Kansas City, MO",31.0,2024,28140,"Kansas City, MO-KS Metro Area",83785,1719,mapped_stable_2020_2023,True
+394492,"Columbus, OH",32.0,2019,18140,"Columbus, OH Metro Area",67207,1091,mapped_stable_2020_2023,True
+394492,"Columbus, OH",32.0,2021,18140,"Columbus, OH Metro Area",71839,1250,mapped_stable_2020_2023,True
+394492,"Columbus, OH",32.0,2022,18140,"Columbus, OH Metro Area",75777,1639,mapped_stable_2020_2023,True
+394492,"Columbus, OH",32.0,2023,18140,"Columbus, OH Metro Area",77390,1550,mapped_stable_2020_2023,True
+394492,"Columbus, OH",32.0,2024,18140,"Columbus, OH Metro Area",82938,1487,mapped_stable_2020_2023,True
+394705,"Indianapolis, IN",34.0,2019,26900,"Indianapolis-Carmel-Anderson, IN Metro Area",62502,1254,mapped_boundary_change_review,False
+394705,"Indianapolis, IN",34.0,2021,26900,"Indianapolis-Carmel-Anderson, IN Metro Area",70224,1207,mapped_boundary_change_review,False
+394705,"Indianapolis, IN",34.0,2022,26900,"Indianapolis-Carmel-Anderson, IN Metro Area",75824,1368,mapped_boundary_change_review,False
+394705,"Indianapolis, IN",34.0,2023,26900,"Indianapolis-Carmel-Greenwood, IN Metro Area",77947,1970,mapped_boundary_change_review,False
+394705,"Indianapolis, IN",34.0,2024,26900,"Indianapolis-Carmel-Greenwood, IN Metro Area",80239,1339,mapped_boundary_change_review,False
+394475,"Cleveland, OH",35.0,2019,17460,"Cleveland-Elyria, OH Metro Area",57228,949,mapped_boundary_change_review,False
+394475,"Cleveland, OH",35.0,2021,17460,"Cleveland-Elyria, OH Metro Area",62315,1238,mapped_boundary_change_review,False
+394475,"Cleveland, OH",35.0,2022,17460,"Cleveland-Elyria, OH Metro Area",65198,1327,mapped_boundary_change_review,False
+394475,"Cleveland, OH",35.0,2023,17410,"Cleveland, OH Metro Area",67586,1372,mapped_boundary_change_review,False
+394475,"Cleveland, OH",35.0,2024,17410,"Cleveland, OH Metro Area",72532,1261,mapped_boundary_change_review,False
+395059,"San Jose, CA",36.0,2019,41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",130865,2664,mapped_stable_2020_2023,True
+395059,"San Jose, CA",36.0,2021,41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",139892,3162,mapped_stable_2020_2023,True
+395059,"San Jose, CA",36.0,2022,41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",148900,3463,mapped_stable_2020_2023,True
+395059,"San Jose, CA",36.0,2023,41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",153202,3027,mapped_stable_2020_2023,True
+395059,"San Jose, CA",36.0,2024,41940,"San Jose-Sunnyvale-Santa Clara, CA Metro Area",164801,4433,mapped_stable_2020_2023,True
+394902,"Nashville, TN",37.0,2019,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",70262,1099,mapped_boundary_change_review,False
+394902,"Nashville, TN",37.0,2021,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",72725,1727,mapped_boundary_change_review,False
+394902,"Nashville, TN",37.0,2022,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",80034,1660,mapped_boundary_change_review,False
+394902,"Nashville, TN",37.0,2023,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",84685,1796,mapped_boundary_change_review,False
+394902,"Nashville, TN",37.0,2024,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",88800,2438,mapped_boundary_change_review,False
+395194,"Virginia Beach, VA",38.0,2019,47260,"Virginia Beach-Norfolk-Newport News, VA-NC Metro Area",69329,1482,mapped_boundary_change_review,False
+395194,"Virginia Beach, VA",38.0,2021,47260,"Virginia Beach-Norfolk-Newport News, VA-NC Metro Area",72686,1566,mapped_boundary_change_review,False
+395194,"Virginia Beach, VA",38.0,2022,47260,"Virginia Beach-Norfolk-Newport News, VA-NC Metro Area",74556,1533,mapped_boundary_change_review,False
+395194,"Virginia Beach, VA",38.0,2023,47260,"Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area",79325,2039,mapped_boundary_change_review,False
+395194,"Virginia Beach, VA",38.0,2024,47260,"Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area",82402,1660,mapped_boundary_change_review,False
+395005,"Providence, RI",39.0,2019,39300,"Providence-Warwick, RI-MA Metro Area",70967,1292,mapped_stable_2020_2023,True
+395005,"Providence, RI",39.0,2021,39300,"Providence-Warwick, RI-MA Metro Area",73788,2322,mapped_stable_2020_2023,True
+395005,"Providence, RI",39.0,2022,39300,"Providence-Warwick, RI-MA Metro Area",81784,2021,mapped_stable_2020_2023,True
+395005,"Providence, RI",39.0,2023,39300,"Providence-Warwick, RI-MA Metro Area",83330,1936,mapped_stable_2020_2023,True
+395005,"Providence, RI",39.0,2024,39300,"Providence-Warwick, RI-MA Metro Area",82870,2747,mapped_stable_2020_2023,True
+394714,"Jacksonville, FL",40.0,2019,27260,"Jacksonville, FL Metro Area",65880,1921,mapped_stable_2020_2023,True
+394714,"Jacksonville, FL",40.0,2021,27260,"Jacksonville, FL Metro Area",68394,1734,mapped_stable_2020_2023,True
+394714,"Jacksonville, FL",40.0,2022,27260,"Jacksonville, FL Metro Area",77583,2511,mapped_stable_2020_2023,True
+394714,"Jacksonville, FL",40.0,2023,27260,"Jacksonville, FL Metro Area",77044,1981,mapped_stable_2020_2023,True
+394714,"Jacksonville, FL",40.0,2024,27260,"Jacksonville, FL Metro Area",82053,2018,mapped_stable_2020_2023,True
+394862,"Milwaukee, WI",41.0,2019,33340,"Milwaukee-Waukesha, WI Metro Area",65845,1171,mapped_stable_2020_2023,True
+394862,"Milwaukee, WI",41.0,2021,33340,"Milwaukee-Waukesha, WI Metro Area",68449,1478,mapped_stable_2020_2023,True
+394862,"Milwaukee, WI",41.0,2022,33340,"Milwaukee-Waukesha, WI Metro Area",70898,1563,mapped_stable_2020_2023,True
+394862,"Milwaukee, WI",41.0,2023,33340,"Milwaukee-Waukesha, WI Metro Area",77006,1755,mapped_stable_2020_2023,True
+394862,"Milwaukee, WI",41.0,2024,33340,"Milwaukee-Waukesha, WI Metro Area",77919,2186,mapped_stable_2020_2023,True
+394935,"Oklahoma City, OK",42.0,2019,36420,"Oklahoma City, OK Metro Area",60605,870,mapped_stable_2020_2023,True
+394935,"Oklahoma City, OK",42.0,2021,36420,"Oklahoma City, OK Metro Area",61815,1558,mapped_stable_2020_2023,True
+394935,"Oklahoma City, OK",42.0,2022,36420,"Oklahoma City, OK Metro Area",66301,1628,mapped_stable_2020_2023,True
+394935,"Oklahoma City, OK",42.0,2023,36420,"Oklahoma City, OK Metro Area",69895,1620,mapped_stable_2020_2023,True
+394935,"Oklahoma City, OK",42.0,2024,36420,"Oklahoma City, OK Metro Area",72930,1674,mapped_stable_2020_2023,True
+395012,"Raleigh, NC",43.0,2019,39580,"Raleigh-Cary, NC Metro Area",80096,2432,mapped_stable_2020_2023,True
+395012,"Raleigh, NC",43.0,2021,39580,"Raleigh-Cary, NC Metro Area",85303,2663,mapped_stable_2020_2023,True
+395012,"Raleigh, NC",43.0,2022,39580,"Raleigh-Cary, NC Metro Area",92739,2385,mapped_stable_2020_2023,True
+395012,"Raleigh, NC",43.0,2023,39580,"Raleigh-Cary, NC Metro Area",96096,3288,mapped_stable_2020_2023,True
+395012,"Raleigh, NC",43.0,2024,39580,"Raleigh-Cary, NC Metro Area",102144,1979,mapped_stable_2020_2023,True
+394849,"Memphis, TN",44.0,2019,32820,"Memphis, TN-MS-AR Metro Area",54859,1898,mapped_boundary_change_review,False
+394849,"Memphis, TN",44.0,2021,32820,"Memphis, TN-MS-AR Metro Area",55840,1460,mapped_boundary_change_review,False
+394849,"Memphis, TN",44.0,2022,32820,"Memphis, TN-MS-AR Metro Area",64008,1408,mapped_boundary_change_review,False
+394849,"Memphis, TN",44.0,2023,32820,"Memphis, TN-MS-AR Metro Area",64025,1951,mapped_boundary_change_review,False
+394849,"Memphis, TN",44.0,2024,32820,"Memphis, TN-MS-AR Metro Area",68124,2210,mapped_boundary_change_review,False
+395022,"Richmond, VA",45.0,2019,40060,"Richmond, VA Metro Area",68324,2050,mapped_stable_2020_2023,True
+395022,"Richmond, VA",45.0,2021,40060,"Richmond, VA Metro Area",74151,2025,mapped_stable_2020_2023,True
+395022,"Richmond, VA",45.0,2022,40060,"Richmond, VA Metro Area",81388,1570,mapped_stable_2020_2023,True
+395022,"Richmond, VA",45.0,2023,40060,"Richmond, VA Metro Area",84332,2098,mapped_stable_2020_2023,True
+395022,"Richmond, VA",45.0,2024,40060,"Richmond, VA Metro Area",83460,3303,mapped_stable_2020_2023,True
+394807,"Louisville, KY",46.0,2019,31140,"Louisville/Jefferson County, KY-IN Metro Area",61172,995,mapped_boundary_change_review,False
+394807,"Louisville, KY",46.0,2021,31140,"Louisville/Jefferson County, KY-IN Metro Area",64029,1421,mapped_boundary_change_review,False
+394807,"Louisville, KY",46.0,2022,31140,"Louisville/Jefferson County, KY-IN Metro Area",69547,1552,mapped_boundary_change_review,False
+394807,"Louisville, KY",46.0,2023,31140,"Louisville/Jefferson County, KY-IN Metro Area",68921,2463,mapped_boundary_change_review,False
+394807,"Louisville, KY",46.0,2024,31140,"Louisville/Jefferson County, KY-IN Metro Area",74305,2339,mapped_boundary_change_review,False
+394910,"New Orleans, LA",47.0,2019,35380,"New Orleans-Metairie, LA Metro Area",55710,1231,mapped_boundary_change_review,False
+394910,"New Orleans, LA",47.0,2021,35380,"New Orleans-Metairie, LA Metro Area",56837,1785,mapped_boundary_change_review,False
+394910,"New Orleans, LA",47.0,2022,35380,"New Orleans-Metairie, LA Metro Area",61602,2006,mapped_boundary_change_review,False
+394910,"New Orleans, LA",47.0,2023,35380,"New Orleans-Metairie, LA Metro Area",61000,1556,mapped_boundary_change_review,False
+394910,"New Orleans, LA",47.0,2024,35380,"New Orleans-Metairie, LA Metro Area",62373,2086,mapped_boundary_change_review,False
+395053,"Salt Lake City, UT",48.0,2019,41620,"Salt Lake City, UT Metro Area",80196,1618,mapped_stable_2020_2023,True
+395053,"Salt Lake City, UT",48.0,2021,41620,"Salt Lake City, UT Metro Area",81307,1675,mapped_stable_2020_2023,True
+395053,"Salt Lake City, UT",48.0,2022,41620,"Salt Lake City, UT Metro Area",91891,2041,mapped_stable_2020_2023,True
+395053,"Salt Lake City, UT",48.0,2023,41620,"Salt Lake City-Murray, UT Metro Area",94409,2963,mapped_stable_2020_2023,True
+395053,"Salt Lake City, UT",48.0,2024,41620,"Salt Lake City-Murray, UT Metro Area",100548,2071,mapped_stable_2020_2023,True
+394669,"Hartford, CT",49.0,2019,25540,"Hartford-East Hartford-Middletown, CT Metro Area",77005,1799,mapped_boundary_change_review,False
+394669,"Hartford, CT",49.0,2021,25540,"Hartford-East Hartford-Middletown, CT Metro Area",82258,1788,mapped_boundary_change_review,False
+394669,"Hartford, CT",49.0,2022,25540,"Hartford-East Hartford-Middletown, CT Metro Area",85723,1976,mapped_boundary_change_review,False
+394669,"Hartford, CT",49.0,2023,25540,"Hartford-West Hartford-East Hartford, CT Metro Area",92176,1658,mapped_boundary_change_review,False
+394669,"Hartford, CT",49.0,2024,25540,"Hartford-West Hartford-East Hartford, CT Metro Area",94419,2961,mapped_boundary_change_review,False
+394425,"Buffalo, NY",50.0,2019,15380,"Buffalo-Cheektowaga, NY Metro Area",60105,1413,mapped_stable_2020_2023,True
+394425,"Buffalo, NY",50.0,2021,15380,"Buffalo-Cheektowaga, NY Metro Area",62794,1634,mapped_stable_2020_2023,True
+394425,"Buffalo, NY",50.0,2022,15380,"Buffalo-Cheektowaga, NY Metro Area",68698,1861,mapped_stable_2020_2023,True
+394425,"Buffalo, NY",50.0,2023,15380,"Buffalo-Cheektowaga, NY Metro Area",69861,1917,mapped_stable_2020_2023,True
+394425,"Buffalo, NY",50.0,2024,15380,"Buffalo-Cheektowaga, NY Metro Area",72300,1724,mapped_stable_2020_2023,True
+394388,"Birmingham, AL",51.0,2019,13820,"Birmingham-Hoover, AL Metro Area",58366,1780,mapped_boundary_change_review,False
+394388,"Birmingham, AL",51.0,2021,13820,"Birmingham-Hoover, AL Metro Area",60725,1637,mapped_boundary_change_review,False
+394388,"Birmingham, AL",51.0,2022,13820,"Birmingham-Hoover, AL Metro Area",67242,1701,mapped_boundary_change_review,False
+394388,"Birmingham, AL",51.0,2023,13820,"Birmingham, AL Metro Area",69284,1967,mapped_boundary_change_review,False
+394388,"Birmingham, AL",51.0,2024,13820,"Birmingham, AL Metro Area",74954,2312,mapped_boundary_change_review,False
+395031,"Rochester, NY",52.0,2019,40380,"Rochester, NY Metro Area",62104,1246,mapped_boundary_change_review,False
+395031,"Rochester, NY",52.0,2021,40380,"Rochester, NY Metro Area",66516,1559,mapped_boundary_change_review,False
+395031,"Rochester, NY",52.0,2022,40380,"Rochester, NY Metro Area",69580,1846,mapped_boundary_change_review,False
+395031,"Rochester, NY",52.0,2023,40380,"Rochester, NY Metro Area",73294,2157,mapped_boundary_change_review,False
+395031,"Rochester, NY",52.0,2024,40380,"Rochester, NY Metro Area",76453,1802,mapped_boundary_change_review,False
+394640,"Grand Rapids, MI",53.0,2019,24340,"Grand Rapids-Kentwood, MI Metro Area",65739,1397,mapped_boundary_change_review,False
+394640,"Grand Rapids, MI",53.0,2021,24340,"Grand Rapids-Kentwood, MI Metro Area",72014,1473,mapped_boundary_change_review,False
+394640,"Grand Rapids, MI",53.0,2022,24340,"Grand Rapids-Kentwood, MI Metro Area",77771,2080,mapped_boundary_change_review,False
+394640,"Grand Rapids, MI",53.0,2023,24340,"Grand Rapids-Wyoming-Kentwood, MI Metro Area",77979,2007,mapped_boundary_change_review,False
+394640,"Grand Rapids, MI",53.0,2024,24340,"Grand Rapids-Wyoming-Kentwood, MI Metro Area",81541,1312,mapped_boundary_change_review,False
+395167,"Tucson, AZ",54.0,2019,46060,"Tucson, AZ Metro Area",56169,1608,mapped_stable_2020_2023,True
+395167,"Tucson, AZ",54.0,2021,46060,"Tucson, AZ Metro Area",60667,1952,mapped_stable_2020_2023,True
+395167,"Tucson, AZ",54.0,2022,46060,"Tucson, AZ Metro Area",64014,2028,mapped_stable_2020_2023,True
+395167,"Tucson, AZ",54.0,2023,46060,"Tucson, AZ Metro Area",69758,2409,mapped_stable_2020_2023,True
+395167,"Tucson, AZ",54.0,2024,46060,"Tucson, AZ Metro Area",72067,1874,mapped_stable_2020_2023,True
+753924,"Urban Honolulu, HI",55.0,2019,46520,"Urban Honolulu, HI Metro Area",87470,2197,mapped_stable_2020_2023,True
+753924,"Urban Honolulu, HI",55.0,2021,46520,"Urban Honolulu, HI Metro Area",90704,2311,mapped_stable_2020_2023,True
+753924,"Urban Honolulu, HI",55.0,2022,46520,"Urban Honolulu, HI Metro Area",96580,1755,mapped_stable_2020_2023,True
+753924,"Urban Honolulu, HI",55.0,2023,46520,"Urban Honolulu, HI Metro Area",103131,2767,mapped_stable_2020_2023,True
+753924,"Urban Honolulu, HI",55.0,2024,46520,"Urban Honolulu, HI Metro Area",105205,3089,mapped_stable_2020_2023,True
+395169,"Tulsa, OK",56.0,2019,46140,"Tulsa, OK Metro Area",57859,1102,mapped_stable_2020_2023,True
+395169,"Tulsa, OK",56.0,2021,46140,"Tulsa, OK Metro Area",59696,1367,mapped_stable_2020_2023,True
+395169,"Tulsa, OK",56.0,2022,46140,"Tulsa, OK Metro Area",63396,1126,mapped_stable_2020_2023,True
+395169,"Tulsa, OK",56.0,2023,46140,"Tulsa, OK Metro Area",65561,1265,mapped_stable_2020_2023,True
+395169,"Tulsa, OK",56.0,2024,46140,"Tulsa, OK Metro Area",69658,1319,mapped_stable_2020_2023,True
+394619,"Fresno, CA",57.0,2019,23420,"Fresno, CA Metro Area",57518,2684,mapped_boundary_change_review,False
+394619,"Fresno, CA",57.0,2021,23420,"Fresno, CA Metro Area",63656,2110,mapped_boundary_change_review,False
+394619,"Fresno, CA",57.0,2022,23420,"Fresno, CA Metro Area",69571,2887,mapped_boundary_change_review,False
+394619,"Fresno, CA",57.0,2023,23420,"Fresno, CA Metro Area",71140,1838,mapped_boundary_change_review,False
+394619,"Fresno, CA",57.0,2024,23420,"Fresno, CA Metro Area",74983,3174,mapped_boundary_change_review,False
+395238,"Worcester, MA",58.0,2019,49340,"Worcester, MA-CT Metro Area",76348,1954,mapped_boundary_change_review,False
+395238,"Worcester, MA",58.0,2021,49340,"Worcester, MA-CT Metro Area",83195,2488,mapped_boundary_change_review,False
+395238,"Worcester, MA",58.0,2022,49340,"Worcester, MA-CT Metro Area",83891,2680,mapped_boundary_change_review,False
+395238,"Worcester, MA",58.0,2023,49340,"Worcester, MA Metro Area",94099,3131,mapped_boundary_change_review,False
+395238,"Worcester, MA",58.0,2024,49340,"Worcester, MA Metro Area",96602,3484,mapped_boundary_change_review,False
+394938,"Omaha, NE",59.0,2019,36540,"Omaha-Council Bluffs, NE-IA Metro Area",70373,1489,mapped_stable_2020_2023,True
+394938,"Omaha, NE",59.0,2021,36540,"Omaha-Council Bluffs, NE-IA Metro Area",73720,1897,mapped_stable_2020_2023,True
+394938,"Omaha, NE",59.0,2022,36540,"Omaha-Council Bluffs, NE-IA Metro Area",79638,2135,mapped_stable_2020_2023,True
+394938,"Omaha, NE",59.0,2023,36540,"Omaha, NE-IA Metro Area",81376,1700,mapped_stable_2020_2023,True
+394938,"Omaha, NE",59.0,2024,36540,"Omaha, NE-IA Metro Area",84524,2267,mapped_stable_2020_2023,True
+394415,"Bridgeport, CT",60.0,2019,14860,"Bridgeport-Stamford-Norwalk, CT Metro Area",97053,4056,mapped_boundary_change_review,False
+394415,"Bridgeport, CT",60.0,2021,14860,"Bridgeport-Stamford-Norwalk, CT Metro Area",100810,2557,mapped_boundary_change_review,False
+394415,"Bridgeport, CT",60.0,2022,14860,"Bridgeport-Stamford-Norwalk, CT Metro Area",105968,3165,mapped_boundary_change_review,False
+394415,"Bridgeport, CT",60.0,2023,14860,"Bridgeport-Stamford-Danbury, CT Metro Area",111058,2837,mapped_boundary_change_review,False
+394415,"Bridgeport, CT",60.0,2024,14860,"Bridgeport-Stamford-Danbury, CT Metro Area",116402,5624,mapped_boundary_change_review,False
+394653,"Greenville, SC",61.0,2019,24860,"Greenville-Anderson, SC Metro Area",58621,2268,mapped_stable_2020_2023,True
+394653,"Greenville, SC",61.0,2021,24860,"Greenville-Anderson, SC Metro Area",62265,1557,mapped_stable_2020_2023,True
+394653,"Greenville, SC",61.0,2022,24860,"Greenville-Anderson, SC Metro Area",65681,2317,mapped_stable_2020_2023,True
+394653,"Greenville, SC",61.0,2023,24860,"Greenville-Anderson-Greer, SC Metro Area",69413,2168,mapped_stable_2020_2023,True
+394653,"Greenville, SC",61.0,2024,24860,"Greenville-Anderson-Greer, SC Metro Area",75881,2142,mapped_stable_2020_2023,True
+394312,"Albuquerque, NM",62.0,2019,10740,"Albuquerque, NM Metro Area",58512,2342,mapped_stable_2020_2023,True
+394312,"Albuquerque, NM",62.0,2021,10740,"Albuquerque, NM Metro Area",60070,1862,mapped_stable_2020_2023,True
+394312,"Albuquerque, NM",62.0,2022,10740,"Albuquerque, NM Metro Area",66392,2175,mapped_stable_2020_2023,True
+394312,"Albuquerque, NM",62.0,2023,10740,"Albuquerque, NM Metro Area",67640,2150,mapped_stable_2020_2023,True
+394312,"Albuquerque, NM",62.0,2024,10740,"Albuquerque, NM Metro Area",76097,2523,mapped_stable_2020_2023,True
+394357,"Bakersfield, CA",63.0,2019,12540,"Bakersfield, CA Metro Area",53067,2168,mapped_stable_2020_2023,True
+394357,"Bakersfield, CA",63.0,2021,12540,"Bakersfield, CA Metro Area",58217,3668,mapped_stable_2020_2023,True
+394357,"Bakersfield, CA",63.0,2022,12540,"Bakersfield, CA Metro Area",66234,1948,mapped_stable_2020_2023,True
+394357,"Bakersfield, CA",63.0,2023,12540,"Bakersfield-Delano, CA Metro Area",68893,2594,mapped_stable_2020_2023,True
+394357,"Bakersfield, CA",63.0,2024,12540,"Bakersfield-Delano, CA Metro Area",71596,2131,mapped_stable_2020_2023,True
+394308,"Albany, NY",64.0,2019,10580,"Albany-Schenectady-Troy, NY Metro Area",73398,2605,mapped_stable_2020_2023,True
+394308,"Albany, NY",64.0,2021,10580,"Albany-Schenectady-Troy, NY Metro Area",78272,1948,mapped_stable_2020_2023,True
+394308,"Albany, NY",64.0,2022,10580,"Albany-Schenectady-Troy, NY Metro Area",80970,2119,mapped_stable_2020_2023,True
+394308,"Albany, NY",64.0,2023,10580,"Albany-Schenectady-Troy, NY Metro Area",82410,1860,mapped_stable_2020_2023,True
+394308,"Albany, NY",64.0,2024,10580,"Albany-Schenectady-Troy, NY Metro Area",86637,2732,mapped_stable_2020_2023,True
+394753,"Knoxville, TN",65.0,2019,28940,"Knoxville, TN Metro Area",56623,1792,mapped_boundary_change_review,False
+394753,"Knoxville, TN",65.0,2021,28940,"Knoxville, TN Metro Area",62592,1725,mapped_boundary_change_review,False
+394753,"Knoxville, TN",65.0,2022,28940,"Knoxville, TN Metro Area",67801,2152,mapped_boundary_change_review,False
+394753,"Knoxville, TN",65.0,2023,28940,"Knoxville, TN Metro Area",69872,2040,mapped_boundary_change_review,False
+394753,"Knoxville, TN",65.0,2024,28940,"Knoxville, TN Metro Area",74184,1999,mapped_boundary_change_review,False
+394367,"Baton Rouge, LA",66.0,2019,12940,"Baton Rouge, LA Metro Area",60746,1941,mapped_stable_2020_2023,True
+394367,"Baton Rouge, LA",66.0,2021,12940,"Baton Rouge, LA Metro Area",58276,3877,mapped_stable_2020_2023,True
+394367,"Baton Rouge, LA",66.0,2022,12940,"Baton Rouge, LA Metro Area",64222,1600,mapped_stable_2020_2023,True
+394367,"Baton Rouge, LA",66.0,2023,12940,"Baton Rouge, LA Metro Area",64550,2748,mapped_stable_2020_2023,True
+394367,"Baton Rouge, LA",66.0,2024,12940,"Baton Rouge, LA Metro Area",69293,3794,mapped_stable_2020_2023,True
+394843,"McAllen, TX",67.0,2019,32580,"McAllen-Edinburg-Mission, TX Metro Area",41800,1745,mapped_stable_2020_2023,True
+394843,"McAllen, TX",67.0,2021,32580,"McAllen-Edinburg-Mission, TX Metro Area",44818,3156,mapped_stable_2020_2023,True
+394843,"McAllen, TX",67.0,2022,32580,"McAllen-Edinburg-Mission, TX Metro Area",49142,2108,mapped_stable_2020_2023,True
+394843,"McAllen, TX",67.0,2023,32580,"McAllen-Edinburg-Mission, TX Metro Area",53661,2030,mapped_stable_2020_2023,True
+394843,"McAllen, TX",67.0,2024,32580,"McAllen-Edinburg-Mission, TX Metro Area",56720,2766,mapped_stable_2020_2023,True
+394908,"New Haven, CT",68.0,2019,35300,"New Haven-Milford, CT Metro Area",69751,2834,mapped_boundary_change_review,False
+394908,"New Haven, CT",68.0,2021,35300,"New Haven-Milford, CT Metro Area",75295,2722,mapped_boundary_change_review,False
+394908,"New Haven, CT",68.0,2022,35300,"New Haven-Milford, CT Metro Area",81998,2704,mapped_boundary_change_review,False
+394908,"New Haven, CT",68.0,2023,35300,"New Haven, CT Metro Area",80733,2740,mapped_boundary_change_review,False
+394908,"New Haven, CT",68.0,2024,35300,"New Haven, CT Metro Area",89645,4746,mapped_boundary_change_review,False
+394561,"El Paso, TX",69.0,2019,21340,"El Paso, TX Metro Area",48823,2249,mapped_stable_2020_2023,True
+394561,"El Paso, TX",69.0,2021,21340,"El Paso, TX Metro Area",51002,1518,mapped_stable_2020_2023,True
+394561,"El Paso, TX",69.0,2022,21340,"El Paso, TX Metro Area",53359,1703,mapped_stable_2020_2023,True
+394561,"El Paso, TX",69.0,2023,21340,"El Paso, TX Metro Area",59037,2523,mapped_stable_2020_2023,True
+394561,"El Paso, TX",69.0,2024,21340,"El Paso, TX Metro Area",59834,2556,mapped_stable_2020_2023,True
+394318,"Allentown, PA",70.0,2019,10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",70793,2229,mapped_stable_2020_2023,True
+394318,"Allentown, PA",70.0,2021,10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",72058,2310,mapped_stable_2020_2023,True
+394318,"Allentown, PA",70.0,2022,10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",76041,2823,mapped_stable_2020_2023,True
+394318,"Allentown, PA",70.0,2023,10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",81159,1947,mapped_stable_2020_2023,True
+394318,"Allentown, PA",70.0,2024,10900,"Allentown-Bethlehem-Easton, PA-NJ Metro Area",83974,2520,mapped_stable_2020_2023,True
+394952,"Oxnard, CA",71.0,2019,37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",92236,3264,mapped_stable_2020_2023,True
+394952,"Oxnard, CA",71.0,2021,37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",96454,2936,mapped_stable_2020_2023,True
+394952,"Oxnard, CA",71.0,2022,37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",102569,3323,mapped_stable_2020_2023,True
+394952,"Oxnard, CA",71.0,2023,37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",107667,4582,mapped_stable_2020_2023,True
+394952,"Oxnard, CA",71.0,2024,37100,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",114238,4245,mapped_stable_2020_2023,True
+394486,"Columbia, SC",72.0,2019,17900,"Columbia, SC Metro Area",55725,1576,mapped_stable_2020_2023,True
+394486,"Columbia, SC",72.0,2021,17900,"Columbia, SC Metro Area",58213,1708,mapped_stable_2020_2023,True
+394486,"Columbia, SC",72.0,2022,17900,"Columbia, SC Metro Area",63933,2294,mapped_stable_2020_2023,True
+394486,"Columbia, SC",72.0,2023,17900,"Columbia, SC Metro Area",67189,2541,mapped_stable_2020_2023,True
+394486,"Columbia, SC",72.0,2024,17900,"Columbia, SC Metro Area",70788,2496,mapped_stable_2020_2023,True
+753906,"North Port, FL",73.0,2019,35840,"North Port-Sarasota-Bradenton, FL Metro Area",65526,1963,mapped_stable_2020_2023,True
+753906,"North Port, FL",73.0,2021,35840,"North Port-Sarasota-Bradenton, FL Metro Area",70095,2246,mapped_stable_2020_2023,True
+753906,"North Port, FL",73.0,2022,35840,"North Port-Sarasota-Bradenton, FL Metro Area",75631,2782,mapped_stable_2020_2023,True
+753906,"North Port, FL",73.0,2023,35840,"North Port-Bradenton-Sarasota, FL Metro Area",78914,2589,mapped_stable_2020_2023,True
+753906,"North Port, FL",73.0,2024,35840,"North Port-Bradenton-Sarasota, FL Metro Area",82106,3026,mapped_stable_2020_2023,True
+394457,"Charleston, SC",75.0,2019,16700,"Charleston-North Charleston, SC Metro Area",70505,1853,mapped_stable_2020_2023,True
+394457,"Charleston, SC",75.0,2021,16700,"Charleston-North Charleston, SC Metro Area",72719,2745,mapped_stable_2020_2023,True
+394457,"Charleston, SC",75.0,2022,16700,"Charleston-North Charleston, SC Metro Area",78927,2461,mapped_stable_2020_2023,True
+394457,"Charleston, SC",75.0,2023,16700,"Charleston-North Charleston, SC Metro Area",85165,2757,mapped_stable_2020_2023,True
+394457,"Charleston, SC",75.0,2024,16700,"Charleston-North Charleston, SC Metro Area",90307,3362,mapped_stable_2020_2023,True
+394648,"Greensboro, NC",76.0,2019,24660,"Greensboro-High Point, NC Metro Area",51770,1503,mapped_stable_2020_2023,True
+394648,"Greensboro, NC",76.0,2021,24660,"Greensboro-High Point, NC Metro Area",57908,1697,mapped_stable_2020_2023,True
+394648,"Greensboro, NC",76.0,2022,24660,"Greensboro-High Point, NC Metro Area",60271,2854,mapped_stable_2020_2023,True
+394648,"Greensboro, NC",76.0,2023,24660,"Greensboro-High Point, NC Metro Area",63280,2430,mapped_stable_2020_2023,True
+394648,"Greensboro, NC",76.0,2024,24660,"Greensboro-High Point, NC Metro Area",66072,2072,mapped_stable_2020_2023,True
+395134,"Stockton, CA",77.0,2019,44700,"Stockton, CA Metro Area",68997,2715,mapped_stable_2020_2023,True
+395134,"Stockton, CA",77.0,2021,44700,"Stockton, CA Metro Area",80681,2951,mapped_stable_2020_2023,True
+395134,"Stockton, CA",77.0,2022,44700,"Stockton, CA Metro Area",86056,3720,mapped_stable_2020_2023,True
+395134,"Stockton, CA",77.0,2023,44700,"Stockton-Lodi, CA Metro Area",87418,3755,mapped_stable_2020_2023,True
+395134,"Stockton, CA",77.0,2024,44700,"Stockton-Lodi, CA Metro Area",93038,3385,mapped_stable_2020_2023,True
+394440,"Cape Coral, FL",78.0,2019,15980,"Cape Coral-Fort Myers, FL Metro Area",62240,1875,mapped_stable_2020_2023,True
+394440,"Cape Coral, FL",78.0,2021,15980,"Cape Coral-Fort Myers, FL Metro Area",66256,2021,mapped_stable_2020_2023,True
+394440,"Cape Coral, FL",78.0,2022,15980,"Cape Coral-Fort Myers, FL Metro Area",71072,3279,mapped_stable_2020_2023,True
+394440,"Cape Coral, FL",78.0,2023,15980,"Cape Coral-Fort Myers, FL Metro Area",71547,1921,mapped_stable_2020_2023,True
+394440,"Cape Coral, FL",78.0,2024,15980,"Cape Coral-Fort Myers, FL Metro Area",83602,2555,mapped_stable_2020_2023,True
+394399,"Boise City, ID",79.0,2019,14260,"Boise City, ID Metro Area",66466,2301,mapped_stable_2020_2023,True
+394399,"Boise City, ID",79.0,2021,14260,"Boise City, ID Metro Area",73343,2808,mapped_stable_2020_2023,True
+394399,"Boise City, ID",79.0,2022,14260,"Boise City, ID Metro Area",80928,1454,mapped_stable_2020_2023,True
+394399,"Boise City, ID",79.0,2023,14260,"Boise City, ID Metro Area",82526,2481,mapped_stable_2020_2023,True
+394399,"Boise City, ID",79.0,2024,14260,"Boise City, ID Metro Area",88695,2915,mapped_stable_2020_2023,True
+394484,"Colorado Springs, CO",80.0,2019,17820,"Colorado Springs, CO Metro Area",72633,1921,mapped_stable_2020_2023,True
+394484,"Colorado Springs, CO",80.0,2021,17820,"Colorado Springs, CO Metro Area",79014,3015,mapped_stable_2020_2023,True
+394484,"Colorado Springs, CO",80.0,2022,17820,"Colorado Springs, CO Metro Area",81912,2556,mapped_stable_2020_2023,True
+394484,"Colorado Springs, CO",80.0,2023,17820,"Colorado Springs, CO Metro Area",89792,3762,mapped_stable_2020_2023,True
+394484,"Colorado Springs, CO",80.0,2024,17820,"Colorado Springs, CO Metro Area",90760,2571,mapped_stable_2020_2023,True
+394798,"Little Rock, AR",81.0,2019,30780,"Little Rock-North Little Rock-Conway, AR Metro Area",56849,2015,mapped_stable_2020_2023,True
+394798,"Little Rock, AR",81.0,2021,30780,"Little Rock-North Little Rock-Conway, AR Metro Area",58357,2309,mapped_stable_2020_2023,True
+394798,"Little Rock, AR",81.0,2022,30780,"Little Rock-North Little Rock-Conway, AR Metro Area",60931,1564,mapped_stable_2020_2023,True
+394798,"Little Rock, AR",81.0,2023,30780,"Little Rock-North Little Rock-Conway, AR Metro Area",66225,1839,mapped_stable_2020_2023,True
+394798,"Little Rock, AR",81.0,2024,30780,"Little Rock-North Little Rock-Conway, AR Metro Area",68344,2678,mapped_stable_2020_2023,True
+394766,"Lakeland, FL",82.0,2019,29460,"Lakeland-Winter Haven, FL Metro Area",51833,1157,mapped_stable_2020_2023,True
+394766,"Lakeland, FL",82.0,2021,29460,"Lakeland-Winter Haven, FL Metro Area",56379,2073,mapped_stable_2020_2023,True
+394766,"Lakeland, FL",82.0,2022,29460,"Lakeland-Winter Haven, FL Metro Area",62051,1884,mapped_stable_2020_2023,True
+394766,"Lakeland, FL",82.0,2023,29460,"Lakeland-Winter Haven, FL Metro Area",66909,1958,mapped_stable_2020_2023,True
+394766,"Lakeland, FL",82.0,2024,29460,"Lakeland-Winter Haven, FL Metro Area",66779,2467,mapped_stable_2020_2023,True
+394304,"Akron, OH",83.0,2019,10420,"Akron, OH Metro Area",57158,1720,mapped_stable_2020_2023,True
+394304,"Akron, OH",83.0,2021,10420,"Akron, OH Metro Area",63367,1596,mapped_stable_2020_2023,True
+394304,"Akron, OH",83.0,2022,10420,"Akron, OH Metro Area",66652,2036,mapped_stable_2020_2023,True
+394304,"Akron, OH",83.0,2023,10420,"Akron, OH Metro Area",70125,2884,mapped_stable_2020_2023,True
+394304,"Akron, OH",83.0,2024,10420,"Akron, OH Metro Area",71364,1942,mapped_stable_2020_2023,True
+394531,"Des Moines, IA",84.0,2019,19780,"Des Moines-West Des Moines, IA Metro Area",71164,1411,mapped_stable_2020_2023,True
+394531,"Des Moines, IA",84.0,2021,19780,"Des Moines-West Des Moines, IA Metro Area",74208,1999,mapped_stable_2020_2023,True
+394531,"Des Moines, IA",84.0,2022,19780,"Des Moines-West Des Moines, IA Metro Area",80061,2262,mapped_stable_2020_2023,True
+394531,"Des Moines, IA",84.0,2023,19780,"Des Moines-West Des Moines, IA Metro Area",82728,1845,mapped_stable_2020_2023,True
+394531,"Des Moines, IA",84.0,2024,19780,"Des Moines-West Des Moines, IA Metro Area",85446,2705,mapped_stable_2020_2023,True
+395115,"Springfield, MA",85.0,2019,44140,"Springfield, MA Metro Area",62346,1767,mapped_boundary_change_review,False
+395115,"Springfield, MA",85.0,2021,44140,"Springfield, MA Metro Area",65520,1986,mapped_boundary_change_review,False
+395115,"Springfield, MA",85.0,2022,44140,"Springfield, MA Metro Area",68400,2606,mapped_boundary_change_review,False
+395115,"Springfield, MA",85.0,2023,44140,"Springfield, MA Metro Area",66997,4435,mapped_boundary_change_review,False
+395115,"Springfield, MA",85.0,2024,44140,"Springfield, MA Metro Area",71402,4274,mapped_boundary_change_review,False
+394931,"Ogden, UT",87.0,2019,36260,"Ogden-Clearfield, UT Metro Area",79251,2570,mapped_boundary_change_review,False
+394931,"Ogden, UT",87.0,2021,36260,"Ogden-Clearfield, UT Metro Area",81364,2567,mapped_boundary_change_review,False
+394931,"Ogden, UT",87.0,2022,36260,"Ogden-Clearfield, UT Metro Area",92600,2375,mapped_boundary_change_review,False
+394931,"Ogden, UT",87.0,2023,36260,"Ogden, UT Metro Area",100461,2264,mapped_boundary_change_review,False
+394931,"Ogden, UT",87.0,2024,36260,"Ogden, UT Metro Area",98456,3216,mapped_boundary_change_review,False
+394816,"Madison, WI",88.0,2019,31540,"Madison, WI Metro Area",75545,2174,mapped_stable_2020_2023,True
+394816,"Madison, WI",88.0,2021,31540,"Madison, WI Metro Area",76731,2013,mapped_stable_2020_2023,True
+394816,"Madison, WI",88.0,2022,31540,"Madison, WI Metro Area",83214,1906,mapped_stable_2020_2023,True
+394816,"Madison, WI",88.0,2023,31540,"Madison, WI Metro Area",82132,2531,mapped_stable_2020_2023,True
+394816,"Madison, WI",88.0,2024,31540,"Madison, WI Metro Area",89714,2396,mapped_stable_2020_2023,True
+395235,"Winston, NC",89.0,2019,49180,"Winston-Salem, NC Metro Area",52322,2272,mapped_stable_2020_2023,True
+395235,"Winston, NC",89.0,2021,49180,"Winston-Salem, NC Metro Area",57392,2244,mapped_stable_2020_2023,True
+395235,"Winston, NC",89.0,2022,49180,"Winston-Salem, NC Metro Area",61556,2768,mapped_stable_2020_2023,True
+395235,"Winston, NC",89.0,2023,49180,"Winston-Salem, NC Metro Area",64406,2048,mapped_stable_2020_2023,True
+395235,"Winston, NC",89.0,2024,49180,"Winston-Salem, NC Metro Area",65903,2905,mapped_stable_2020_2023,True
+394528,"Deltona, FL",90.0,2019,19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",54533,2250,mapped_stable_2020_2023,True
+394528,"Deltona, FL",90.0,2021,19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",59171,1649,mapped_stable_2020_2023,True
+394528,"Deltona, FL",90.0,2022,19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",65889,2094,mapped_stable_2020_2023,True
+394528,"Deltona, FL",90.0,2023,19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",67176,2834,mapped_stable_2020_2023,True
+394528,"Deltona, FL",90.0,2024,19660,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",73701,3348,mapped_stable_2020_2023,True
+395143,"Syracuse, NY",91.0,2019,45060,"Syracuse, NY Metro Area",61213,1638,mapped_stable_2020_2023,True
+395143,"Syracuse, NY",91.0,2021,45060,"Syracuse, NY Metro Area",64296,1589,mapped_stable_2020_2023,True
+395143,"Syracuse, NY",91.0,2022,45060,"Syracuse, NY Metro Area",68304,1939,mapped_stable_2020_2023,True
+395143,"Syracuse, NY",91.0,2023,45060,"Syracuse, NY Metro Area",73268,3114,mapped_stable_2020_2023,True
+395143,"Syracuse, NY",91.0,2024,45060,"Syracuse, NY Metro Area",76313,2648,mapped_stable_2020_2023,True
+395006,"Provo, UT",92.0,2019,39340,"Provo-Orem, UT Metro Area",79152,2632,mapped_stable_2020_2023,True
+395006,"Provo, UT",92.0,2021,39340,"Provo-Orem, UT Metro Area",86629,3114,mapped_stable_2020_2023,True
+395006,"Provo, UT",92.0,2022,39340,"Provo-Orem, UT Metro Area",95687,3387,mapped_stable_2020_2023,True
+395006,"Provo, UT",92.0,2023,39340,"Provo-Orem-Lehi, UT Metro Area",100791,2948,mapped_stable_2020_2023,True
+395006,"Provo, UT",92.0,2024,39340,"Provo-Orem-Lehi, UT Metro Area",101014,2657,mapped_stable_2020_2023,True
+395160,"Toledo, OH",93.0,2019,45780,"Toledo, OH Metro Area",53563,2233,mapped_boundary_change_review,False
+395160,"Toledo, OH",93.0,2021,45780,"Toledo, OH Metro Area",58191,2839,mapped_boundary_change_review,False
+395160,"Toledo, OH",93.0,2022,45780,"Toledo, OH Metro Area",61012,1609,mapped_boundary_change_review,False
+395160,"Toledo, OH",93.0,2023,45780,"Toledo, OH Metro Area",63074,2590,mapped_boundary_change_review,False
+395160,"Toledo, OH",93.0,2024,45780,"Toledo, OH Metro Area",66095,2319,mapped_boundary_change_review,False
+395224,"Wichita, KS",94.0,2019,48620,"Wichita, KS Metro Area",59779,1922,mapped_stable_2020_2023,True
+395224,"Wichita, KS",94.0,2021,48620,"Wichita, KS Metro Area",61131,1291,mapped_stable_2020_2023,True
+395224,"Wichita, KS",94.0,2022,48620,"Wichita, KS Metro Area",67012,2720,mapped_stable_2020_2023,True
+395224,"Wichita, KS",94.0,2023,48620,"Wichita, KS Metro Area",67434,2651,mapped_stable_2020_2023,True
+395224,"Wichita, KS",94.0,2024,48620,"Wichita, KS Metro Area",71810,1733,mapped_stable_2020_2023,True
+394549,"Durham, NC",95.0,2019,20500,"Durham-Chapel Hill, NC Metro Area",65303,3078,mapped_boundary_change_review,False
+394549,"Durham, NC",95.0,2021,20500,"Durham-Chapel Hill, NC Metro Area",71601,1955,mapped_boundary_change_review,False
+394549,"Durham, NC",95.0,2022,20500,"Durham-Chapel Hill, NC Metro Area",79154,3994,mapped_boundary_change_review,False
+394549,"Durham, NC",95.0,2023,20500,"Durham-Chapel Hill, NC Metro Area",83280,3695,mapped_boundary_change_review,False
+394549,"Durham, NC",95.0,2024,20500,"Durham-Chapel Hill, NC Metro Area",83542,3589,mapped_boundary_change_review,False
+394352,"Augusta, GA",96.0,2019,12260,"Augusta-Richmond County, GA-SC Metro Area",55143,3421,mapped_stable_2020_2023,True
+394352,"Augusta, GA",96.0,2021,12260,"Augusta-Richmond County, GA-SC Metro Area",56515,2241,mapped_stable_2020_2023,True
+394352,"Augusta, GA",96.0,2022,12260,"Augusta-Richmond County, GA-SC Metro Area",64581,3137,mapped_stable_2020_2023,True
+394352,"Augusta, GA",96.0,2023,12260,"Augusta-Richmond County, GA-SC Metro Area",67152,2867,mapped_stable_2020_2023,True
+394352,"Augusta, GA",96.0,2024,12260,"Augusta-Richmond County, GA-SC Metro Area",72176,2631,mapped_stable_2020_2023,True
+394957,"Palm Bay, FL",97.0,2019,37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",57305,2633,mapped_stable_2020_2023,True
+394957,"Palm Bay, FL",97.0,2021,37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",65333,2802,mapped_stable_2020_2023,True
+394957,"Palm Bay, FL",97.0,2022,37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",75320,2772,mapped_stable_2020_2023,True
+394957,"Palm Bay, FL",97.0,2023,37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",78575,3530,mapped_stable_2020_2023,True
+394957,"Palm Bay, FL",97.0,2024,37340,"Palm Bay-Melbourne-Titusville, FL Metro Area",78196,2004,mapped_stable_2020_2023,True
+394711,"Jackson, MS",98.0,2019,27140,"Jackson, MS Metro Area",52426,1611,mapped_boundary_change_review,False
+394711,"Jackson, MS",98.0,2021,27140,"Jackson, MS Metro Area",54123,2383,mapped_boundary_change_review,False
+394711,"Jackson, MS",98.0,2022,27140,"Jackson, MS Metro Area",58064,2254,mapped_boundary_change_review,False
+394711,"Jackson, MS",98.0,2023,27140,"Jackson, MS Metro Area",58592,3154,mapped_boundary_change_review,False
+394711,"Jackson, MS",98.0,2024,27140,"Jackson, MS Metro Area",64835,2839,mapped_boundary_change_review,False
+394666,"Harrisburg, PA",99.0,2019,25420,"Harrisburg-Carlisle, PA Metro Area",67069,2137,mapped_stable_2020_2023,True
+394666,"Harrisburg, PA",99.0,2021,25420,"Harrisburg-Carlisle, PA Metro Area",73559,3187,mapped_stable_2020_2023,True
+394666,"Harrisburg, PA",99.0,2022,25420,"Harrisburg-Carlisle, PA Metro Area",73739,2199,mapped_stable_2020_2023,True
+394666,"Harrisburg, PA",99.0,2023,25420,"Harrisburg-Carlisle, PA Metro Area",76758,2155,mapped_stable_2020_2023,True
+394666,"Harrisburg, PA",99.0,2024,25420,"Harrisburg-Carlisle, PA Metro Area",80904,3035,mapped_stable_2020_2023,True
+395113,"Spokane, WA",100.0,2019,44060,"Spokane-Spokane Valley, WA Metro Area",59646,2170,mapped_stable_2020_2023,True
+395113,"Spokane, WA",100.0,2021,44060,"Spokane-Spokane Valley, WA Metro Area",65283,2533,mapped_stable_2020_2023,True
+395113,"Spokane, WA",100.0,2022,44060,"Spokane-Spokane Valley, WA Metro Area",68829,3079,mapped_stable_2020_2023,True
+395113,"Spokane, WA",100.0,2023,44060,"Spokane-Spokane Valley, WA Metro Area",72819,2651,mapped_stable_2020_2023,True
+395113,"Spokane, WA",100.0,2024,44060,"Spokane-Spokane Valley, WA Metro Area",84350,3751,mapped_stable_2020_2023,True
+395075,"Scranton, PA",101.0,2019,42540,"Scranton--Wilkes-Barre, PA Metro Area",54304,2294,mapped_stable_2020_2023,True
+395075,"Scranton, PA",101.0,2021,42540,"Scranton--Wilkes-Barre, PA Metro Area",61174,2011,mapped_stable_2020_2023,True
+395075,"Scranton, PA",101.0,2022,42540,"Scranton--Wilkes-Barre, PA Metro Area",60537,1838,mapped_stable_2020_2023,True
+395075,"Scranton, PA",101.0,2023,42540,"Scranton--Wilkes-Barre, PA Metro Area",58834,2457,mapped_stable_2020_2023,True
+395075,"Scranton, PA",101.0,2024,42540,"Scranton--Wilkes-Barre, PA Metro Area",68079,2911,mapped_stable_2020_2023,True
+394460,"Chattanooga, TN",102.0,2019,16860,"Chattanooga, TN-GA Metro Area",55366,2325,mapped_stable_2020_2023,True
+394460,"Chattanooga, TN",102.0,2021,16860,"Chattanooga, TN-GA Metro Area",62385,2423,mapped_stable_2020_2023,True
+394460,"Chattanooga, TN",102.0,2022,16860,"Chattanooga, TN-GA Metro Area",69018,3018,mapped_stable_2020_2023,True
+394460,"Chattanooga, TN",102.0,2023,16860,"Chattanooga, TN-GA Metro Area",68677,2820,mapped_stable_2020_2023,True
+394460,"Chattanooga, TN",102.0,2024,16860,"Chattanooga, TN-GA Metro Area",75076,2389,mapped_stable_2020_2023,True
+394871,"Modesto, CA",103.0,2019,33700,"Modesto, CA Metro Area",63037,2741,mapped_stable_2020_2023,True
+394871,"Modesto, CA",103.0,2021,33700,"Modesto, CA Metro Area",73982,2658,mapped_stable_2020_2023,True
+394871,"Modesto, CA",103.0,2022,33700,"Modesto, CA Metro Area",75886,2955,mapped_stable_2020_2023,True
+394871,"Modesto, CA",103.0,2023,33700,"Modesto, CA Metro Area",82758,3418,mapped_stable_2020_2023,True
+394871,"Modesto, CA",103.0,2024,33700,"Modesto, CA Metro Area",78673,4378,mapped_stable_2020_2023,True

@@ -1,0 +1,741 @@
+zillow_region_id,region_name,in_zhvi_top100,first_valid_month,last_valid_month,observed_months,missing_months,leading_missing_months,internal_missing_months,trailing_missing_months,pattern
+394297,"Aberdeen, SD",False,,,0,72,72,0,0,no_observations_in_study_period
+394298,"Aberdeen, WA",False,2022-06,2024-12,31,41,41,0,0,late_start
+394299,"Abilene, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394300,"Ada, OK",False,2022-08,2024-12,27,45,43,2,0,late_start+internal_gaps
+394302,"Adrian, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+394304,"Akron, OH",True,2019-01,2024-12,72,0,0,0,0,complete
+394305,"Alamogordo, NM",False,2022-05,2024-12,32,40,40,0,0,late_start
+394306,"Albany, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394307,"Albany, OR",False,2021-02,2024-12,46,26,25,1,0,late_start+internal_gaps
+394308,"Albany, NY",True,2019-01,2024-12,72,0,0,0,0,complete
+394309,"Albemarle, NC",False,2024-12,2024-12,1,71,71,0,0,late_start
+394310,"Albert Lea, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394311,"Albertville, AL",False,,,0,72,72,0,0,no_observations_in_study_period
+394312,"Albuquerque, NM",True,2019-01,2024-12,72,0,0,0,0,complete
+394314,"Alexandria, LA",False,2023-05,2024-12,20,52,52,0,0,late_start
+394315,"Alexandria, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394318,"Allentown, PA",True,2019-01,2024-12,72,0,0,0,0,complete
+394321,"Altoona, PA",False,2023-03,2024-12,22,50,50,0,0,late_start
+394322,"Altus, OK",False,,,0,72,72,0,0,no_observations_in_study_period
+394323,"Amarillo, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394324,"Americus, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394325,"Ames, IA",False,2019-01,2024-12,72,0,0,0,0,complete
+394326,"Amsterdam, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394327,"Anchorage, AK",False,2019-01,2024-12,72,0,0,0,0,complete
+394331,"Angola, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394332,"Ann Arbor, MI",False,2019-01,2024-12,72,0,0,0,0,complete
+394333,"Anniston, AL",False,2023-04,2024-12,21,51,51,0,0,late_start
+394334,"Appleton, WI",False,2022-01,2024-12,36,36,36,0,0,late_start
+394335,"Arcadia, FL",False,,,0,72,72,0,0,no_observations_in_study_period
+394336,"Ardmore, OK",False,2024-05,2024-12,8,64,64,0,0,late_start
+394338,"Asheville, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+394339,"Ashland, OH",False,2024-08,2024-12,5,67,67,0,0,late_start
+394340,"Ashtabula, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394341,"Astoria, OR",False,2023-05,2024-12,20,52,52,0,0,late_start
+394343,"Athens, OH",False,2023-04,2024-12,21,51,51,0,0,late_start
+394344,"Athens, TN",False,2023-05,2024-12,19,53,52,1,0,late_start+internal_gaps
+394345,"Athens, TX",False,2022-11,2024-12,26,46,46,0,0,late_start
+394346,"Athens, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394347,"Atlanta, GA",True,2019-01,2024-12,72,0,0,0,0,complete
+394348,"Atlantic City, NJ",False,2019-01,2024-12,72,0,0,0,0,complete
+394349,"Auburn, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394350,"Auburn, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394351,"Auburn, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394352,"Augusta, GA",True,2019-01,2024-12,72,0,0,0,0,complete
+394353,"Augusta, ME",False,2019-01,2024-12,72,0,0,0,0,complete
+394354,"Austin, MN",False,2023-01,2024-11,23,49,48,0,1,late_start+early_end
+394355,"Austin, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+394356,"Bainbridge, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394357,"Bakersfield, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+394358,"Baltimore, MD",True,2019-01,2024-12,72,0,0,0,0,complete
+394359,"Bangor, ME",False,2019-01,2024-12,72,0,0,0,0,complete
+394360,"Baraboo, WI",False,2024-01,2024-12,12,60,60,0,0,late_start
+394361,"Barnstable Town, MA",False,2019-03,2024-12,69,3,2,1,0,late_start+internal_gaps
+394362,"Barre, VT",False,2024-06,2024-12,7,65,65,0,0,late_start
+394363,"Bartlesville, OK",False,2023-02,2024-12,23,49,49,0,0,late_start
+394367,"Baton Rouge, LA",True,2019-01,2024-12,72,0,0,0,0,complete
+394368,"Battle Creek, MI",False,2022-04,2024-12,32,40,39,1,0,late_start+internal_gaps
+394369,"Bay City, MI",False,2022-05,2024-12,32,40,40,0,0,late_start
+394370,"Bay City, TX",False,2023-11,2024-12,14,58,58,0,0,late_start
+394371,"Beatrice, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+394372,"Beaumont, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394373,"Beaver Dam, WI",False,2024-03,2024-12,10,62,62,0,0,late_start
+394374,"Beckley, WV",False,2024-02,2024-12,11,61,61,0,0,late_start
+394375,"Bedford, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394376,"Beeville, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394377,"Bellefontaine, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394378,"Bellingham, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394379,"Bemidji, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394380,"Bend, OR",False,2019-01,2024-12,72,0,0,0,0,complete
+394382,"Bennington, VT",False,,,0,72,72,0,0,no_observations_in_study_period
+394383,"Berlin, NH",False,,,0,72,72,0,0,no_observations_in_study_period
+394385,"Big Spring, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394386,"Billings, MT",False,2019-01,2024-12,72,0,0,0,0,complete
+394387,"Binghamton, NY",False,2019-01,2024-12,72,0,0,0,0,complete
+394388,"Birmingham, AL",True,2019-01,2024-12,72,0,0,0,0,complete
+394390,"Bismarck, ND",False,2019-01,2024-12,72,0,0,0,0,complete
+394391,"Blackfoot, ID",False,2024-05,2024-12,8,64,64,0,0,late_start
+394392,"Blacksburg, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+394393,"Bloomington, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+394395,"Bloomsburg, PA",False,2022-02,2024-12,35,37,37,0,0,late_start
+394396,"Bluefield, WV",False,2023-05,2024-12,20,52,52,0,0,late_start
+394399,"Boise City, ID",True,2019-01,2024-12,72,0,0,0,0,complete
+394402,"Boone, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394403,"Borger, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394404,"Boston, MA",True,2019-01,2024-12,72,0,0,0,0,complete
+394405,"Boulder, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+394406,"Bowling Green, KY",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394407,"Bozeman, MT",False,2021-01,2024-12,48,24,24,0,0,late_start
+394410,"Brainerd, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394411,"Branson, MO",False,2023-05,2024-12,20,52,52,0,0,late_start
+394412,"Bremerton, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394413,"Brenham, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394415,"Bridgeport, CT",True,2019-01,2024-12,72,0,0,0,0,complete
+394419,"Brookings, SD",False,2022-10,2024-12,27,45,45,0,0,late_start
+394421,"Brownsville, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394423,"Brunswick, GA",False,2021-12,2024-12,37,35,35,0,0,late_start
+394424,"Bucyrus, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394425,"Buffalo, NY",True,2019-01,2024-12,72,0,0,0,0,complete
+394426,"Burley, ID",False,,,0,72,72,0,0,no_observations_in_study_period
+394427,"Burlington, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+394428,"Burlington, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+394429,"Burlington, VT",False,2019-01,2024-12,72,0,0,0,0,complete
+394430,"Butte, MT",False,2023-04,2024-12,21,51,51,0,0,late_start
+394432,"Calhoun, GA",False,2024-03,2024-12,9,63,62,1,0,late_start+internal_gaps
+394433,"Cambridge, MD",False,,,0,72,72,0,0,no_observations_in_study_period
+394434,"Cambridge, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394437,"Ca±on City, CO",False,2023-09,2024-12,16,56,56,0,0,late_start
+394439,"Canton, OH",False,2019-01,2024-12,72,0,0,0,0,complete
+394440,"Cape Coral, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394441,"Cape Girardeau, MO",False,2022-05,2024-12,31,41,40,1,0,late_start+internal_gaps
+394442,"Carbondale, IL",False,2019-01,2024-12,72,0,0,0,0,complete
+394443,"Carlsbad, NM",False,2024-02,2024-12,11,61,61,0,0,late_start
+394444,"Carson City, NV",False,2022-10,2024-12,27,45,45,0,0,late_start
+394445,"Casper, WY",False,2019-01,2024-12,72,0,0,0,0,complete
+394446,"Cedar City, UT",False,2022-03,2024-12,34,38,38,0,0,late_start
+394447,"Cedar Rapids, IA",False,2019-01,2024-12,72,0,0,0,0,complete
+394448,"Cedartown, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394452,"Centralia, WA",False,2023-05,2024-12,20,52,52,0,0,late_start
+394453,"Chambersburg, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+394454,"Champaign, IL",False,2019-01,2024-12,72,0,0,0,0,complete
+394455,"Charleston, WV",False,2019-01,2024-12,72,0,0,0,0,complete
+394456,"Charleston, IL",False,,,0,72,72,0,0,no_observations_in_study_period
+394457,"Charleston, SC",True,2019-01,2024-12,72,0,0,0,0,complete
+394458,"Charlotte, NC",True,2019-01,2024-12,72,0,0,0,0,complete
+394459,"Charlottesville, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+394460,"Chattanooga, TN",True,2019-01,2024-12,72,0,0,0,0,complete
+394462,"Cheyenne, WY",False,2019-01,2024-12,72,0,0,0,0,complete
+394463,"Chicago, IL",True,2019-01,2024-12,72,0,0,0,0,complete
+394464,"Chico, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+394465,"Chillicothe, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394466,"Cincinnati, OH",True,2019-01,2024-12,72,0,0,0,0,complete
+394469,"Clarksburg, WV",False,2021-08,2024-12,41,31,31,0,0,late_start
+394471,"Clarksville, TN",False,2019-01,2024-12,72,0,0,0,0,complete
+394472,"Clearlake, CA",False,2022-02,2024-12,34,38,37,1,0,late_start+internal_gaps
+394474,"Cleveland, TN",False,2020-11,2024-12,49,23,22,1,0,late_start+internal_gaps
+394475,"Cleveland, OH",True,2019-01,2024-12,72,0,0,0,0,complete
+394477,"Clinton, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+394478,"Clovis, NM",False,2022-01,2024-12,35,37,36,1,0,late_start+internal_gaps
+394480,"Coeur d'Alene, ID",False,2019-01,2024-12,72,0,0,0,0,complete
+394481,"Coffeyville, KS",False,,,0,72,72,0,0,no_observations_in_study_period
+394482,"Coldwater, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+394483,"College Station, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394484,"Colorado Springs, CO",True,2019-01,2024-12,72,0,0,0,0,complete
+394485,"Columbia, MO",False,2019-01,2024-12,72,0,0,0,0,complete
+394486,"Columbia, SC",True,2019-01,2024-12,72,0,0,0,0,complete
+394488,"Columbus, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394489,"Columbus, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+394490,"Columbus, MS",False,2023-08,2024-12,16,56,55,1,0,late_start+internal_gaps
+394491,"Columbus, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+394492,"Columbus, OH",True,2019-01,2024-12,72,0,0,0,0,complete
+394493,"Concord, NH",False,2022-02,2024-12,35,37,37,0,0,late_start
+394495,"Cookeville, TN",False,2021-09,2024-12,40,32,32,0,0,late_start
+394496,"Coos Bay, OR",False,2024-10,2024-12,3,69,69,0,0,late_start
+394500,"Cornelia, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394501,"Corning, NY",False,2024-01,2024-12,12,60,60,0,0,late_start
+394502,"Corpus Christi, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394503,"Corsicana, TX",False,2022-01,2024-12,36,36,36,0,0,late_start
+394504,"Cortland, NY",False,2023-02,2024-12,23,49,49,0,0,late_start
+394505,"Corvallis, OR",False,2019-01,2024-12,72,0,0,0,0,complete
+394507,"Crawfordsville, IN",False,2024-02,2024-12,11,61,61,0,0,late_start
+394508,"Crescent City, CA",False,,,0,72,72,0,0,no_observations_in_study_period
+394509,"Crossville, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394511,"Cullman, AL",False,2024-01,2024-12,12,60,60,0,0,late_start
+394513,"Cumberland, MD",False,2023-01,2024-12,23,49,48,1,0,late_start+internal_gaps
+394514,"Dallas, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+394515,"Dalton, GA",False,2023-11,2024-12,14,58,58,0,0,late_start
+394516,"Danville, IL",False,2022-07,2024-12,30,42,42,0,0,late_start
+394517,"Danville, KY",False,,,0,72,72,0,0,no_observations_in_study_period
+394518,"Danville, VA",False,2023-12,2024-12,13,59,59,0,0,late_start
+394519,"Daphne, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394520,"Davenport, IA",False,2019-01,2024-12,72,0,0,0,0,complete
+394522,"DeRidder, LA",False,,,0,72,72,0,0,no_observations_in_study_period
+394523,"Decatur, AL",False,2022-03,2024-12,34,38,38,0,0,late_start
+394524,"Decatur, IL",False,2023-01,2024-12,24,48,48,0,0,late_start
+394527,"Del Rio, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394528,"Deltona, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394530,"Denver, CO",True,2019-01,2024-12,72,0,0,0,0,complete
+394531,"Des Moines, IA",True,2019-01,2024-12,72,0,0,0,0,complete
+394532,"Detroit, MI",True,2019-01,2024-12,72,0,0,0,0,complete
+394533,"Dickinson, ND",False,,,0,72,72,0,0,no_observations_in_study_period
+394535,"Dixon, IL",False,,,0,72,72,0,0,no_observations_in_study_period
+394537,"Dothan, AL",False,2022-12,2024-12,24,48,47,1,0,late_start+internal_gaps
+394539,"Dover, DE",False,2019-01,2024-12,72,0,0,0,0,complete
+394540,"Dublin, GA",False,2024-07,2024-12,6,66,66,0,0,late_start
+394541,"DuBois, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394542,"Dubuque, IA",False,2021-12,2024-12,37,35,35,0,0,late_start
+394543,"Duluth, MN",False,2019-01,2024-12,72,0,0,0,0,complete
+394545,"Duncan, OK",False,,,0,72,72,0,0,no_observations_in_study_period
+394547,"Durango, CO",False,2021-01,2024-12,48,24,24,0,0,late_start
+394548,"Durant, OK",False,2024-04,2024-12,9,63,63,0,0,late_start
+394549,"Durham, NC",True,2019-01,2024-12,72,0,0,0,0,complete
+394550,"Dyersburg, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394551,"Eagle Pass, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394553,"East Stroudsburg, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+394554,"Easton, MD",False,,,0,72,72,0,0,no_observations_in_study_period
+394555,"Eau Claire, WI",False,2022-01,2024-12,36,36,36,0,0,late_start
+394556,"Edwards, CO",False,2023-01,2024-12,24,48,48,0,0,late_start
+394558,"El Campo, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394559,"El Centro, CA",False,2023-05,2024-12,20,52,52,0,0,late_start
+394561,"El Paso, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+394562,"Elizabeth City, NC",False,2022-07,2024-12,29,43,42,1,0,late_start+internal_gaps
+394563,"Elizabethtown, KY",False,2022-01,2024-12,36,36,36,0,0,late_start
+394565,"Elkhart, IN",False,2021-09,2024-12,39,33,32,1,0,late_start+internal_gaps
+394566,"Elko, NV",False,2024-07,2024-12,6,66,66,0,0,late_start
+394567,"Ellensburg, WA",False,2022-03,2024-12,34,38,38,0,0,late_start
+394568,"Elmira, NY",False,2024-05,2024-12,7,65,64,1,0,late_start+internal_gaps
+394569,"Emporia, KS",False,2023-10,2024-12,15,57,57,0,0,late_start
+394570,"Enid, OK",False,2022-05,2024-12,32,40,40,0,0,late_start
+394571,"Enterprise, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394572,"Erie, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+394576,"Eugene, OR",False,2019-01,2024-12,72,0,0,0,0,complete
+394577,"Eureka, CA",False,2022-04,2024-12,33,39,39,0,0,late_start
+394579,"Evansville, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+394580,"Fairbanks, AK",False,2021-05,2024-12,43,29,28,1,0,late_start+internal_gaps
+394582,"Fairmont, WV",False,2023-10,2024-12,13,59,57,2,0,late_start+internal_gaps
+394584,"Fallon, NV",False,,,0,72,72,0,0,no_observations_in_study_period
+394585,"Fargo, ND",False,2019-01,2024-12,72,0,0,0,0,complete
+394586,"Faribault, MN",False,2024-01,2024-12,12,60,60,0,0,late_start
+394587,"Farmington, MO",False,,,0,72,72,0,0,no_observations_in_study_period
+394588,"Farmington, NM",False,2023-04,2024-12,21,51,51,0,0,late_start
+394589,"Fayetteville, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+394590,"Fayetteville, AR",False,2019-01,2024-12,72,0,0,0,0,complete
+394591,"Fergus Falls, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394592,"Fernley, NV",False,2019-01,2024-12,72,0,0,0,0,complete
+394593,"Findlay, OH",False,2022-07,2024-12,30,42,42,0,0,late_start
+394595,"Flagstaff, AZ",False,2019-01,2024-12,72,0,0,0,0,complete
+394596,"Flint, MI",False,2019-01,2024-12,72,0,0,0,0,complete
+394597,"Florence, SC",False,2019-04,2024-12,69,3,3,0,0,late_start
+394598,"Florence, AL",False,2020-12,2024-12,49,23,23,0,0,late_start
+394599,"Fond du Lac, WI",False,2022-02,2024-12,33,39,37,2,0,late_start+internal_gaps
+394600,"Forest City, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394602,"Fort Collins, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+394603,"Fort Dodge, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+394604,"Fort Leonard Wood, MO",False,2023-04,2024-12,21,51,51,0,0,late_start
+394606,"Fort Morgan, CO",False,,,0,72,72,0,0,no_observations_in_study_period
+394608,"Fort Polk South, LA",False,2023-03,2024-12,22,50,50,0,0,late_start
+394609,"Fort Smith, AR",False,2019-01,2024-12,72,0,0,0,0,complete
+394612,"Fort Wayne, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+394613,"Frankfort, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394614,"Frankfort, KY",False,2020-08,2024-12,52,20,19,1,0,late_start+internal_gaps
+394615,"Fredericksburg, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394616,"Freeport, IL",False,2024-06,2024-12,7,65,65,0,0,late_start
+394617,"Fremont, NE",False,2024-02,2024-12,10,62,61,1,0,late_start+internal_gaps
+394619,"Fresno, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+394620,"Gadsden, AL",False,2024-07,2024-12,5,67,66,1,0,late_start+internal_gaps
+394621,"Gaffney, SC",False,2024-01,2024-11,11,61,60,0,1,late_start+early_end
+394622,"Gainesville, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394623,"Gainesville, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394624,"Gainesville, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394628,"Gardnerville Ranchos, NV",False,2023-01,2024-12,24,48,48,0,0,late_start
+394629,"Georgetown, SC",False,2024-04,2024-12,9,63,63,0,0,late_start
+394630,"Gettysburg, PA",False,2022-01,2024-12,33,39,36,3,0,late_start+internal_gaps
+394631,"Gillette, WY",False,2023-05,2024-12,20,52,52,0,0,late_start
+394632,"Glasgow, KY",False,,,0,72,72,0,0,no_observations_in_study_period
+394633,"Glens Falls, NY",False,2024-11,2024-12,2,70,70,0,0,late_start
+394634,"Gloversville, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394635,"Goldsboro, NC",False,2023-01,2024-12,24,48,48,0,0,late_start
+394637,"Grand Forks, ND",False,2019-01,2024-12,72,0,0,0,0,complete
+394638,"Grand Island, NE",False,2024-07,2024-12,6,66,66,0,0,late_start
+394639,"Grand Junction, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+394640,"Grand Rapids, MI",True,2019-01,2024-12,72,0,0,0,0,complete
+394641,"Grants Pass, OR",False,2022-11,2024-12,26,46,46,0,0,late_start
+394643,"Great Bend, KS",False,,,0,72,72,0,0,no_observations_in_study_period
+394644,"Great Falls, MT",False,2019-01,2024-12,72,0,0,0,0,complete
+394645,"Greeley, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+394646,"Green Bay, WI",False,2021-01,2024-12,48,24,24,0,0,late_start
+394647,"Greeneville, TN",False,2023-11,2024-12,14,58,58,0,0,late_start
+394648,"Greensboro, NC",True,2019-01,2024-12,72,0,0,0,0,complete
+394651,"Greenville, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+394653,"Greenville, SC",True,2019-01,2024-12,72,0,0,0,0,complete
+394655,"Greenwood, SC",False,2024-02,2024-12,11,61,61,0,0,late_start
+394658,"Gulfport, MS",False,2019-01,2024-12,72,0,0,0,0,complete
+394660,"Hagerstown, MD",False,2019-01,2024-12,72,0,0,0,0,complete
+394661,"Hammond, LA",False,2021-10,2024-12,38,34,33,1,0,late_start+internal_gaps
+394662,"Hanford, CA",False,2022-05,2024-12,32,40,40,0,0,late_start
+394666,"Harrisburg, PA",True,2019-01,2024-12,72,0,0,0,0,complete
+394668,"Harrisonburg, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+394669,"Hartford, CT",True,2019-01,2024-12,72,0,0,0,0,complete
+394670,"Hastings, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+394671,"Hattiesburg, MS",False,2022-01,2024-12,36,36,36,0,0,late_start
+394674,"Heber, UT",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394675,"Helena, MT",False,2023-04,2024-12,21,51,51,0,0,late_start
+394677,"Henderson, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394679,"Hickory, NC",False,2021-02,2024-12,47,25,25,0,0,late_start
+394680,"Hilo, HI",False,2021-08,2024-12,40,32,31,1,0,late_start+internal_gaps
+394681,"Hilton Head Island, SC",False,2019-01,2024-12,72,0,0,0,0,complete
+394682,"Hinesville, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394683,"Hobbs, NM",False,2023-04,2024-12,21,51,51,0,0,late_start
+394685,"Homosassa Springs, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394687,"Hood River, OR",False,,,0,72,72,0,0,no_observations_in_study_period
+394689,"Hot Springs, AR",False,2021-06,2024-12,43,29,29,0,0,late_start
+394690,"Houghton, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+394691,"Houma, LA",False,2022-04,2024-12,33,39,39,0,0,late_start
+394692,"Houston, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+394693,"Hudson, NY",False,2022-01,2024-12,36,36,36,0,0,late_start
+394695,"Huntingdon, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394696,"Huntington, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394697,"Huntington, WV",False,2019-01,2024-12,72,0,0,0,0,complete
+394698,"Huntsville, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394699,"Huntsville, TX",False,2022-11,2024-12,26,46,46,0,0,late_start
+394701,"Hutchinson, KS",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394702,"Hutchinson, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394703,"Idaho Falls, ID",False,2019-01,2024-12,72,0,0,0,0,complete
+394704,"Indiana, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394705,"Indianapolis, IN",True,2019-01,2024-12,72,0,0,0,0,complete
+394707,"Iowa City, IA",False,2019-01,2024-12,72,0,0,0,0,complete
+394709,"Ithaca, NY",False,2019-01,2024-12,72,0,0,0,0,complete
+394710,"Jackson, MI",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394711,"Jackson, MS",True,2019-01,2024-12,72,0,0,0,0,complete
+394712,"Jackson, TN",False,2021-11,2024-12,38,34,34,0,0,late_start
+394713,"Jackson, WY",False,2024-04,2024-12,9,63,63,0,0,late_start
+394714,"Jacksonville, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394716,"Jacksonville, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+394718,"Jamestown, ND",False,2022-11,2024-12,26,46,46,0,0,late_start
+394719,"Jamestown, NY",False,2024-04,2024-12,8,64,63,1,0,late_start+internal_gaps
+394720,"Janesville, WI",False,2022-01,2024-12,36,36,36,0,0,late_start
+394723,"Jefferson City, MO",False,2023-03,2024-12,21,51,50,1,0,late_start+internal_gaps
+394725,"Jesup, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394726,"Johnson City, TN",False,2019-01,2024-12,72,0,0,0,0,complete
+394727,"Johnstown, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+394728,"Jonesboro, AR",False,2019-01,2024-12,72,0,0,0,0,complete
+394729,"Joplin, MO",False,2021-11,2024-12,38,34,34,0,0,late_start
+394730,"Juneau, AK",False,,,0,72,72,0,0,no_observations_in_study_period
+394731,"Kahului, HI",False,2020-12,2024-12,49,23,23,0,0,late_start
+394732,"Kalamazoo, MI",False,2019-01,2024-12,72,0,0,0,0,complete
+394733,"Kalispell, MT",False,2022-01,2024-12,36,36,36,0,0,late_start
+394734,"Kankakee, IL",False,2021-03,2024-12,46,26,26,0,0,late_start
+394735,"Kansas City, MO",True,2019-01,2024-12,72,0,0,0,0,complete
+394736,"Kapaa, HI",False,,,0,72,72,0,0,no_observations_in_study_period
+394737,"Kearney, NE",False,2024-02,2024-12,11,61,61,0,0,late_start
+394738,"Keene, NH",False,2022-01,2024-12,36,36,36,0,0,late_start
+394741,"Kennewick, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394742,"Kerrville, TX",False,2023-03,2024-12,22,50,50,0,0,late_start
+394744,"Key West, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394745,"Kill Devil Hills, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394746,"Killeen, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394747,"Kingsport, TN",False,2021-12,2024-12,37,35,35,0,0,late_start
+394748,"Kingston, NY",False,2019-01,2024-12,72,0,0,0,0,complete
+394749,"Kingsville, TX",False,2024-08,2024-12,5,67,67,0,0,late_start
+394750,"Kinston, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394751,"Kirksville, MO",False,2023-08,2024-12,15,57,55,2,0,late_start+internal_gaps
+394752,"Klamath Falls, OR",False,2023-04,2024-12,21,51,51,0,0,late_start
+394753,"Knoxville, TN",True,2019-01,2024-12,72,0,0,0,0,complete
+394755,"Kokomo, IN",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394756,"La Crosse, WI",False,2021-12,2024-12,37,35,35,0,0,late_start
+394758,"La Grande, OR",False,2024-12,2024-12,1,71,71,0,0,late_start
+394759,"Laconia, NH",False,2023-03,2024-12,22,50,50,0,0,late_start
+394761,"Lafayette, LA",False,2019-01,2024-12,72,0,0,0,0,complete
+394762,"LaGrange, GA",False,2021-11,2024-12,37,35,34,1,0,late_start+internal_gaps
+394763,"Lake Charles, LA",False,2019-01,2024-12,70,2,0,2,0,internal_gaps
+394764,"Lake City, FL",False,2023-05,2024-12,19,53,52,1,0,late_start+internal_gaps
+394765,"Lake Havasu City, AZ",False,2019-01,2024-12,72,0,0,0,0,complete
+394766,"Lakeland, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394768,"Lancaster, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+394770,"Lansing, MI",False,2019-01,2024-12,72,0,0,0,0,complete
+394771,"Laramie, WY",False,2021-11,2024-12,38,34,34,0,0,late_start
+394772,"Laredo, TX",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394773,"Las Cruces, NM",False,2019-01,2024-12,72,0,0,0,0,complete
+394775,"Las Vegas, NV",True,2019-01,2024-12,72,0,0,0,0,complete
+394776,"Laurel, MS",False,,,0,72,72,0,0,no_observations_in_study_period
+394778,"Lawrence, KS",False,2019-01,2024-12,72,0,0,0,0,complete
+394779,"Lawrenceburg, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394780,"Lawton, OK",False,2019-01,2024-12,72,0,0,0,0,complete
+394781,"Lebanon, MO",False,,,0,72,72,0,0,no_observations_in_study_period
+394783,"Lebanon, PA",False,2021-01,2024-12,48,24,24,0,0,late_start
+394785,"Lewisburg, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394786,"Lewisburg, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394787,"Lewiston, ID",False,,,0,72,72,0,0,no_observations_in_study_period
+394788,"Lewiston, ME",False,2022-11,2024-12,25,47,46,1,0,late_start+internal_gaps
+394789,"Lewistown, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394792,"Lexington, KY",False,2019-01,2024-12,72,0,0,0,0,complete
+394794,"Lima, OH",False,2024-06,2024-12,7,65,65,0,0,late_start
+394796,"Lincoln, NE",False,2019-01,2024-12,72,0,0,0,0,complete
+394798,"Little Rock, AR",True,2019-01,2024-12,72,0,0,0,0,complete
+394799,"Lock Haven, PA",False,2023-05,2024-12,20,52,52,0,0,late_start
+394800,"Logan, UT",False,2022-02,2024-12,35,37,37,0,0,late_start
+394801,"Logansport, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394802,"London, KY",False,,,0,72,72,0,0,no_observations_in_study_period
+394803,"Longview, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394804,"Longview, WA",False,2022-02,2024-12,35,37,37,0,0,late_start
+394805,"Los Alamos, NM",False,,,0,72,72,0,0,no_observations_in_study_period
+394807,"Louisville, KY",True,2019-01,2024-12,72,0,0,0,0,complete
+394808,"Lubbock, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394809,"Lufkin, TX",False,2024-10,2024-12,3,69,69,0,0,late_start
+394810,"Lumberton, NC",False,2024-07,2024-11,4,68,66,1,1,late_start+internal_gaps+early_end
+394811,"Lynchburg, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+394813,"Macon, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+394814,"Madera, CA",False,2022-05,2024-12,32,40,40,0,0,late_start
+394815,"Madison, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394816,"Madison, WI",True,2019-01,2024-12,72,0,0,0,0,complete
+394820,"Manchester, NH",False,2019-01,2024-12,72,0,0,0,0,complete
+394821,"Manhattan, KS",False,2019-01,2024-12,72,0,0,0,0,complete
+394822,"Manitowoc, WI",False,,,0,72,72,0,0,no_observations_in_study_period
+394823,"Mankato, MN",False,2022-11,2024-12,26,46,46,0,0,late_start
+394824,"Mansfield, OH",False,2023-05,2024-12,20,52,52,0,0,late_start
+394826,"Marion, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394827,"Marion, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394829,"Marquette, MI",False,2023-10,2024-12,15,57,57,0,0,late_start
+394833,"Marshalltown, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+394836,"Martinsville, VA",False,,,0,72,72,0,0,no_observations_in_study_period
+394838,"Mason City, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+394842,"McAlester, OK",False,,,0,72,72,0,0,no_observations_in_study_period
+394843,"McAllen, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+394845,"McMinnville, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394847,"Meadville, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+394848,"Medford, OR",False,2019-01,2024-12,72,0,0,0,0,complete
+394849,"Memphis, TN",True,2019-01,2024-12,72,0,0,0,0,complete
+394850,"Menomonie, WI",False,2023-01,2024-12,24,48,48,0,0,late_start
+394851,"Merced, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+394852,"Meridian, MS",False,2024-04,2024-12,9,63,63,0,0,late_start
+394856,"Miami, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394857,"Michigan City, IN",False,2022-01,2024-12,35,37,36,1,0,late_start+internal_gaps
+394859,"Midland, MI",False,2022-04,2024-12,31,41,39,2,0,late_start+internal_gaps
+394860,"Midland, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394861,"Milledgeville, GA",False,2024-08,2024-12,4,68,67,1,0,late_start+internal_gaps
+394862,"Milwaukee, WI",True,2019-01,2024-12,72,0,0,0,0,complete
+394864,"Mineral Wells, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394865,"Minneapolis, MN",True,2019-01,2024-12,72,0,0,0,0,complete
+394866,"Minot, ND",False,2020-12,2024-12,49,23,23,0,0,late_start
+394867,"Missoula, MT",False,2019-01,2024-12,72,0,0,0,0,complete
+394870,"Mobile, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394871,"Modesto, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+394872,"Monroe, LA",False,2022-04,2024-12,33,39,39,0,0,late_start
+394873,"Monroe, MI",False,2021-07,2024-12,42,30,30,0,0,late_start
+394875,"Montgomery, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+394876,"Montrose, CO",False,2023-04,2024-12,21,51,51,0,0,late_start
+394877,"Morehead City, NC",False,2021-10,2024-12,39,33,33,0,0,late_start
+394879,"Morgantown, WV",False,2019-01,2024-12,72,0,0,0,0,complete
+394880,"Morristown, TN",False,2022-11,2024-12,26,46,46,0,0,late_start
+394881,"Moscow, ID",False,2024-01,2024-12,12,60,60,0,0,late_start
+394882,"Moses Lake, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394883,"Moultrie, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+394884,"Mount Airy, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394885,"Mount Pleasant, MI",False,2023-08,2024-12,16,56,55,1,0,late_start+internal_gaps
+394886,"Mount Pleasant, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394888,"Mount Vernon, IL",False,,,0,72,72,0,0,no_observations_in_study_period
+394889,"Mount Vernon, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394890,"Mount Vernon, WA",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394891,"Mountain Home, AR",False,,,0,72,72,0,0,no_observations_in_study_period
+394892,"Mountain Home, ID",False,2024-10,2024-11,2,70,69,0,1,late_start+early_end
+394893,"Muncie, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+394894,"Murray, KY",False,2024-11,2024-12,2,70,70,0,0,late_start
+394896,"Muskegon, MI",False,2021-06,2024-12,43,29,29,0,0,late_start
+394897,"Muskogee, OK",False,2022-10,2024-12,27,45,45,0,0,late_start
+394898,"Myrtle Beach, SC",False,2019-01,2024-12,72,0,0,0,0,complete
+394900,"Napa, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+394901,"Naples, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394902,"Nashville, TN",True,2019-01,2024-12,72,0,0,0,0,complete
+394905,"New Bern, NC",False,2021-05,2024-12,44,28,28,0,0,late_start
+394906,"New Castle, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394907,"New Castle, PA",False,2023-05,2024-12,20,52,52,0,0,late_start
+394908,"New Haven, CT",True,2019-01,2024-12,72,0,0,0,0,complete
+394910,"New Orleans, LA",True,2019-01,2024-12,72,0,0,0,0,complete
+394911,"New Philadelphia, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394913,"New York, NY",True,2019-01,2024-12,72,0,0,0,0,complete
+394917,"Niles, MI",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394918,"Nogales, AZ",False,,,0,72,72,0,0,no_observations_in_study_period
+394919,"Norfolk, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+394920,"North Platte, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+394922,"North Wilkesboro, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+394923,"Norwalk, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+394924,"Norwich, CT",False,2019-01,2024-12,72,0,0,0,0,complete
+394925,"Oak Harbor, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394927,"Ocala, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394928,"Ocean City, NJ",False,,,0,72,72,0,0,no_observations_in_study_period
+394930,"Odessa, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+394931,"Ogden, UT",True,2019-01,2024-12,72,0,0,0,0,complete
+394932,"Ogdensburg, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394935,"Oklahoma City, OK",True,2019-01,2024-12,72,0,0,0,0,complete
+394936,"Olean, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394937,"Olympia, WA",False,2019-01,2024-12,72,0,0,0,0,complete
+394938,"Omaha, NE",True,2019-01,2024-12,72,0,0,0,0,complete
+394939,"Oneonta, NY",False,2024-05,2024-12,8,64,64,0,0,late_start
+394940,"Ontario, OR",False,2024-08,2024-12,4,68,67,1,0,late_start+internal_gaps
+394941,"Opelousas, LA",False,,,0,72,72,0,0,no_observations_in_study_period
+394942,"Orangeburg, SC",False,2023-12,2024-12,13,59,59,0,0,late_start
+394943,"Orlando, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394944,"Oshkosh, WI",False,2019-01,2024-12,70,2,0,2,0,internal_gaps
+394948,"Owatonna, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+394949,"Owensboro, KY",False,2023-02,2024-12,23,49,49,0,0,late_start
+394951,"Oxford, MS",False,2021-10,2024-12,39,33,33,0,0,late_start
+394952,"Oxnard, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+394953,"Paducah, KY",False,2024-12,2024-12,1,71,71,0,0,late_start
+394954,"Pahrump, NV",False,2022-12,2024-12,24,48,47,1,0,late_start+internal_gaps
+394955,"Palatka, FL",False,2023-11,2024-12,14,58,58,0,0,late_start
+394956,"Palestine, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394957,"Palm Bay, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+394960,"Panama City, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394961,"Paragould, AR",False,2024-06,2024-12,7,65,65,0,0,late_start
+394962,"Paris, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+394963,"Paris, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+394964,"Parkersburg, WV",False,2023-03,2024-12,21,51,50,1,0,late_start+internal_gaps
+394967,"Payson, AZ",False,,,0,72,72,0,0,no_observations_in_study_period
+394971,"Pensacola, FL",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+394972,"Peoria, IL",False,2019-01,2024-12,72,0,0,0,0,complete
+394974,"Philadelphia, PA",True,2019-01,2024-12,72,0,0,0,0,complete
+394976,"Phoenix, AZ",True,2019-01,2024-12,72,0,0,0,0,complete
+394977,"Picayune, MS",False,,,0,72,72,0,0,no_observations_in_study_period
+394979,"Pierre, SD",False,,,0,72,72,0,0,no_observations_in_study_period
+394980,"Pine Bluff, AR",False,,,0,72,72,0,0,no_observations_in_study_period
+394981,"Pittsburg, KS",False,,,0,72,72,0,0,no_observations_in_study_period
+394982,"Pittsburgh, PA",True,2019-01,2024-12,72,0,0,0,0,complete
+394983,"Pittsfield, MA",False,2021-03,2024-12,45,27,26,1,0,late_start+internal_gaps
+394985,"Platteville, WI",False,,,0,72,72,0,0,no_observations_in_study_period
+394986,"Plattsburgh, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+394987,"Plymouth, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+394988,"Pocatello, ID",False,2022-01,2024-12,36,36,36,0,0,late_start
+394994,"Port Angeles, WA",False,2023-04,2024-12,21,51,51,0,0,late_start
+394995,"Port St. Lucie, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+394996,"Portales, NM",False,2023-05,2024-12,20,52,52,0,0,late_start
+394997,"Portland, ME",False,2019-01,2024-12,72,0,0,0,0,complete
+394998,"Portland, OR",True,2019-01,2024-12,72,0,0,0,0,complete
+395000,"Pottsville, PA",False,2022-05,2024-12,32,40,40,0,0,late_start
+395003,"Price, UT",False,,,0,72,72,0,0,no_observations_in_study_period
+395004,"Prineville, OR",False,2024-10,2024-12,3,69,69,0,0,late_start
+395005,"Providence, RI",True,2019-01,2024-12,72,0,0,0,0,complete
+395006,"Provo, UT",True,2019-01,2024-12,72,0,0,0,0,complete
+395007,"Pueblo, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+395008,"Pullman, WA",False,2022-08,2024-12,29,43,43,0,0,late_start
+395009,"Punta Gorda, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+395010,"Quincy, IL",False,2024-06,2024-12,7,65,65,0,0,late_start
+395011,"Racine, WI",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+395012,"Raleigh, NC",True,2019-01,2024-12,72,0,0,0,0,complete
+395013,"Rapid City, SD",False,2019-01,2024-12,72,0,0,0,0,complete
+395015,"Reading, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+395016,"Red Bluff, CA",False,2023-02,2024-12,23,49,49,0,0,late_start
+395017,"Red Wing, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+395018,"Redding, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395019,"Reno, NV",False,2019-01,2024-12,72,0,0,0,0,complete
+395020,"Rexburg, ID",False,2021-02,2024-12,47,25,25,0,0,late_start
+395021,"Richmond, IN",False,2022-12,2024-12,24,48,47,1,0,late_start+internal_gaps
+395022,"Richmond, VA",True,2019-01,2024-12,72,0,0,0,0,complete
+395023,"Richmond, KY",False,2019-01,2024-12,72,0,0,0,0,complete
+395025,"Riverside, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395026,"Riverton, WY",False,2024-03,2024-12,10,62,62,0,0,late_start
+395027,"Roanoke Rapids, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+395028,"Roanoke, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+395030,"Rochester, MN",False,2019-01,2024-12,72,0,0,0,0,complete
+395031,"Rochester, NY",True,2019-01,2024-12,72,0,0,0,0,complete
+395032,"Rock Springs, WY",False,2020-05,2024-12,54,18,16,2,0,late_start+internal_gaps
+395033,"Rockford, IL",False,2019-01,2024-12,72,0,0,0,0,complete
+395036,"Rocky Mount, NC",False,2022-02,2024-12,34,38,37,1,0,late_start+internal_gaps
+395037,"Rolla, MO",False,2023-02,2024-12,22,50,49,1,0,late_start+internal_gaps
+395038,"Rome, GA",False,2022-06,2024-12,31,41,41,0,0,late_start
+395039,"Roseburg, OR",False,2022-12,2024-12,25,47,47,0,0,late_start
+395040,"Roswell, NM",False,2022-05,2024-12,31,41,40,1,0,late_start+internal_gaps
+395042,"Russellville, AR",False,2023-02,2024-12,23,49,49,0,0,late_start
+395043,"Ruston, LA",False,2021-04,2024-12,44,28,27,1,0,late_start+internal_gaps
+395044,"Rutland, VT",False,,,0,72,72,0,0,no_observations_in_study_period
+395045,"Sacramento, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395046,"Safford, AZ",False,,,0,72,72,0,0,no_observations_in_study_period
+395047,"Saginaw, MI",False,2021-03,2024-12,46,26,26,0,0,late_start
+395048,"Salem, OR",False,2019-01,2024-12,72,0,0,0,0,complete
+395049,"Salina, KS",False,2023-05,2024-12,20,52,52,0,0,late_start
+395050,"Salinas, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395051,"Salisbury, MD",False,2019-01,2024-12,72,0,0,0,0,complete
+395053,"Salt Lake City, UT",True,2019-01,2024-12,72,0,0,0,0,complete
+395054,"San Angelo, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+395055,"San Antonio, TX",True,2019-01,2024-12,72,0,0,0,0,complete
+395056,"San Diego, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395057,"San Francisco, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395059,"San Jose, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395061,"San Luis Obispo, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395062,"Sandusky, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395063,"Sanford, NC",False,2023-06,2024-12,19,53,53,0,0,late_start
+395065,"Santa Cruz, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395066,"Santa Fe, NM",False,2019-01,2024-12,72,0,0,0,0,complete
+395068,"Santa Rosa, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395070,"Savannah, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+395071,"Sayre, PA",False,,,0,72,72,0,0,no_observations_in_study_period
+395072,"Scottsbluff, NE",False,,,0,72,72,0,0,no_observations_in_study_period
+395075,"Scranton, PA",True,2019-01,2024-12,72,0,0,0,0,complete
+395077,"Searcy, AR",False,2024-02,2024-12,11,61,61,0,0,late_start
+395078,"Seattle, WA",True,2019-01,2024-12,72,0,0,0,0,complete
+395079,"Sebastian, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+395080,"Sebring, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+395081,"Sedalia, MO",False,2024-06,2024-12,7,65,65,0,0,late_start
+395084,"Seneca Falls, NY",False,,,0,72,72,0,0,no_observations_in_study_period
+395085,"Seneca, SC",False,2023-03,2024-12,22,50,50,0,0,late_start
+395086,"Sevierville, TN",False,2023-07,2024-12,18,54,54,0,0,late_start
+395087,"Seymour, IN",False,,,0,72,72,0,0,no_observations_in_study_period
+395088,"Shawnee, OK",False,2023-03,2024-12,22,50,50,0,0,late_start
+395089,"Sheboygan, WI",False,2022-07,2024-12,29,43,42,1,0,late_start+internal_gaps
+395090,"Shelby, NC",False,2023-02,2024-12,23,49,49,0,0,late_start
+395091,"Shelbyville, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+395092,"Shelton, WA",False,2024-03,2024-12,10,62,62,0,0,late_start
+395093,"Sheridan, WY",False,,,0,72,72,0,0,no_observations_in_study_period
+395094,"Sherman, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+395095,"Show Low, AZ",False,,,0,72,72,0,0,no_observations_in_study_period
+395096,"Shreveport, LA",False,2019-01,2024-12,72,0,0,0,0,complete
+395097,"Sidney, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395098,"Sierra Vista, AZ",False,2021-12,2024-12,37,35,35,0,0,late_start
+395099,"Sikeston, MO",False,,,0,72,72,0,0,no_observations_in_study_period
+395102,"Sioux City, IA",False,2022-12,2024-12,25,47,47,0,0,late_start
+395103,"Sioux Falls, SD",False,2019-01,2024-12,72,0,0,0,0,complete
+395105,"Somerset, KY",False,,,0,72,72,0,0,no_observations_in_study_period
+395107,"South Bend, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+395109,"Spartanburg, SC",False,2019-01,2024-12,72,0,0,0,0,complete
+395110,"Spearfish, SD",False,,,0,72,72,0,0,no_observations_in_study_period
+395112,"Spirit Lake, IA",False,,,0,72,72,0,0,no_observations_in_study_period
+395113,"Spokane, WA",True,2019-01,2024-12,72,0,0,0,0,complete
+395114,"Springfield, IL",False,2019-01,2024-12,72,0,0,0,0,complete
+395115,"Springfield, MA",True,2019-01,2024-12,72,0,0,0,0,complete
+395116,"Springfield, MO",False,2019-01,2024-12,72,0,0,0,0,complete
+395117,"Springfield, OH",False,2022-05,2024-12,31,41,40,1,0,late_start+internal_gaps
+395118,"St. Cloud, MN",False,2019-01,2024-12,72,0,0,0,0,complete
+395119,"St. George, UT",False,2019-01,2024-12,72,0,0,0,0,complete
+395120,"St. Joseph, MO",False,2021-08,2024-12,41,31,31,0,0,late_start
+395121,"St. Louis, MO",True,2019-01,2024-12,72,0,0,0,0,complete
+395122,"St. Marys, GA",False,2022-05,2024-12,32,40,40,0,0,late_start
+395124,"Starkville, MS",False,2023-10,2024-12,15,57,57,0,0,late_start
+395125,"State College, PA",False,2019-03,2024-12,69,3,2,1,0,late_start+internal_gaps
+395126,"Statesboro, GA",False,2021-12,2024-12,37,35,35,0,0,late_start
+395128,"Staunton, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+395129,"Stephenville, TX",False,2023-03,2024-12,22,50,50,0,0,late_start
+395130,"Sterling, CO",False,,,0,72,72,0,0,no_observations_in_study_period
+395131,"Sterling, IL",False,,,0,72,72,0,0,no_observations_in_study_period
+395132,"Stevens Point, WI",False,2023-01,2024-12,24,48,48,0,0,late_start
+395133,"Stillwater, OK",False,2020-10,2024-12,51,21,21,0,0,late_start
+395134,"Stockton, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+395136,"Sturgis, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+395137,"Sulphur Springs, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+395139,"Sumter, SC",False,2019-01,2024-12,72,0,0,0,0,complete
+395140,"Sunbury, PA",False,2024-02,2024-12,11,61,61,0,0,late_start
+395141,"Susanville, CA",False,,,0,72,72,0,0,no_observations_in_study_period
+395143,"Syracuse, NY",True,2019-01,2024-12,72,0,0,0,0,complete
+395144,"Tahlequah, OK",False,2024-08,2024-12,5,67,67,0,0,late_start
+395145,"Talladega, AL",False,2023-01,2024-12,24,48,48,0,0,late_start
+395146,"Tallahassee, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+395148,"Tampa, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+395149,"Taos, NM",False,,,0,72,72,0,0,no_observations_in_study_period
+395151,"Terre Haute, IN",False,2021-01,2024-12,48,24,24,0,0,late_start
+395152,"Texarkana, TX",False,2021-11,2024-12,38,34,34,0,0,late_start
+395153,"The Villages, FL",False,2022-01,2024-12,36,36,36,0,0,late_start
+395155,"Thomasville, GA",False,2024-04,2024-12,9,63,63,0,0,late_start
+395160,"Toledo, OH",True,2019-01,2024-12,72,0,0,0,0,complete
+395161,"Topeka, KS",False,2019-01,2024-12,72,0,0,0,0,complete
+395162,"Torrington, CT",False,2019-01,2024-12,72,0,0,0,0,complete
+395163,"Traverse City, MI",False,2022-04,2024-12,33,39,39,0,0,late_start
+395164,"Trenton, NJ",False,2019-01,2024-12,72,0,0,0,0,complete
+395166,"Truckee, CA",False,2022-01,2024-12,36,36,36,0,0,late_start
+395167,"Tucson, AZ",True,2019-01,2024-12,72,0,0,0,0,complete
+395168,"Tullahoma, TN",False,2022-01,2024-12,36,36,36,0,0,late_start
+395169,"Tulsa, OK",True,2019-01,2024-12,72,0,0,0,0,complete
+395170,"Tupelo, MS",False,2021-12,2024-12,37,35,35,0,0,late_start
+395171,"Tuscaloosa, AL",False,2019-01,2024-12,72,0,0,0,0,complete
+395173,"Twin Falls, ID",False,2022-05,2024-12,32,40,40,0,0,late_start
+395174,"Tyler, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+395175,"Ukiah, CA",False,2024-07,2024-12,6,66,66,0,0,late_start
+395178,"Urbana, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395179,"Utica, NY",False,2021-05,2024-12,44,28,28,0,0,late_start
+395182,"Valdosta, GA",False,2020-04,2024-12,57,15,15,0,0,late_start
+395183,"Vallejo, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395187,"Vernal, UT",False,,,0,72,72,0,0,no_observations_in_study_period
+395190,"Victoria, TX",False,2022-03,2024-12,34,38,38,0,0,late_start
+395193,"Vineland, NJ",False,2023-11,2024-12,14,58,58,0,0,late_start
+395194,"Virginia Beach, VA",True,2019-01,2024-12,72,0,0,0,0,complete
+395195,"Visalia, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395197,"Waco, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+395198,"Wahpeton, ND",False,2024-10,2024-12,3,69,69,0,0,late_start
+395199,"Walla Walla, WA",False,2022-02,2024-12,35,37,37,0,0,late_start
+395201,"Wapakoneta, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395202,"Warner Robins, GA",False,2019-01,2024-12,72,0,0,0,0,complete
+395204,"Warrensburg, MO",False,2019-01,2024-12,72,0,0,0,0,complete
+395205,"Warsaw, IN",False,2022-12,2024-12,25,47,47,0,0,late_start
+395206,"Washington Court House, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395208,"Washington, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+395209,"Washington, DC",True,2019-01,2024-12,72,0,0,0,0,complete
+395210,"Waterloo, IA",False,2019-01,2024-12,72,0,0,0,0,complete
+395211,"Watertown, SD",False,,,0,72,72,0,0,no_observations_in_study_period
+395212,"Watertown, WI",False,2022-03,2024-12,32,40,38,2,0,late_start+internal_gaps
+395213,"Watertown, NY",False,2022-03,2024-12,34,38,38,0,0,late_start
+395215,"Wausau, WI",False,2022-02,2024-12,35,37,37,0,0,late_start
+395216,"Waycross, GA",False,,,0,72,72,0,0,no_observations_in_study_period
+395217,"Weirton, WV",False,2022-06,2024-12,31,41,41,0,0,late_start
+395218,"Wenatchee, WA",False,2021-03,2024-12,46,26,26,0,0,late_start
+395221,"Wheeling, WV",False,2019-01,2024-12,72,0,0,0,0,complete
+395222,"Whitewater, WI",False,2021-12,2024-12,36,36,35,1,0,late_start+internal_gaps
+395223,"Wichita Falls, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+395224,"Wichita, KS",True,2019-01,2024-12,72,0,0,0,0,complete
+395225,"Williamsport, PA",False,2023-05,2024-12,20,52,52,0,0,late_start
+395227,"Williston, ND",False,2020-11,2024-12,50,22,22,0,0,late_start
+395228,"Willmar, MN",False,,,0,72,72,0,0,no_observations_in_study_period
+395229,"Wilmington, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+395230,"Wilmington, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+395231,"Wilson, NC",False,2023-05,2024-12,18,54,52,2,0,late_start+internal_gaps
+395232,"Winchester, VA",False,2019-01,2024-12,72,0,0,0,0,complete
+395234,"Winona, MN",False,2022-07,2024-12,30,42,42,0,0,late_start
+395235,"Winston, NC",True,2019-01,2024-12,72,0,0,0,0,complete
+395237,"Wooster, OH",False,2022-06,2024-12,31,41,41,0,0,late_start
+395238,"Worcester, MA",True,2019-01,2024-12,72,0,0,0,0,complete
+395240,"Yakima, WA",False,2022-01,2024-12,36,36,36,0,0,late_start
+395241,"Yankton, SD",False,,,0,72,72,0,0,no_observations_in_study_period
+395244,"York, PA",False,2019-01,2024-12,72,0,0,0,0,complete
+395245,"Youngstown, OH",False,2019-01,2024-12,72,0,0,0,0,complete
+395246,"Yuba City, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+395247,"Yuma, AZ",False,2021-12,2024-12,37,35,35,0,0,late_start
+395248,"Zanesville, OH",False,2023-04,2024-12,21,51,51,0,0,late_start
+753865,"Bardstown, KY",False,,,0,72,72,0,0,no_observations_in_study_period
+753869,"Bloomington, IL",False,2019-01,2024-12,71,1,0,1,0,internal_gaps
+753871,"Breckenridge, CO",False,2024-02,2024-12,11,61,61,0,0,late_start
+753872,"California, MD",False,2019-01,2024-12,72,0,0,0,0,complete
+753875,"Crestview, FL",False,2019-01,2024-12,72,0,0,0,0,complete
+753877,"Cullowhee, NC",False,2023-12,2024-12,11,61,59,2,0,late_start+internal_gaps
+753878,"Dayton, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+753881,"Glenwood Springs, CO",False,2019-01,2024-12,72,0,0,0,0,complete
+753884,"Hailey, ID",False,,,0,72,72,0,0,no_observations_in_study_period
+753887,"Hermiston, OR",False,2022-11,2024-12,26,46,46,0,0,late_start
+753889,"Hillsdale, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+753890,"Holland, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+753893,"Jefferson, GA",False,2022-03,2024-12,34,38,38,0,0,late_start
+753895,"Lafayette, IN",False,2019-01,2024-12,72,0,0,0,0,complete
+753899,"Los Angeles, CA",True,2019-01,2024-12,72,0,0,0,0,complete
+753901,"Ludington, MI",False,,,0,72,72,0,0,no_observations_in_study_period
+753902,"Malvern, AR",False,,,0,72,72,0,0,no_observations_in_study_period
+753903,"Marietta, OH",False,,,0,72,72,0,0,no_observations_in_study_period
+753904,"Marion, NC",False,,,0,72,72,0,0,no_observations_in_study_period
+753905,"Newport, OR",False,2023-05,2024-12,19,53,52,1,0,late_start+internal_gaps
+753906,"North Port, FL",True,2019-01,2024-12,72,0,0,0,0,complete
+753911,"Ozark, AL",False,2023-04,2024-12,21,51,51,0,0,late_start
+753912,"Pinehurst, NC",False,2019-01,2024-12,72,0,0,0,0,complete
+753914,"Port Lavaca, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+753916,"Sandpoint, ID",False,,,0,72,72,0,0,no_observations_in_study_period
+753917,"Santa Maria, CA",False,2019-01,2024-12,72,0,0,0,0,complete
+753920,"Sonora, CA",False,2024-12,2024-12,1,71,71,0,0,late_start
+753921,"Steamboat Springs, CO",False,,,0,72,72,0,0,no_observations_in_study_period
+753923,"The Dalles, OR",False,,,0,72,72,0,0,no_observations_in_study_period
+753924,"Urban Honolulu, HI",True,2019-01,2024-12,72,0,0,0,0,complete
+753928,"Wisconsin Rapids, WI",False,2024-12,2024-12,1,71,71,0,0,late_start
+786252,"Bonham, TX",False,,,0,72,72,0,0,no_observations_in_study_period
+786253,"Brownsville, TN",False,,,0,72,72,0,0,no_observations_in_study_period
+786262,"Pella, IA",False,2024-03,2024-11,9,63,62,0,1,late_start+early_end
+845158,"Dayton, OH",False,2019-01,2024-12,72,0,0,0,0,complete
+845159,"Poughkeepsie, NY",False,2019-01,2024-12,70,2,0,2,0,internal_gaps
+845160,"Prescott Valley, AZ",False,2019-01,2024-12,72,0,0,0,0,complete
+845162,"Granbury, TX",False,2019-01,2024-12,72,0,0,0,0,complete
+845163,"Jasper, AL",False,2023-07,2024-12,18,54,54,0,0,late_start
+845164,"Lebanon, NH",False,2019-01,2024-12,72,0,0,0,0,complete
+845167,"Ottawa, IL",False,2024-06,2024-12,7,65,65,0,0,late_start
+845169,"Rockport, TX",False,,,0,72,72,0,0,no_observations_in_study_period

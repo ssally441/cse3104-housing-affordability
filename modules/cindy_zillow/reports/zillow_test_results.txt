@@ -1,0 +1,13 @@
+test_bad_numeric_and_nonfinite_rejected (test_zillow.ZillowTests.test_bad_numeric_and_nonfinite_rejected) ... ok
+test_changes_do_not_bridge_missing_months_or_regions (test_zillow.ZillowTests.test_changes_do_not_bridge_missing_months_or_regions) ... ok
+test_country_removed_2020_retained (test_zillow.ZillowTests.test_country_removed_2020_retained) ... ok
+test_duplicate_ids_rejected (test_zillow.ZillowTests.test_duplicate_ids_rejected) ... ok
+test_five_year_eligibility_does_not_require_2020 (test_zillow.ZillowTests.test_five_year_eligibility_does_not_require_2020) ... ok
+test_full_pipeline_outer_join_without_st_louis (test_zillow.ZillowTests.test_full_pipeline_outer_join_without_st_louis) ... ok
+test_missing_patterns_and_accounting (test_zillow.ZillowTests.test_missing_patterns_and_accounting) ... ok
+test_nine_excluded_ten_accepted_and_empty_year (test_zillow.ZillowTests.test_nine_excluded_ten_accepted_and_empty_year) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.125s
+
+OK

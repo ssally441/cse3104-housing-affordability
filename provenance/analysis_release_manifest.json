@@ -1,0 +1,701 @@
+{
+  "purpose": "Complete project through affordability metrics, exploratory analysis, reports, executed notebook, and local Streamlit dashboard.",
+  "sample_status": "provisional",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 54,
+      "sha256": "085c1a980983d67e730c4f298881e1ca1dd3018cf69fc61379302f6bb3e5eeae"
+    },
+    {
+      "path": "README.md",
+      "size": 8342,
+      "sha256": "c7fc71fa03a491af7e0c03fef428e22d8f4a3ad259578d6ced7b4beec409a3b2"
+    },
+    {
+      "path": "app/streamlit_app.py",
+      "size": 10718,
+      "sha256": "af19d2400591643c94b9e194c9e03da362437ce18246341bb8a2de7fecc2400b"
+    },
+    {
+      "path": "data/interim/mortgage_weekly_2019_2024.csv",
+      "size": 7535,
+      "sha256": "27d1c5eb6097b37dde78c6d5902244593cf7b211be2c67b3f1c9769fc8862b14"
+    },
+    {
+      "path": "data/processed/affordability_metrics_provisional100_5years.csv",
+      "size": 170689,
+      "sha256": "1ba7c729dcdb2fa71be576b4500723a7f0ec96bcf758c301b7fbd4b9f8523602"
+    },
+    {
+      "path": "data/processed/affordability_metrics_provisional100_6years.csv",
+      "size": 201082,
+      "sha256": "d7811aa1b675d66361a6295a3a2be2af9bb8dd9aecd8d86adc9375df45c7f79e"
+    },
+    {
+      "path": "data/processed/analysis_inputs_provisional100_5years.csv",
+      "size": 110594,
+      "sha256": "466416fe631d6d95bf427f513b2a16fd4289f1d88914bc14c1a889ab89357e1c"
+    },
+    {
+      "path": "data/processed/housing_affordability.sqlite",
+      "size": 3473408,
+      "sha256": "a57c9e3683d63c74acd78f0b2cc2171cbf0263edfd35227e67c2e23f8793aeb4"
+    },
+    {
+      "path": "data/processed/integrated_all_regions_2019_2024.csv",
+      "size": 1318969,
+      "sha256": "f9e9b3c141cc672dd9d81223889b8c19734ba170deeae3fd35c30c344d03e39b"
+    },
+    {
+      "path": "data/processed/mortgage_annual_2019_2024.csv",
+      "size": 727,
+      "sha256": "cd7f11f35c6da94b5a72bc007700ac55aa8c9557566ab3a1b493396bf463913a"
+    },
+    {
+      "path": "data/processed/selected_provisional100_6years.csv",
+      "size": 134460,
+      "sha256": "ae7ff3d4374e7375697e319bcca3fe4ee0207b074dbd69d5e364b34040954442"
+    },
+    {
+      "path": "data/raw/MORTGAGE30US.csv",
+      "size": 46979,
+      "sha256": "869ba44fd0e3633fcb57f0c782875e340b272b21895abb9f581c3f269a4d730c"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "size": 7389,
+      "sha256": "70641d121e912cba996f0cb6af8c1fd779a3d317cc8eb2c9c1ed3ee953c45de2"
+    },
+    {
+      "path": "docs/SALLY_HANDOFF.md",
+      "size": 4403,
+      "sha256": "e9f29bd9fb6f1e4996cf059b2ba67d6af0591467768efc58e290238cdd3292bd"
+    },
+    {
+      "path": "docs/TINA_HANDOFF.md",
+      "size": 4298,
+      "sha256": "dd39982fbb6b7d692ad90ad563adfcfd0c36b10dcb1e7fce6900568da2e96a55"
+    },
+    {
+      "path": "modules/cindy_zillow/CINDY_START_HERE.md",
+      "size": 6117,
+      "sha256": "0bf61d6c40aaeb33890d82e626743ef7b083eca7cc5e10a98986348c683a57ca"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_home_values_monthly_2019_2024.csv",
+      "size": 4126652,
+      "sha256": "77d08feb785cbb320b40be6b58987f8dade37c1f36eec966f83b7e38f49881c0"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_regions.csv",
+      "size": 76316,
+      "sha256": "77e21a015294b03ae687f16f4fc597f56dddec89a374b035cd2b911a07d8be6d"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_rents_monthly_2019_2024.csv",
+      "size": 2976117,
+      "sha256": "9d164986e461a72d4dbc2f1966767a4b9c664d79c9acf7c51536a2a086610354"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_sample_candidates.csv",
+      "size": 125239,
+      "sha256": "78427cb2180b8f34ae7deb066a4d565e033d5b90eae5f449eec94aad546b4b75"
+    },
+    {
+      "path": "modules/cindy_zillow/data/interim/zillow_top100_candidates_for_nick.csv",
+      "size": 11627,
+      "sha256": "1f3016b0ad3be3e9fe500ba041a328e88d23582c96f0e888c134038068da7ad4"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_fixed_top100_housing_5years.csv",
+      "size": 70072,
+      "sha256": "16685f8a3e9260012df88c4e0f34494df80787e70783757c8b7567063065604b"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_fixed_top100_housing_6years.csv",
+      "size": 91250,
+      "sha256": "ccce47d7ef0f5d20749f8c61b0fe3beb7cf9fba665b3ed7003dc0bb3757c4922"
+    },
+    {
+      "path": "modules/cindy_zillow/data/processed/zillow_housing_annual_2019_2024.csv",
+      "size": 464501,
+      "sha256": "68e289edc4354437ded0bf5a382b71fcefe4689f476ea317eef92eb79a3e0036"
+    },
+    {
+      "path": "modules/cindy_zillow/data/raw/zillow_metro_home_values_monthly.csv",
+      "size": 4491441,
+      "sha256": "f921b1a98ae8b14a58c50a8be28c2dbe1bc141af8b6afcf88acb5f0ebff3b8e7"
+    },
+    {
+      "path": "modules/cindy_zillow/data/raw/zillow_metro_rents_monthly.csv",
+      "size": 1075563,
+      "sha256": "1397d89685ad547c94771e6527fb58c5ff057e1c6c3c57b4637ff98de1f45c5a"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_annual_coverage.csv",
+      "size": 197,
+      "sha256": "3605cca17bb9f6156d03a0a6166dc96aec535c6f4d6fe2bbb891b2ac01a77691"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_cleaning_summary.json",
+      "size": 1790,
+      "sha256": "8b25a39d7e9480fe9432fe0137158ead5e21916ff02bde9ed8afd41f73b338f0"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_cleaning_summary.md",
+      "size": 4985,
+      "sha256": "594c6e7dcab9ceb135044a4839fc4742375406d86a2d212fd091d870c5fa43f8"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_coverage_sensitivity.csv",
+      "size": 92,
+      "sha256": "e9119fd953c6a98db5a1f1c24834c2e20251b53036a70e413fc65dfcd8436eab"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_deepening_report.md",
+      "size": 4426,
+      "sha256": "cfd006d882eea04ef5792fc81970e79fb6797a6984776e53255b7818e8c09cab"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_deepening_summary.json",
+      "size": 524,
+      "sha256": "a7e88551b0898dd4a8fe714012e9c0796ee4ae64ea21d440d63d15cfc1040951"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_extension_validation.json",
+      "size": 270,
+      "sha256": "67881f71cb00e8f6d1c93e7bb9ec393fe948f0ba0589c4c0539e681e730640de"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_metadata_conflicts.csv",
+      "size": 127,
+      "sha256": "efca416dc4bac69cddd74171da6d89a727aa97b5bf6f71a11e372926ac562791"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_missing_months_2019_2024.csv",
+      "size": 1094535,
+      "sha256": "51918959d76e5eb4b30ee7bf3813a8e76e36bcb4dff8d0a58cc91886f0726be2"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_monthly_change_review.csv",
+      "size": 7951,
+      "sha256": "460caff3ccc41186df2566aff69250345241d4a2c8f18dd1980f7b191f3b79f8"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_rent_missing_pattern_summary.csv",
+      "size": 228,
+      "sha256": "fcf4fdb600f4d80d76efcdf3c389694910b9f20ac0764ccfced062018302b700"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_rent_missing_patterns.csv",
+      "size": 51627,
+      "sha256": "16b11f99307ad16b5b1e6a05448c5976d525556d9c4457c4fa3dd7dd3d0954c9"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_sample_composition_comparison.csv",
+      "size": 917,
+      "sha256": "05919096efc0e2953d31f2db6a2f08f7e42c657c7a5ffaad5aada78803626bd5"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_san_jose_2022_monthly.csv",
+      "size": 840,
+      "sha256": "8c4d76ac4acb038154c850604528bdc10b41c14c0fdd2e75f56d461748bd1413"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_st_louis_verification.csv",
+      "size": 243,
+      "sha256": "afb44ad6a434de0b357e1069190e3cd521daf820a28ef0b8495782ab2546ba54"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_test_results.txt",
+      "size": 1034,
+      "sha256": "f6ad2d4a834b7c9555b1465706a3c57abeca4e15841adbaa581215ddce90522a"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_threshold_affected_regions.csv",
+      "size": 11002,
+      "sha256": "46dfd827ced3e40ffda577687cd72520db6c73d0eb854f388e0af42cc3de1a97"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_threshold_comparison.csv",
+      "size": 423,
+      "sha256": "a66318de345e410fbf2480b7842bd633f06be9f9abca9c05df42169701b3f3bd"
+    },
+    {
+      "path": "modules/cindy_zillow/reports/zillow_validation.json",
+      "size": 229,
+      "sha256": "53d0a630abe03c08a790be6a73c2dff90987be109afb26e35ad1f21f6fc87dbb"
+    },
+    {
+      "path": "modules/cindy_zillow/requirements-cindy.txt",
+      "size": 14,
+      "sha256": "c087bb35b1686831d32296b4c880c2f00062bbb52d688756f8e867bfa6867269"
+    },
+    {
+      "path": "modules/cindy_zillow/src/clean_zillow.py",
+      "size": 13600,
+      "sha256": "b92f6c54ac9e8acddd36f5a0257119bc2d201c418c171f3139dc0ad5b0173dd2"
+    },
+    {
+      "path": "modules/cindy_zillow/src/deepen_zillow.py",
+      "size": 13471,
+      "sha256": "87eebf19fd4d7341805e18fa65f382d9d12851ce4d0ec7d1aa4a506d72dd77b7"
+    },
+    {
+      "path": "modules/cindy_zillow/src/run_cindy_pipeline.py",
+      "size": 618,
+      "sha256": "258f9e63f3b71fa4dd70fac2a416706a4a098ca550133a50bd0b2a70794ceb9e"
+    },
+    {
+      "path": "modules/cindy_zillow/src/verify_extensions.py",
+      "size": 2628,
+      "sha256": "046fd7cb8a197a6e3747738aeaa4ddd15741d0b85f73be12cb2642628dea213a"
+    },
+    {
+      "path": "modules/cindy_zillow/src/verify_zillow.py",
+      "size": 2421,
+      "sha256": "f1051e641839728789fb562205f71c64060a7b4318ffe8f3dba3025480507336"
+    },
+    {
+      "path": "modules/cindy_zillow/tests/test_zillow.py",
+      "size": 4707,
+      "sha256": "94929008361521a8145af80e798cf2f7ae97e141c9ef42cb4e19724731b11d7f"
+    },
+    {
+      "path": "modules/nick_acs/README.md",
+      "size": 5739,
+      "sha256": "8dfac4e7769ece4df1fba7efeaaab97277634bb6766d863d34526262cdaf6efd"
+    },
+    {
+      "path": "modules/nick_acs/TEAM_HANDOFF_CN.md",
+      "size": 2923,
+      "sha256": "b8f34cfb2f2104781a0c276a36d18e252c951b17f004a1c452a67c46968c5751"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/geography_crosswalk.csv",
+      "size": 202167,
+      "sha256": "084ce500462f6b468fa82dfbd7336efd2733e199e3420569ccc4681763f3fb81"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/geography_crosswalk_top100.csv",
+      "size": 51501,
+      "sha256": "3b2ca66f1fdfba943cb8377a3f3b0b9a67e5bcb7b0f34407fa38faf13403a7f6"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/provisional_fixed100_stable_candidates.csv",
+      "size": 8974,
+      "sha256": "0678f0439252fe436500dd208990dbf72b8faefe0d33e62190bc9abb3f9b2f0c"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_regions.csv",
+      "size": 76316,
+      "sha256": "77e21a015294b03ae687f16f4fc597f56dddec89a374b035cd2b911a07d8be6d"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_sample_candidates.csv",
+      "size": 125239,
+      "sha256": "78427cb2180b8f34ae7deb066a4d565e033d5b90eae5f449eec94aad546b4b75"
+    },
+    {
+      "path": "modules/nick_acs/data/interim/zillow_top100_candidates_for_nick.csv",
+      "size": 11627,
+      "sha256": "1f3016b0ad3be3e9fe500ba041a328e88d23582c96f0e888c134038068da7ad4"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/income_annual_2019_2024.csv",
+      "size": 150045,
+      "sha256": "1baa2f272b5fc5fbadcc19682aac719e372b69ed0f1a7a7e5ea0b80f7a8f0ad5"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/provisional_fixed100_income_5years.csv",
+      "size": 54458,
+      "sha256": "95603fa9ebcc5af54c9138cf0a53851ecbd732e8b8cfbb61d95916382353e730"
+    },
+    {
+      "path": "modules/nick_acs/data/processed/top100_income_coverage.csv",
+      "size": 60175,
+      "sha256": "e8f239a02d6c993484c3868174e762f83daa1c5fc1840b686a318dc6c5f3f4f2"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/CountyCrossWalk_Zillow.csv",
+      "size": 229072,
+      "sha256": "ebfdad22e93ea0f5a5fc9bce89043a3a29947b922831872c2f09c3374524a355"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20191YR.csv",
+      "size": 1245779,
+      "sha256": "925ab62fa87c136815158a9cd4eea431fcd32da25765e6fbab9dd7e8ec2eac78"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20211YR.txt",
+      "size": 1044165,
+      "sha256": "f24e9ac0d255cf38d20c0c23ebed6b6874b181f462f417b522304047a03286ea"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20221YR.txt",
+      "size": 1059747,
+      "sha256": "f29667153e72ac95a5a76b87725cf1e509b53bd5611802432a04f06806e8b63f"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20231YR.txt",
+      "size": 1075332,
+      "sha256": "d0e8ca5b28243016f89cb20588675ff6ace83cac503cf0273ec3f2ee7f9fcb62"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/Geos20241YR.txt",
+      "size": 1065169,
+      "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acs23_cbsa20_cbsa23_natl.txt",
+      "size": 206293,
+      "sha256": "f6006889938e38df09c764938b1e2b0448a9c4d5054a50748875398eca629573"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2019-b19013.dat",
+      "size": 216722,
+      "sha256": "b80816f67e41358e8372eadbd789957a146dffdbc58d95ff73f287a2cc2c4860"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2021-b19013.dat",
+      "size": 217231,
+      "sha256": "fe172b34d6fa8272013a8f597ebcdbaa7c3ff0773ac01c5d22024a718bc10cd7"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2022-b19013.dat",
+      "size": 222034,
+      "sha256": "ff4318d2222fac54eddce6e7e0d8766335e292e08539c4bc3dbfaa453d5190c3"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2023-b19013.dat",
+      "size": 222333,
+      "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d"
+    },
+    {
+      "path": "modules/nick_acs/data/raw/acsdt1y2024-b19013.dat",
+      "size": 224344,
+      "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86"
+    },
+    {
+      "path": "modules/nick_acs/reports/nick_validation.json",
+      "size": 2460,
+      "sha256": "26cc05337434d94e72637b56fdcbc5f8e966d77e40bbdde5415e621ed752eac6"
+    },
+    {
+      "path": "modules/nick_acs/reports/unmatched_zillow_regions.csv",
+      "size": 24287,
+      "sha256": "a341759ae59a6e86259f7fee7531631eead95dbd7564a1937dd583331b3b5dcf"
+    },
+    {
+      "path": "modules/nick_acs/src/clean_acs.py",
+      "size": 14987,
+      "sha256": "0f5b62990ebd10855005aa53ef1808c2c006c24d3777dcfd615eede91d603ea6"
+    },
+    {
+      "path": "notebooks/analysis.ipynb",
+      "size": 605675,
+      "sha256": "7c544fe06b6bb2e3c29803361a8c17b4614e908088b74b9f049c6903fe7f541b"
+    },
+    {
+      "path": "provenance/original_contributor_manifest.json",
+      "size": 25109,
+      "sha256": "eb7d7da4ad3d89749d2d18803973e3cbecee24c01fe25e332edfcf2806003f28"
+    },
+    {
+      "path": "reports/analysis_report.pdf",
+      "size": 742754,
+      "sha256": "474d0814e7660704a56c2262212df6dcc489909d158e32797548c6cffb5f3795"
+    },
+    {
+      "path": "reports/analysis_summary.json",
+      "size": 5723,
+      "sha256": "3a1810688439974a7772d4eb2e6b76cd3eddde5c173b67ba39d15012c5255a76"
+    },
+    {
+      "path": "reports/cbsa_mapping_collisions.csv",
+      "size": 2065,
+      "sha256": "a1e5149b24ea7f29604ae66a2fcf71ffb9de4d94ac2aa9c9f38b7b2e74974098"
+    },
+    {
+      "path": "reports/dashboard_validation_results.json",
+      "size": 706,
+      "sha256": "39ae0c07130eedf0e0cbdd18924cdd47f4965c40b975751bb264e988d575abe4"
+    },
+    {
+      "path": "reports/data_quality_summary.csv",
+      "size": 380,
+      "sha256": "37efd517b23d3ae31e0f9773a60da6d5fef84793942c821b1c3f582b0db67f16"
+    },
+    {
+      "path": "reports/database_build_summary.json",
+      "size": 711,
+      "sha256": "830700d93719493b8c9c20190e3269d3e0a8441a10aecbe5f3b5596f15fd695a"
+    },
+    {
+      "path": "reports/figures/2024_top10_mortgage_payment_burden.html",
+      "size": 8346,
+      "sha256": "f7d963ae5fa4e00030d115a4f8b353713538ca10d4a95c145b1ae28b47aa4d78"
+    },
+    {
+      "path": "reports/figures/2024_top10_mortgage_payment_burden.png",
+      "size": 99234,
+      "sha256": "26ed2ecc8abd23f6dd05576620c2cb1485249220e45f414bce6d40e5db9224a1"
+    },
+    {
+      "path": "reports/figures/2024_top10_price_to_income_ratio.html",
+      "size": 8298,
+      "sha256": "5f1d1d61044f194f2d27089aba06023d01fe83cdc7f1bedff39896e7812946ee"
+    },
+    {
+      "path": "reports/figures/2024_top10_price_to_income_ratio.png",
+      "size": 87994,
+      "sha256": "362c09d061e048a65940406a260c93495ae97ffa567129e29440dc6370ef454f"
+    },
+    {
+      "path": "reports/figures/2024_top10_rent_to_income_ratio.html",
+      "size": 8314,
+      "sha256": "6d3fb864731a311e108d4dc371863211f0f502e614fd05ffc25d0608406d826d"
+    },
+    {
+      "path": "reports/figures/2024_top10_rent_to_income_ratio.png",
+      "size": 92219,
+      "sha256": "37cb93fea835d85fe8777023a32afe63bde3365b2175a999ae43b28420369362"
+    },
+    {
+      "path": "reports/figures/home_value_vs_income_growth.html",
+      "size": 14092,
+      "sha256": "e6f9cf194f36ffab228168748c288eadf6f12eda8c09cb893563c25cf9334c81"
+    },
+    {
+      "path": "reports/figures/home_value_vs_income_growth.png",
+      "size": 171638,
+      "sha256": "192e4f957e415f14b9dee0e25ce9faa1890eb629296bae1a23e0f1d523e7768f"
+    },
+    {
+      "path": "reports/figures/plotly.min.js",
+      "size": 4815814,
+      "sha256": "3b6e15d45dbb7fca5bd2094291e961ddc5472cd887009e6009a56dab668d721f"
+    },
+    {
+      "path": "reports/figures/rate_scenario_top10.png",
+      "size": 80545,
+      "sha256": "ff10742922a17987e6fd3252aa538bd84b6c993f32ac9e5fa1b334d5db2844ad"
+    },
+    {
+      "path": "reports/figures/selected_metro_trends.png",
+      "size": 168227,
+      "sha256": "e5e5a1c0135b945d13c18a4ca29db0dc1c81c8bfbc34db3f5c57b332cbb05116"
+    },
+    {
+      "path": "reports/fred_cleaning_summary.json",
+      "size": 2998,
+      "sha256": "e07b1824bf1761a222df5f852925676fc5baaad6f41c446459f6ece82e4e9eb7"
+    },
+    {
+      "path": "reports/metrics_summary.json",
+      "size": 761,
+      "sha256": "17ffcb165f46d3f157a6c4faea2cf9e1ce149c41d92aaa6ed1e8f87c88f0cddd"
+    },
+    {
+      "path": "reports/metrics_validation_results.json",
+      "size": 678,
+      "sha256": "46a41992f21ef76f9d1c511b6938ad9c3f34977bfd5a64fb12b94ced9f5773a5"
+    },
+    {
+      "path": "reports/progress_report.pdf",
+      "size": 3548,
+      "sha256": "59f55beb8694ae2082487e4ece02038d077724ad3f9629422bc11536f98c9378"
+    },
+    {
+      "path": "reports/reproducibility_check.json",
+      "size": 7572,
+      "sha256": "f5cfeafdd3b8d459a88bcd5847ee90a565aac90e5d9a18854133b3c267c0b1d0"
+    },
+    {
+      "path": "reports/run_logs/01_zillow.txt",
+      "size": 3804,
+      "sha256": "e3fa997beee3f29a70c85c087ccef845397f160d0afc9bbf330326e1831b32e1"
+    },
+    {
+      "path": "reports/run_logs/02_acs.txt",
+      "size": 1287,
+      "sha256": "bbef3a3c2bf73aa75eee5aad80c4652efdd67dd46158eaf8038cee5079487149"
+    },
+    {
+      "path": "reports/run_logs/03_fred.txt",
+      "size": 63,
+      "sha256": "8ded3888c48310d29e7ca166150cb62b9ddac0942f24b94f4251675199d5a8c8"
+    },
+    {
+      "path": "reports/run_logs/04_database.txt",
+      "size": 711,
+      "sha256": "830700d93719493b8c9c20190e3269d3e0a8441a10aecbe5f3b5596f15fd695a"
+    },
+    {
+      "path": "reports/run_logs/05_validation.txt",
+      "size": 1685,
+      "sha256": "442f33d7bb56be8a4ea923340b2a3828e90639b86fc11c8f6980ab6079191d6a"
+    },
+    {
+      "path": "reports/run_logs/06_integration_tests.txt",
+      "size": 2350,
+      "sha256": "285f9e1689fdbec040f5aab57623a547747b1f901f49183c2bb6fa171dced551"
+    },
+    {
+      "path": "reports/run_logs/07_metrics.txt",
+      "size": 761,
+      "sha256": "17ffcb165f46d3f157a6c4faea2cf9e1ce149c41d92aaa6ed1e8f87c88f0cddd"
+    },
+    {
+      "path": "reports/run_logs/08_analysis.txt",
+      "size": 5723,
+      "sha256": "3a1810688439974a7772d4eb2e6b76cd3eddde5c173b67ba39d15012c5255a76"
+    },
+    {
+      "path": "reports/run_logs/09_metric_validation.txt",
+      "size": 624,
+      "sha256": "67f912201ff2d335167c223bbc56730b2266f04c56376f1157e175b6eeaa614e"
+    },
+    {
+      "path": "reports/run_logs/10_reports.txt",
+      "size": 37,
+      "sha256": "c522216122c5c245bb422ac6fd4ca1d6f09efe2cea0c6d300d87d230c8bd90e0"
+    },
+    {
+      "path": "reports/run_logs/11_notebook.txt",
+      "size": 330,
+      "sha256": "306f9f8b3576d6494d581e8f87c83cc19d7a895300a5d17fc21349659021b768"
+    },
+    {
+      "path": "reports/run_logs/12_dashboard_validation.txt",
+      "size": 849,
+      "sha256": "19844fbd286e1d64c765976a66bd2c4a26d425a42064fd26903f94d10f1ac6dc"
+    },
+    {
+      "path": "reports/tables/2024_mortgage_payment_burden_ranking.csv",
+      "size": 5163,
+      "sha256": "903c8e091ce0d2cfdccdc1fc4e12b18bacb1ff332b8babaa98ade89116a75827"
+    },
+    {
+      "path": "reports/tables/2024_price_to_income_ratio_ranking.csv",
+      "size": 5042,
+      "sha256": "bd5cda59e72c0ab09530df53755d1a9f03918ff34124c50f8c7a53d3895d03ed"
+    },
+    {
+      "path": "reports/tables/2024_rent_to_income_ratio_ranking.csv",
+      "size": 5177,
+      "sha256": "fc3399a9367819728fec3e78494b630fabef8ed6a98c8ab54f44ade4463a8727"
+    },
+    {
+      "path": "reports/tables/endpoint_changes_2019_2024.csv",
+      "size": 38137,
+      "sha256": "f6bb171195bbb15177b3ca80b04397577b380d560b88f93b122f4bc70a0f44ae"
+    },
+    {
+      "path": "reports/tables/rate_scenario_2024_fixed_inputs.csv",
+      "size": 14811,
+      "sha256": "19619a496cb41cc266355929586d1267536edc45a8c6a54d4cb8b7d796d8fff7"
+    },
+    {
+      "path": "reports/tables/worsening_mortgage_payment_burden.csv",
+      "size": 7549,
+      "sha256": "81d8158d200a8ec62c80287189f14eb35fd7d247517710ee76c8f531d8dc09be"
+    },
+    {
+      "path": "reports/tables/worsening_price_to_income_ratio.csv",
+      "size": 7222,
+      "sha256": "2509344c71a563cd7ecc3806a559fafdfaa56af3562532d64ba93dce52aa5132"
+    },
+    {
+      "path": "reports/tables/worsening_rent_to_income_ratio.csv",
+      "size": 7659,
+      "sha256": "66672e0e7637691a88c5fffa69634eb9ebeb7c66c1bf3521de65a742540623bc"
+    },
+    {
+      "path": "reports/tables/yearly_sample_medians.csv",
+      "size": 467,
+      "sha256": "912718a5b4f0acbfe07afd4f14c534e1eceb601b4d32575ecf49e0e09e6b9c9a"
+    },
+    {
+      "path": "reports/validation_results.json",
+      "size": 1685,
+      "sha256": "442f33d7bb56be8a4ea923340b2a3828e90639b86fc11c8f6980ab6079191d6a"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 160,
+      "sha256": "93e5825f34f94afdacc5415ca7e3f63e65205069eccc153b34100a49e965c0b0"
+    },
+    {
+      "path": "run_pipeline.py",
+      "size": 2419,
+      "sha256": "03a65c5ca48920dc5a743872124106ddc80ffca1fc584e1d7352e3be43e1b2e1"
+    },
+    {
+      "path": "src/analyze.py",
+      "size": 10643,
+      "sha256": "51f825c11fd8b0dd3224f5b9c84297255addd2754188c6b3e91d0a950d662a39"
+    },
+    {
+      "path": "src/build_database.py",
+      "size": 18131,
+      "sha256": "a4a02c8066f757c31ece733d719c030997c28005728db60ca2616d060a862839"
+    },
+    {
+      "path": "src/build_report.py",
+      "size": 13539,
+      "sha256": "25f71fed0b3c552baa957dd1c11b66c040fa057a4c9a9328066bfc961ca83b93"
+    },
+    {
+      "path": "src/clean_fred.py",
+      "size": 4301,
+      "sha256": "3b97a0fd1c058149a4c771809ea3654672b69f44cd4ac54cfdfd5bc23767ef99"
+    },
+    {
+      "path": "src/common.py",
+      "size": 2288,
+      "sha256": "5b20a2e1449b43bc83c329b4feb1d2d2bc41197e89a5fa2bce5b751727aae1e8"
+    },
+    {
+      "path": "src/execute_notebook.py",
+      "size": 1110,
+      "sha256": "fffac1eebb702bb58d5d7582f11bd77c7cd1a5fd6a8fef5144f642b7caee4a5a"
+    },
+    {
+      "path": "src/metrics.py",
+      "size": 7280,
+      "sha256": "d6b90c1007ddba810ac01d1a1672395adcab8dbb19b61de0f839684c71a56652"
+    },
+    {
+      "path": "src/schema.sql",
+      "size": 5737,
+      "sha256": "96fbad0ceb3daff4c474ddec8f712c0d9e15d8aa7fe0d2c1640d04c56425ed4b"
+    },
+    {
+      "path": "src/validate.py",
+      "size": 9072,
+      "sha256": "ede0d944009d569735ed49b5273ffa0186095f8cf1ed436a7ce5302030266f3f"
+    },
+    {
+      "path": "src/validate_dashboard.py",
+      "size": 3680,
+      "sha256": "68720d0ece2f65f3d94952fb9839ee551cf799a216b5b253db9fefbaefc7894a"
+    },
+    {
+      "path": "src/validate_metrics.py",
+      "size": 5401,
+      "sha256": "56722518a4bae00878101963a82fefdc81c3c40e8d26e8bf8718e2713a7b0f27"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "size": 4651,
+      "sha256": "f15160f527dc43a5b5330c8292330997cfcf2449a58b445289e29b807d1bc25c"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "size": 2438,
+      "sha256": "3509097ad1781ac44d840c19ad337e4e6815b8b0087b42a7c8276a112d719219"
+    }
+  ]
+}

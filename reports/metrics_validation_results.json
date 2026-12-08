@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks_passed": 9,
+  "checks": [
+    "All 600 selected source keys retained",
+    "Annual-rent and down-payment units checked for every row",
+    "Every mortgage independently amortized over 360 payments",
+    "All three ratios checked against source inputs",
+    "All 2020 income-based indicators remain null",
+    "500-row analysis view and SQLite foreign keys checked",
+    "Every metric export field agrees with SQLite",
+    "All three 2024 rankings use correct values and descending order",
+    "Every fixed-2024-input rate scenario independently reconciled"
+  ],
+  "metric_rows": 500,
+  "null_2020_rows": 100,
+  "sample_status": "provisional"
+}

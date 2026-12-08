@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "candidate_rows": 907,
+  "fixed_five_year_rows": 500,
+  "fixed_regions": 100,
+  "checks": [
+    "candidate uniqueness",
+    "fixed membership and five-year coverage",
+    "missingness accounting",
+    "threshold row-count reconciliation"
+  ]
+}

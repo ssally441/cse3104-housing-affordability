@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "row_counts": {
+    "metro": 428,
+    "zillow_region": 907,
+    "geography_crosswalk": 806,
+    "income_annual": 1962,
+    "mortgage_annual": 6,
+    "provisional_sample": 100,
+    "unmatched_geography": 504,
+    "housing_annual": 5442,
+    "affordability": 5442,
+    "analysis_sample": 500
+  },
+  "housing_rows_before_mapping": 5442,
+  "housing_rows_after_mapping": 5442,
+  "housing_rows_after_income_and_rate_joins": 5442,
+  "mapping_collision_cbsa_year_groups": 42,
+  "mapping_collision_housing_rows": 86,
+  "analysis_sample_status": "provisional; geographic vintage review remains open",
+  "geography_finalized": false,
+  "database": "data/processed/housing_affordability.sqlite"
+}

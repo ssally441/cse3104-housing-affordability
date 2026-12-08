@@ -1,0 +1,505 @@
+zillow_region_id,zillow_name,reason
+394680,"Hilo, HI",no_2023_metro_successor
+394553,"East Stroudsburg, PA",no_2023_metro_successor
+395170,"Tupelo, MS",no_2023_metro_successor
+394493,"Concord, NH",no_2023_metro_successor
+394802,"London, KY",no_2023_metro_successor
+395000,"Pottsville, PA",no_2023_metro_successor
+394577,"Eureka, CA",no_2023_metro_successor
+394442,"Carbondale, IL",no_2023_metro_successor
+394719,"Jamestown, NY",no_2023_metro_successor
+394353,"Augusta, ME",no_2023_metro_successor
+394905,"New Bern, NC",no_2023_metro_successor
+753890,"Holland, MI",no_2023_metro_successor
+394810,"Lumberton, NC",no_2023_metro_successor
+394495,"Cookeville, TN",no_2023_metro_successor
+395039,"Roseburg, OR",no_2023_metro_successor
+394932,"Ogdensburg, NY",no_2023_metro_successor
+394396,"Bluefield, WV",no_2023_metro_successor
+395095,"Show Low, AZ",no_2023_metro_successor
+395023,"Richmond, KY",no_2023_metro_successor
+395168,"Tullahoma, TN",no_2023_metro_successor
+395222,"Whitewater, WI",no_2023_metro_successor
+394762,"LaGrange, GA",no_2023_metro_successor
+394733,"Kalispell, MT",no_2023_metro_successor
+394518,"Danville, VA",no_2023_metro_successor
+753915,"Salem, OH",no_2023_metro_successor
+395166,"Truckee, CA",no_2023_metro_successor
+394302,"Adrian, MI",no_2023_metro_successor
+395090,"Shelby, NC",no_2023_metro_successor
+394852,"Meridian, MS",no_2023_metro_successor
+395086,"Sevierville, TN",no_2023_metro_successor
+394882,"Moses Lake, WA",no_2023_metro_successor
+394311,"Albertville, AL",no_2023_metro_successor
+394410,"Brainerd, MN",no_2023_metro_successor
+394513,"Cumberland, MD",no_2023_metro_successor
+394501,"Corning, NY",no_2023_metro_successor
+395140,"Sunbury, PA",no_2023_metro_successor
+395175,"Ukiah, CA",no_2023_metro_successor
+753887,"Hermiston, OR",no_2023_metro_successor
+394469,"Clarksburg, WV",no_2023_metro_successor
+394373,"Beaver Dam, WI",no_2023_metro_successor
+394980,"Pine Bluff, AR",no_2023_metro_successor
+394511,"Cullman, AL",no_2023_metro_successor
+394809,"Lufkin, TX",no_2023_metro_successor
+395248,"Zanesville, OH",no_2023_metro_successor
+394925,"Oak Harbor, WA",no_2023_metro_successor
+394942,"Orangeburg, SC",no_2023_metro_successor
+395212,"Watertown, WI",no_2023_metro_successor
+394847,"Meadville, PA",no_2023_metro_successor
+394776,"Laurel, MS",no_2023_metro_successor
+395042,"Russellville, AR",no_2023_metro_successor
+394704,"Indiana, PA",no_2023_metro_successor
+394941,"Opelousas, LA",no_2023_metro_successor
+394744,"Key West, FL",no_2023_metro_successor
+395145,"Talladega, AL",no_2023_metro_successor
+395133,"Stillwater, OK",no_2023_metro_successor
+394345,"Athens, TX",no_2023_metro_successor
+394452,"Centralia, WA",no_2023_metro_successor
+394822,"Manitowoc, WI",no_2023_metro_successor
+395205,"Warsaw, IN",no_2023_metro_successor
+394986,"Plattsburgh, NY",no_2023_metro_successor
+395126,"Statesboro, GA",no_2023_metro_successor
+395231,"Wilson, NC",no_2023_metro_successor
+753881,"Glenwood Springs, CO",no_2023_metro_successor
+394936,"Olean, NY",no_2023_metro_successor
+394465,"Chillicothe, OH",no_2023_metro_successor
+395077,"Searcy, AR",no_2023_metro_successor
+394994,"Port Angeles, WA",no_2023_metro_successor
+394350,"Auburn, NY",no_2023_metro_successor
+394699,"Huntsville, TX",no_2023_metro_successor
+394738,"Keene, NH",no_2023_metro_successor
+394674,"Heber, UT",no_2023_metro_successor
+395010,"Quincy, IL",no_2023_metro_successor
+394593,"Findlay, OH",no_2023_metro_successor
+394614,"Frankfort, KY",no_2023_metro_successor
+394516,"Danville, IL",no_2023_metro_successor
+394298,"Aberdeen, WA",no_2023_metro_successor
+394999,"Portsmouth, OH",no_2023_metro_successor
+395106,"Somerset, PA",no_2023_metro_successor
+753928,"Wisconsin Rapids, WI",no_2023_metro_successor
+394736,"Kapaa, HI",no_2023_metro_successor
+394955,"Palatka, FL",no_2023_metro_successor
+394626,"Gallup, NM",no_2023_metro_successor
+394683,"Hobbs, NM",no_2023_metro_successor
+395088,"Shawnee, OK",no_2023_metro_successor
+394884,"Mount Airy, NC",no_2023_metro_successor
+395132,"Stevens Point, WI",no_2023_metro_successor
+394647,"Greeneville, TN",no_2023_metro_successor
+394655,"Greenwood, SC",no_2023_metro_successor
+394764,"Lake City, FL",no_2023_metro_successor
+394752,"Klamath Falls, OR",no_2023_metro_successor
+394877,"Morehead City, NC",no_2023_metro_successor
+394305,"Alamogordo, NM",no_2023_metro_successor
+395027,"Roanoke Rapids, NC",no_2023_metro_successor
+394587,"Farmington, MO",no_2023_metro_successor
+394897,"Muskogee, OK",no_2023_metro_successor
+394826,"Marion, IN",no_2023_metro_successor
+394586,"Faribault, MN",no_2023_metro_successor
+395021,"Richmond, IN",no_2023_metro_successor
+394829,"Marquette, MI",no_2023_metro_successor
+394922,"North Wilkesboro, NC",no_2023_metro_successor
+394885,"Mount Pleasant, MI",no_2023_metro_successor
+395024,"Rio Grande City, TX",no_2023_metro_successor
+394827,"Marion, OH",no_2023_metro_successor
+394360,"Baraboo, WI",no_2023_metro_successor
+395016,"Red Bluff, CA",no_2023_metro_successor
+394825,"Marinette, WI",no_2023_metro_successor
+395040,"Roswell, NM",no_2023_metro_successor
+395092,"Shelton, WA",no_2023_metro_successor
+394540,"Dublin, GA",no_2023_metro_successor
+394899,"Nacogdoches, TX",no_2023_metro_successor
+395105,"Somerset, KY",no_2023_metro_successor
+394496,"Coos Bay, OR",no_2023_metro_successor
+394600,"Forest City, NC",no_2023_metro_successor
+394836,"Martinsville, VA",no_2023_metro_successor
+395020,"Rexburg, ID",no_2023_metro_successor
+394759,"Laconia, NH",no_2023_metro_successor
+394343,"Athens, OH",no_2023_metro_successor
+395063,"Sanford, NC",no_2023_metro_successor
+394889,"Mount Vernon, OH",no_2023_metro_successor
+394309,"Albemarle, NC",no_2023_metro_successor
+394701,"Hutchinson, KS",no_2023_metro_successor
+394693,"Hudson, NY",no_2023_metro_successor
+395124,"Starkville, MS",no_2023_metro_successor
+394443,"Carlsbad, NM",no_2023_metro_successor
+394631,"Gillette, WY",no_2023_metro_successor
+395136,"Sturgis, MI",no_2023_metro_successor
+395044,"Rutland, VT",no_2023_metro_successor
+394509,"Crossville, TN",no_2023_metro_successor
+395071,"Sayre, PA",no_2023_metro_successor
+395049,"Salina, KS",no_2023_metro_successor
+753903,"Marietta, OH",no_2023_metro_successor
+394591,"Fergus Falls, MN",no_2023_metro_successor
+394618,"Fremont, OH",no_2023_metro_successor
+394939,"Oneonta, NY",no_2023_metro_successor
+394490,"Columbus, MS",no_2023_metro_successor
+394923,"Norwalk, OH",no_2023_metro_successor
+394365,"Batavia, NY",no_2023_metro_successor
+394336,"Ardmore, OK",no_2023_metro_successor
+394956,"Palestine, TX",no_2023_metro_successor
+394605,"Fort Madison, IA",no_2023_metro_successor
+394456,"Charleston, IL",no_2023_metro_successor
+394432,"Calhoun, GA",no_2023_metro_successor
+753877,"Cullowhee, NC",no_2023_metro_successor
+394737,"Kearney, NE",no_2023_metro_successor
+394582,"Fairmont, WV",no_2023_metro_successor
+394940,"Ontario, OR",no_2023_metro_successor
+394621,"Gaffney, SC",no_2023_metro_successor
+394977,"Picayune, MS",no_2023_metro_successor
+395131,"Sterling, IL",no_2023_metro_successor
+394446,"Cedar City, UT",no_2023_metro_successor
+395216,"Waycross, GA",no_2023_metro_successor
+394951,"Oxford, MS",no_2023_metro_successor
+394721,"Jasper, IN",no_2023_metro_successor
+394556,"Edwards, CO",no_2023_metro_successor
+394547,"Durango, CO",no_2023_metro_successor
+394750,"Kinston, NC",no_2023_metro_successor
+753920,"Sonora, CA",no_2023_metro_successor
+395157,"Tiffin, OH",no_2023_metro_successor
+394366,"Batesville, AR",no_2023_metro_successor
+394989,"Point Pleasant, WV",no_2023_metro_successor
+394566,"Elko, NV",no_2023_metro_successor
+394517,"Danville, KY",no_2023_metro_successor
+394632,"Glasgow, KY",no_2023_metro_successor
+395122,"St. Marys, GA",no_2023_metro_successor
+394402,"Boone, NC",no_2023_metro_successor
+395204,"Warrensburg, MO",no_2023_metro_successor
+394634,"Gloversville, NY",no_2023_metro_successor
+394604,"Fort Leonard Wood, MO",no_2023_metro_successor
+394993,"Poplar Bluff, MO",no_2023_metro_successor
+394562,"Elizabeth City, NC",no_2023_metro_successor
+394967,"Payson, AZ",no_2023_metro_successor
+394344,"Athens, TN",no_2023_metro_successor
+394571,"Enterprise, AL",no_2023_metro_successor
+394339,"Ashland, OH",no_2023_metro_successor
+395073,"Scottsboro, AL",no_2023_metro_successor
+394861,"Milledgeville, GA",no_2023_metro_successor
+394742,"Kerrville, TX",no_2023_metro_successor
+394363,"Bartlesville, OK",no_2023_metro_successor
+394985,"Platteville, WI",no_2023_metro_successor
+394503,"Corsicana, TX",no_2023_metro_successor
+394652,"Greenville, OH",no_2023_metro_successor
+395029,"Rochelle, IL",no_2023_metro_successor
+394538,"Douglas, GA",no_2023_metro_successor
+394933,"Oil City, PA",no_2023_metro_successor
+394838,"Mason City, IA",no_2023_metro_successor
+394717,"Jacksonville, TX",no_2023_metro_successor
+394625,"Galesburg, IL",no_2023_metro_successor
+394954,"Pahrump, NV",no_2023_metro_successor
+394963,"Paris, TX",no_2023_metro_successor
+395234,"Winona, MN",no_2023_metro_successor
+753905,"Newport, OR",no_2023_metro_successor
+394878,"Morgan City, LA",no_2023_metro_successor
+395091,"Shelbyville, TN",no_2023_metro_successor
+394326,"Amsterdam, NY",no_2023_metro_successor
+753911,"Ozark, AL",no_2023_metro_successor
+394316,"Alice, TX",no_2023_metro_successor
+394628,"Gardnerville Ranchos, NV",no_2023_metro_successor
+394608,"Fort Polk South, LA",no_2023_metro_successor
+394903,"Natchez, MS",no_2023_metro_successor
+394906,"New Castle, IN",no_2023_metro_successor
+394478,"Clovis, NM",no_2023_metro_successor
+394919,"Norfolk, NE",no_2023_metro_successor
+394431,"Cadillac, MI",no_2023_metro_successor
+395043,"Ruston, LA",no_2023_metro_successor
+395097,"Sidney, OH",no_2023_metro_successor
+395008,"Pullman, WA",no_2023_metro_successor
+394819,"Malone, NY",no_2023_metro_successor
+394527,"Del Rio, TX",no_2023_metro_successor
+394391,"Blackfoot, ID",no_2023_metro_successor
+394918,"Nogales, AZ",no_2023_metro_successor
+395144,"Tahlequah, OK",no_2023_metro_successor
+394739,"Kendallville, IN",no_2023_metro_successor
+394876,"Montrose, CO",no_2023_metro_successor
+394504,"Cortland, NY",no_2023_metro_successor
+394887,"Mount Sterling, KY",no_2023_metro_successor
+394477,"Clinton, IA",no_2023_metro_successor
+753916,"Sandpoint, ID",no_2023_metro_successor
+395201,"Wapakoneta, OH",no_2023_metro_successor
+394987,"Plymouth, IN",no_2023_metro_successor
+394789,"Lewistown, PA",no_2023_metro_successor
+394379,"Bemidji, MN",no_2023_metro_successor
+394377,"Bellefontaine, OH",no_2023_metro_successor
+395087,"Seymour, IN",no_2023_metro_successor
+394426,"Burley, ID",no_2023_metro_successor
+394548,"Durant, OK",no_2023_metro_successor
+394883,"Moultrie, GA",no_2023_metro_successor
+394398,"Bogalusa, LA",no_2023_metro_successor
+394500,"Cornelia, GA",no_2023_metro_successor
+753889,"Hillsdale, MI",no_2023_metro_successor
+395155,"Thomasville, GA",no_2023_metro_successor
+394961,"Paragould, AR",no_2023_metro_successor
+394650,"Greenville, MS",no_2023_metro_successor
+394427,"Burlington, IA",no_2023_metro_successor
+394817,"Madisonville, KY",no_2023_metro_successor
+394850,"Menomonie, WI",no_2023_metro_successor
+753918,"Shawano, WI",no_2023_metro_successor
+395189,"Vicksburg, MS",no_2023_metro_successor
+394375,"Bedford, IN",no_2023_metro_successor
+395208,"Washington, NC",no_2023_metro_successor
+394616,"Freeport, IL",no_2023_metro_successor
+394667,"Harrison, AR",no_2023_metro_successor
+395037,"Rolla, MO",no_2023_metro_successor
+394482,"Coldwater, MI",no_2023_metro_successor
+753904,"Marion, NC",no_2023_metro_successor
+394695,"Huntingdon, PA",no_2023_metro_successor
+394567,"Ellensburg, WA",no_2023_metro_successor
+394990,"Ponca City, OK",no_2023_metro_successor
+394779,"Lawrenceburg, TN",no_2023_metro_successor
+394842,"McAlester, OK",no_2023_metro_successor
+394886,"Mount Pleasant, TX",no_2023_metro_successor
+395228,"Willmar, MN",no_2023_metro_successor
+395034,"Rockingham, NC",no_2023_metro_successor
+394895,"Muscatine, IA",no_2023_metro_successor
+394785,"Lewisburg, PA",no_2023_metro_successor
+394349,"Auburn, IN",no_2023_metro_successor
+394545,"Duncan, OK",no_2023_metro_successor
+395081,"Sedalia, MO",no_2023_metro_successor
+394448,"Cedartown, GA",no_2023_metro_successor
+394677,"Henderson, NC",no_2023_metro_successor
+394297,"Aberdeen, SD",no_2023_metro_successor
+395032,"Rock Springs, WY",no_2023_metro_successor
+394627,"Garden City, KS",no_2023_metro_successor
+395129,"Stephenville, TX",no_2023_metro_successor
+394449,"Celina, OH",no_2023_metro_successor
+395230,"Wilmington, OH",no_2023_metro_successor
+394424,"Bucyrus, OH",no_2023_metro_successor
+394319,"Alma, MI",no_2023_metro_successor
+394558,"El Campo, TX",no_2023_metro_successor
+394891,"Mountain Home, AR",no_2023_metro_successor
+394624,"Gainesville, TX",no_2023_metro_successor
+395158,"Tifton, GA",no_2023_metro_successor
+394397,"Blytheville, AR",no_2023_metro_successor
+394845,"McMinnville, TN",no_2023_metro_successor
+394341,"Astoria, OR",no_2023_metro_successor
+394409,"Bradford, PA",no_2023_metro_successor
+394574,"Espa±ola, NM",no_2023_metro_successor
+394844,"McComb, MS",no_2023_metro_successor
+753866,"Big Stone Gap, VA",no_2023_metro_successor
+394833,"Marshalltown, IA",no_2023_metro_successor
+394384,"Big Rapids, MI",no_2023_metro_successor
+394354,"Austin, MN",no_2023_metro_successor
+395082,"Selinsgrove, PA",no_2023_metro_successor
+395219,"West Plains, MO",no_2023_metro_successor
+394934,"Okeechobee, FL",no_2023_metro_successor
+394690,"Houghton, MI",no_2023_metro_successor
+394881,"Moscow, ID",no_2023_metro_successor
+394476,"Clewiston, FL",no_2023_metro_successor
+395026,"Riverton, WY",no_2023_metro_successor
+394560,"El Dorado, AR",no_2023_metro_successor
+395083,"Selma, AL",no_2023_metro_successor
+394981,"Pittsburg, KS",no_2023_metro_successor
+394663,"Hannibal, MO",no_2023_metro_successor
+395203,"Warren, PA",no_2023_metro_successor
+394315,"Alexandria, MN",no_2023_metro_successor
+395178,"Urbana, OH",no_2023_metro_successor
+394654,"Greenwood, MS",no_2023_metro_successor
+394434,"Cambridge, OH",no_2023_metro_successor
+395227,"Williston, ND",no_2023_metro_successor
+394526,"Defiance, OH",no_2023_metro_successor
+395099,"Sikeston, MO",no_2023_metro_successor
+395046,"Safford, AZ",no_2023_metro_successor
+394715,"Jacksonville, IL",no_2023_metro_successor
+394300,"Ada, OK",no_2023_metro_successor
+394422,"Brownwood, TX",no_2023_metro_successor
+394507,"Crawfordsville, IN",no_2023_metro_successor
+394801,"Logansport, IN",no_2023_metro_successor
+395072,"Scottsbluff, NE",no_2023_metro_successor
+394904,"Natchitoches, LA",no_2023_metro_successor
+394914,"Newberry, SC",no_2023_metro_successor
+394451,"Centralia, IL",no_2023_metro_successor
+394554,"Easton, MD",no_2023_metro_successor
+394948,"Owatonna, MN",no_2023_metro_successor
+394888,"Mount Vernon, IL",no_2023_metro_successor
+394771,"Laramie, WY",no_2023_metro_successor
+394894,"Murray, KY",no_2023_metro_successor
+394617,"Fremont, NE",no_2023_metro_successor
+394382,"Bennington, VT",no_2023_metro_successor
+395069,"Sault Ste. Marie, MI",no_2023_metro_successor
+394436,"Campbellsville, KY",no_2023_metro_successor
+394550,"Dyersburg, TN",no_2023_metro_successor
+394573,"Escanaba, MI",no_2023_metro_successor
+394840,"Mayfield, KY",no_2023_metro_successor
+394745,"Kill Devil Hills, NC",no_2023_metro_successor
+395137,"Sulphur Springs, TX",no_2023_metro_successor
+394702,"Hutchinson, MN",no_2023_metro_successor
+394506,"Coshocton, OH",no_2023_metro_successor
+394696,"Huntington, IN",no_2023_metro_successor
+394522,"DeRidder, LA",no_2023_metro_successor
+395192,"Vincennes, IN",no_2023_metro_successor
+394370,"Bay City, TX",no_2023_metro_successor
+394920,"North Platte, NE",no_2023_metro_successor
+394973,"Peru, IN",no_2023_metro_successor
+394992,"Pontiac, IL",no_2023_metro_successor
+394781,"Lebanon, MO",no_2023_metro_successor
+394915,"Newport, TN",no_2023_metro_successor
+394525,"Decatur, IN",no_2023_metro_successor
+395191,"Vidalia, GA",no_2023_metro_successor
+394413,"Brenham, TX",no_2023_metro_successor
+395187,"Vernal, UT",no_2023_metro_successor
+394947,"Ottumwa, IA",no_2023_metro_successor
+394430,"Butte, MT",no_2023_metro_successor
+394499,"Corinth, MS",no_2023_metro_successor
+394417,"Brookhaven, MS",no_2023_metro_successor
+394569,"Emporia, KS",no_2023_metro_successor
+394713,"Jackson, WY",no_2023_metro_successor
+394385,"Big Spring, TX",no_2023_metro_successor
+394557,"Effingham, IL",no_2023_metro_successor
+394536,"Dodge City, KS",no_2023_metro_successor
+395211,"Watertown, SD",no_2023_metro_successor
+394331,"Angola, IN",no_2023_metro_successor
+394535,"Dixon, IL",no_2023_metro_successor
+394777,"Laurinburg, NC",no_2023_metro_successor
+395149,"Taos, NM",no_2023_metro_successor
+394419,"Brookings, SD",no_2023_metro_successor
+394324,"Americus, GA",no_2023_metro_successor
+394491,"Columbus, NE",no_2023_metro_successor
+395150,"Taylorville, IL",no_2023_metro_successor
+394335,"Arcadia, FL",no_2023_metro_successor
+394786,"Lewisburg, TN",no_2023_metro_successor
+395084,"Seneca Falls, NY",no_2023_metro_successor
+394533,"Dickinson, ND",no_2023_metro_successor
+395207,"Washington, IN",no_2023_metro_successor
+395165,"Troy, AL",no_2023_metro_successor
+753902,"Malvern, AR",no_2023_metro_successor
+394613,"Frankfort, IN",no_2023_metro_successor
+394815,"Madison, IN",no_2023_metro_successor
+394414,"Brevard, NC",no_2023_metro_successor
+395141,"Susanville, CA",no_2023_metro_successor
+394835,"Martin, TN",no_2023_metro_successor
+394984,"Plainview, TX",no_2023_metro_successor
+753878,"Dayton, TN",no_2023_metro_successor
+753892,"Jackson, OH",no_2023_metro_successor
+394433,"Cambridge, MD",no_2023_metro_successor
+394962,"Paris, TN",no_2023_metro_successor
+394730,"Juneau, AK",no_2023_metro_successor
+394481,"Coffeyville, KS",no_2023_metro_successor
+394774,"Las Vegas, NM",no_2023_metro_successor
+394383,"Berlin, NH",no_2023_metro_successor
+394473,"Cleveland, MS",no_2023_metro_successor
+394670,"Hastings, NE",no_2023_metro_successor
+394376,"Beeville, TX",no_2023_metro_successor
+394749,"Kingsville, TX",no_2023_metro_successor
+395196,"Wabash, IN",no_2023_metro_successor
+753871,"Breckenridge, CO",no_2023_metro_successor
+394310,"Albert Lea, MN",no_2023_metro_successor
+395093,"Sheridan, WY",no_2023_metro_successor
+395176,"Union City, TN",no_2023_metro_successor
+394855,"Miami, OK",no_2023_metro_successor
+394708,"Iron Mountain, MI",no_2023_metro_successor
+394725,"Jesup, GA",no_2023_metro_successor
+394846,"McPherson, KS",no_2023_metro_successor
+394751,"Kirksville, MO",no_2023_metro_successor
+753901,"Ludington, MI",no_2023_metro_successor
+394356,"Bainbridge, GA",no_2023_metro_successor
+394320,"Alpena, MI",no_2023_metro_successor
+395206,"Washington Court House, OH",no_2023_metro_successor
+394673,"Hays, KS",no_2023_metro_successor
+394606,"Fort Morgan, CO",no_2023_metro_successor
+395185,"Van Wert, OH",no_2023_metro_successor
+394740,"Kennett, MO",no_2023_metro_successor
+753926,"Weatherford, OK",no_2023_metro_successor
+394892,"Mountain Home, ID",no_2023_metro_successor
+394864,"Mineral Wells, TX",no_2023_metro_successor
+394795,"Lincoln, IL",no_2023_metro_successor
+395100,"Silver City, NM",no_2023_metro_successor
+753879,"Elkins, WV",no_2023_metro_successor
+394812,"Macomb, IL",no_2023_metro_successor
+394435,"Camden, AR",no_2023_metro_successor
+394508,"Crescent City, CA",no_2023_metro_successor
+394921,"North Vernon, IN",no_2023_metro_successor
+395154,"Thomaston, GA",no_2023_metro_successor
+394642,"Grants, NM",no_2023_metro_successor
+394381,"Bennettsville, SC",no_2023_metro_successor
+394615,"Fredericksburg, TX",no_2023_metro_successor
+395159,"Toccoa, GA",no_2023_metro_successor
+394649,"Greensburg, IN",no_2023_metro_successor
+394706,"Indianola, MS",no_2023_metro_successor
+394758,"La Grande, OR",no_2023_metro_successor
+753909,"Ottawa, KS",no_2023_metro_successor
+394912,"New Ulm, MN",no_2023_metro_successor
+394791,"Lexington, NE",no_2023_metro_successor
+394643,"Great Bend, KS",no_2023_metro_successor
+395110,"Spearfish, SD",no_2023_metro_successor
+395214,"Wauchula, FL",no_2023_metro_successor
+394830,"Marshall, MN",no_2023_metro_successor
+394529,"Deming, NM",no_2023_metro_successor
+394854,"Mexico, MO",no_2023_metro_successor
+394584,"Fallon, NV",no_2023_metro_successor
+394322,"Altus, OK",no_2023_metro_successor
+395181,"Uvalde, TX",no_2023_metro_successor
+753884,"Hailey, ID",no_2023_metro_successor
+753921,"Steamboat Springs, CO",no_2023_metro_successor
+395138,"Summerville, GA",no_2023_metro_successor
+394869,"Moberly, MO",no_2023_metro_successor
+394858,"Middlesborough, KY",no_2023_metro_successor
+395236,"Woodward, OK",no_2023_metro_successor
+394601,"Forrest City, AR",no_2023_metro_successor
+394494,"Connersville, IN",no_2023_metro_successor
+394868,"Mitchell, SD",no_2023_metro_successor
+394831,"Marshall, MO",no_2023_metro_successor
+394418,"Brookings, OR",no_2023_metro_successor
+395241,"Yankton, SD",no_2023_metro_successor
+395198,"Wahpeton, ND",no_2023_metro_successor
+394818,"Magnolia, AR",no_2023_metro_successor
+394564,"Elk City, OK",no_2023_metro_successor
+394793,"Liberal, KS",no_2023_metro_successor
+395239,"Worthington, MN",no_2023_metro_successor
+394945,"Oskaloosa, IA",no_2023_metro_successor
+394959,"Pampa, TX",no_2023_metro_successor
+394470,"Clarksdale, MS",no_2023_metro_successor
+395130,"Sterling, CO",no_2023_metro_successor
+394371,"Beatrice, NE",no_2023_metro_successor
+394718,"Jamestown, ND",no_2023_metro_successor
+394656,"Grenada, MS",no_2023_metro_successor
+394837,"Maryville, MO",no_2023_metro_successor
+394337,"Arkadelphia, AR",no_2023_metro_successor
+394544,"Dumas, TX",no_2023_metro_successor
+394659,"Guymon, OK",no_2023_metro_successor
+394403,"Borger, TX",no_2023_metro_successor
+394979,"Pierre, SD",no_2023_metro_successor
+394700,"Huron, SD",no_2023_metro_successor
+395135,"Storm Lake, IA",no_2023_metro_successor
+394498,"Cordele, GA",no_2023_metro_successor
+394578,"Evanston, WY",no_2023_metro_successor
+395014,"Raymondville, TX",no_2023_metro_successor
+753914,"Port Lavaca, TX",no_2023_metro_successor
+753908,"Othello, WA",no_2023_metro_successor
+753925,"Vineyard Haven, MA",no_2023_metro_successor
+394965,"Parsons, KS",no_2023_metro_successor
+395003,"Price, UT",no_2023_metro_successor
+394996,"Portales, NM",no_2023_metro_successor
+394805,"Los Alamos, NM",no_2023_metro_successor
+394678,"Hereford, TX",no_2023_metro_successor
+394330,"Andrews, TX",no_2023_metro_successor
+395112,"Spirit Lake, IA",no_2023_metro_successor
+394594,"Fitzgerald, GA",no_2023_metro_successor
+753927,"Winnemucca, NV",no_2023_metro_successor
+394841,"Maysville, KY",no_2023_metro_successor
+395104,"Snyder, TX",no_2023_metro_successor
+394676,"Helena, AR",no_2023_metro_successor
+395111,"Spencer, IA",no_2023_metro_successor
+394342,"Atchison, KS",no_2023_metro_successor
+753880,"Fairfield, IA",no_2023_metro_successor
+395186,"Vermillion, SD",no_2023_metro_successor
+395142,"Sweetwater, TX",no_2023_metro_successor
+394968,"Pecos, TX",no_2023_metro_successor
+753929,"Zapata, TX",no_2023_metro_successor
+394743,"Ketchikan, AK",no_2023_metro_successor
+753874,"Craig, CO",no_2023_metro_successor
+395188,"Vernon, TX",no_2023_metro_successor
+394767,"Lamesa, TX",no_2023_metro_successor
+394603,"Fort Dodge, IA",no_2023_metro_successor
+395237,"Wooster, OH",no_2023_metro_successor
+786252,"Bonham, TX",missing_or_ambiguous_official_zillow_crosswalk
+786253,"Brownsville, TN",missing_or_ambiguous_official_zillow_crosswalk
+786262,"Pella, IA",missing_or_ambiguous_official_zillow_crosswalk
+845158,"Dayton, OH",missing_or_ambiguous_official_zillow_crosswalk
+845159,"Poughkeepsie, NY",missing_or_ambiguous_official_zillow_crosswalk
+845160,"Prescott Valley, AZ",missing_or_ambiguous_official_zillow_crosswalk
+845162,"Granbury, TX",missing_or_ambiguous_official_zillow_crosswalk
+845163,"Jasper, AL",missing_or_ambiguous_official_zillow_crosswalk
+845164,"Lebanon, NH",missing_or_ambiguous_official_zillow_crosswalk
+845167,"Ottawa, IL",missing_or_ambiguous_official_zillow_crosswalk
+845169,"Rockport, TX",missing_or_ambiguous_official_zillow_crosswalk

@@ -1,0 +1,55 @@
+{
+  "minimum_valid_months": 10,
+  "sources": {
+    "ZHVI": {
+      "raw_rows": 895,
+      "raw_columns": 326,
+      "metro_regions": 894,
+      "monthly_rows": 64368,
+      "missing_months": 18,
+      "annual_rows": 5364,
+      "annual_values_valid": 5362,
+      "annual_values_below_10_months": 2
+    },
+    "ZORI": {
+      "raw_rows": 741,
+      "raw_columns": 146,
+      "metro_regions": 740,
+      "monthly_rows": 53280,
+      "missing_months": 25068,
+      "annual_rows": 4440,
+      "annual_values_valid": 2284,
+      "annual_values_below_10_months": 2156
+    }
+  },
+  "union_regions": 907,
+  "annual_rows": 5442,
+  "complete_housing_rows": 2251,
+  "metadata_conflicts": 0,
+  "region_source_counts": {
+    "both": 727,
+    "left_only": 167,
+    "right_only": 13
+  },
+  "checks_passed": true,
+  "provenance": [
+    {
+      "source": "ZHVI",
+      "original_filename": "Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month (1).csv",
+      "raw_path": "data/raw/zillow_metro_home_values_monthly.csv",
+      "sha256": "f921b1a98ae8b14a58c50a8be28c2dbe1bc141af8b6afcf88acb5f0ebff3b8e7",
+      "source_url": "https://www.zillow.com/research/data/",
+      "acquisition": "User-provided local snapshot; script copies and imports it, does not download data.",
+      "download_date": "Not independently verified"
+    },
+    {
+      "source": "ZORI",
+      "original_filename": "Metro_zori_uc_sfrcondomfr_sm_month.csv",
+      "raw_path": "data/raw/zillow_metro_rents_monthly.csv",
+      "sha256": "1397d89685ad547c94771e6527fb58c5ff057e1c6c3c57b4637ff98de1f45c5a",
+      "source_url": "https://www.zillow.com/research/data/",
+      "acquisition": "User-provided local snapshot; script copies and imports it, does not download data.",
+      "download_date": "Not independently verified"
+    }
+  ]
+}

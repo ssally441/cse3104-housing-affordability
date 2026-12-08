@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "source_file": "data/raw/MORTGAGE30US.csv",
+  "source_sha256": "869ba44fd0e3633fcb57f0c782875e340b272b21895abb9f581c3f269a4d730c",
+  "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+  "project_drive_url": "https://drive.google.com/file/d/1GmY5sIJqRXvVRvf7sp5aHX5HoKjpwiI4/view",
+  "acquisition": "Project snapshot retrieved from Drive; pipeline reads local snapshot without redownloading.",
+  "original_download_date": "Not independently verified",
+  "source_rows": 2899,
+  "study_rows": 313,
+  "outside_study_rows": 2586,
+  "annual_rows": 6,
+  "missing_study_rates": 0,
+  "aggregation": "Unweighted arithmetic mean of valid weekly observations within each calendar year; no interpolation.",
+  "units": "Percent points: 6.5 means 6.5 percent. Decimal annual rate is percent / 100; monthly rate is percent / 1200.",
+  "annual_rates": [
+    {
+      "year": 2019,
+      "mortgage_rate_pct": 3.935769230769231,
+      "mortgage_rate_decimal": 0.03935769230769231,
+      "monthly_rate_decimal": 0.0032798076923076925,
+      "weeks_observed": 52,
+      "weeks_missing": 0,
+      "source_rows": 52,
+      "first_observation_date": "2019-01-03",
+      "last_observation_date": "2019-12-26"
+    },
+    {
+      "year": 2020,
+      "mortgage_rate_pct": 3.111698113207547,
+      "mortgage_rate_decimal": 0.03111698113207547,
+      "monthly_rate_decimal": 0.0025930817610062894,
+      "weeks_observed": 53,
+      "weeks_missing": 0,
+      "source_rows": 53,
+      "first_observation_date": "2020-01-02",
+      "last_observation_date": "2020-12-31"
+    },
+    {
+      "year": 2021,
+      "mortgage_rate_pct": 2.957692307692308,
+      "mortgage_rate_decimal": 0.029576923076923077,
+      "monthly_rate_decimal": 0.0024647435897435896,
+      "weeks_observed": 52,
+      "weeks_missing": 0,
+      "source_rows": 52,
+      "first_observation_date": "2021-01-07",
+      "last_observation_date": "2021-12-30"
+    },
+    {
+      "year": 2022,
+      "mortgage_rate_pct": 5.344038461538461,
+      "mortgage_rate_decimal": 0.05344038461538461,
+      "monthly_rate_decimal": 0.004453365384615385,
+      "weeks_observed": 52,
+      "weeks_missing": 0,
+      "source_rows": 52,
+      "first_observation_date": "2022-01-06",
+      "last_observation_date": "2022-12-29"
+    },
+    {
+      "year": 2023,
+      "mortgage_rate_pct": 6.806730769230769,
+      "mortgage_rate_decimal": 0.06806730769230769,
+      "monthly_rate_decimal": 0.005672275641025641,
+      "weeks_observed": 52,
+      "weeks_missing": 0,
+      "source_rows": 52,
+      "first_observation_date": "2023-01-05",
+      "last_observation_date": "2023-12-28"
+    },
+    {
+      "year": 2024,
+      "mortgage_rate_pct": 6.721153846153846,
+      "mortgage_rate_decimal": 0.06721153846153846,
+      "monthly_rate_decimal": 0.005600961538461538,
+      "weeks_observed": 52,
+      "weeks_missing": 0,
+      "source_rows": 52,
+      "first_observation_date": "2024-01-04",
+      "last_observation_date": "2024-12-26"
+    }
+  ]
+}

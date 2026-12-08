@@ -1,0 +1,17 @@
+{
+  "five_year_candidates_10_months": 296,
+  "five_year_candidates_12_months": 278,
+  "fixed_candidate_regions": 100,
+  "fixed_five_year_rows": 500,
+  "rent_missing_months": 25068,
+  "rent_regions_without_observations": 177,
+  "review_flags": 41,
+  "top100_review_flags": 1,
+  "san_jose_2022": {
+    "observed_months": 11,
+    "observed_mean": 1455840.5157786107,
+    "illustrative_interpolated_mean": 1454795.1797400163,
+    "illustrative_difference_pct": -0.0718029225911021,
+    "production_values_modified": false
+  }
+}

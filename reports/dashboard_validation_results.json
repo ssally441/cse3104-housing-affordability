@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks_passed": 8,
+  "checks": [
+    "Initial page renders without exceptions",
+    "All three default metric cards match the underlying data",
+    "2020 selection displays three N/A values and a missing-income explanation",
+    "Metropolitan-area selector updates the cards",
+    "All three indicator selections work",
+    "Trend comparison selector works",
+    "Zero-rate, down-payment, and loan-term controls update only the scenario",
+    "2019 selection works"
+  ],
+  "verification": "Streamlit AppTest widget execution; local HTTP also tested separately.",
+  "browser_visual_verification": "Unavailable: browser preview connector returned an expired continuation error."
+}

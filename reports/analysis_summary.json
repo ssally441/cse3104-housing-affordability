@@ -1,0 +1,199 @@
+{
+  "sample_regions": 100,
+  "metric_rows": 500,
+  "sample_status": "provisional",
+  "top_2024": {
+    "price_to_income_ratio": [
+      {
+        "region_name": "Santa Maria, CA",
+        "price_to_income_ratio": 9.959291387131293
+      },
+      {
+        "region_name": "Los Angeles, CA",
+        "price_to_income_ratio": 9.707379858674262
+      },
+      {
+        "region_name": "San Jose, CA",
+        "price_to_income_ratio": 9.229650501802475
+      },
+      {
+        "region_name": "Salinas, CA",
+        "price_to_income_ratio": 9.000193650574882
+      },
+      {
+        "region_name": "San Diego, CA",
+        "price_to_income_ratio": 8.573274789883177
+      },
+      {
+        "region_name": "San Francisco, CA",
+        "price_to_income_ratio": 8.265747633581501
+      },
+      {
+        "region_name": "Urban Honolulu, HI",
+        "price_to_income_ratio": 8.069526395804571
+      },
+      {
+        "region_name": "Oxnard, CA",
+        "price_to_income_ratio": 7.5916412034142455
+      },
+      {
+        "region_name": "Santa Rosa, CA",
+        "price_to_income_ratio": 7.478386781934996
+      },
+      {
+        "region_name": "Seattle, WA",
+        "price_to_income_ratio": 6.513371739665679
+      }
+    ],
+    "rent_to_income_ratio": [
+      {
+        "region_name": "Santa Maria, CA",
+        "rent_to_income_ratio": 0.38763815727120887
+      },
+      {
+        "region_name": "Miami, FL",
+        "rent_to_income_ratio": 0.38414656443502865
+      },
+      {
+        "region_name": "Los Angeles, CA",
+        "rent_to_income_ratio": 0.34742604510280484
+      },
+      {
+        "region_name": "Salinas, CA",
+        "rent_to_income_ratio": 0.3385384865257099
+      },
+      {
+        "region_name": "Port St. Lucie, FL",
+        "rent_to_income_ratio": 0.3291146752402207
+      },
+      {
+        "region_name": "Lakeland, FL",
+        "rent_to_income_ratio": 0.3196201546936262
+      },
+      {
+        "region_name": "Riverside, CA",
+        "rent_to_income_ratio": 0.315535696421047
+      },
+      {
+        "region_name": "North Port, FL",
+        "rent_to_income_ratio": 0.31449312727665013
+      },
+      {
+        "region_name": "Urban Honolulu, HI",
+        "rent_to_income_ratio": 0.3121076828809181
+      },
+      {
+        "region_name": "San Diego, CA",
+        "rent_to_income_ratio": 0.31167713435819366
+      }
+    ],
+    "mortgage_payment_burden": [
+      {
+        "region_name": "Santa Maria, CA",
+        "mortgage_payment_burden": 0.6182872686448834
+      },
+      {
+        "region_name": "Los Angeles, CA",
+        "mortgage_payment_burden": 0.6026482352221733
+      },
+      {
+        "region_name": "San Jose, CA",
+        "mortgage_payment_burden": 0.5729901031593443
+      },
+      {
+        "region_name": "Salinas, CA",
+        "mortgage_payment_burden": 0.5587450886997135
+      },
+      {
+        "region_name": "San Diego, CA",
+        "mortgage_payment_burden": 0.532241346008629
+      },
+      {
+        "region_name": "San Francisco, CA",
+        "mortgage_payment_burden": 0.5131496136641396
+      },
+      {
+        "region_name": "Urban Honolulu, HI",
+        "mortgage_payment_burden": 0.5009679143404329
+      },
+      {
+        "region_name": "Oxnard, CA",
+        "mortgage_payment_burden": 0.4713001077823642
+      },
+      {
+        "region_name": "Santa Rosa, CA",
+        "mortgage_payment_burden": 0.46426910886924455
+      },
+      {
+        "region_name": "Seattle, WA",
+        "mortgage_payment_burden": 0.40435957399441586
+      }
+    ]
+  },
+  "yearly_medians": [
+    {
+      "year": 2019,
+      "metros": 100,
+      "metric_observations": 100,
+      "median_price_to_income": 3.5429836871,
+      "median_rent_to_income": 0.2143414667,
+      "median_mortgage_burden": 0.1611246075
+    },
+    {
+      "year": 2020,
+      "metros": 100,
+      "metric_observations": 0,
+      "median_price_to_income": null,
+      "median_rent_to_income": null,
+      "median_mortgage_burden": null
+    },
+    {
+      "year": 2021,
+      "metros": 100,
+      "metric_observations": 100,
+      "median_price_to_income": 4.0646965151,
+      "median_rent_to_income": 0.2358699767,
+      "median_mortgage_burden": 0.1636254475
+    },
+    {
+      "year": 2022,
+      "metros": 100,
+      "metric_observations": 100,
+      "median_price_to_income": 4.3360948466,
+      "median_rent_to_income": 0.2406367711,
+      "median_mortgage_burden": 0.2322936523
+    },
+    {
+      "year": 2023,
+      "metros": 100,
+      "metric_observations": 100,
+      "median_price_to_income": 4.3518782733,
+      "median_rent_to_income": 0.2416059273,
+      "median_mortgage_burden": 0.272548846
+    },
+    {
+      "year": 2024,
+      "metros": 100,
+      "metric_observations": 100,
+      "median_price_to_income": 4.364520991,
+      "median_rent_to_income": 0.2329617369,
+      "median_mortgage_burden": 0.2709557997
+    }
+  ],
+  "median_home_value_growth": 0.5176610353886777,
+  "median_rent_growth": 0.3826244170556141,
+  "median_income_growth": 0.2565102362372019,
+  "metros_home_growth_exceeds_income_growth": 97,
+  "metros_rent_growth_exceeds_income_growth": 90,
+  "growth_correlation": 0.58576224331147,
+  "median_rate_scenario_difference_pp": 7.247006176270988,
+  "rate_2019_pct": 3.935769230769231,
+  "rate_2024_pct": 6.721153846153846,
+  "largest_mortgage_burden_increase": {
+    "region_name": "Santa Maria, CA",
+    "mortgage_payment_burden_change": 0.26163901141440615
+  },
+  "medians_interpretation": "Unweighted medians of metro-level ratios; not national household statistics.",
+  "scenario_interpretation": "Rate substitution with 2024 prices/incomes fixed; not a causal estimate.",
+  "geography_limit": "2019-to-2020 boundary comparability and Zillow vintage remain unverified."
+}
